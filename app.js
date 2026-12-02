@@ -1,19 +1,57 @@
 // ============================================================
-// COPTIC ORTHODOX CALENDAR 2026 — RENDERING ENGINE
+// COPTIC ORTHODOX CALENDAR — RENDERING ENGINE (2026 & 2027)
 // ============================================================
+
+const YEAR_CONFIG = {
+    2026: {
+        year: 2026,
+        copticRange: '1742–1743 AM',
+        lentStart: new Date(2026, 1, 16),   // Feb 16, 2026
+        lentEnd: new Date(2026, 3, 11),     // Apr 11, 2026
+        holy50Start: new Date(2026, 3, 12), // Apr 12, 2026
+        holy50End: new Date(2026, 4, 31),   // May 31, 2026
+        getData: () => (typeof CALENDAR_DATA_2026 !== 'undefined' ? CALENDAR_DATA_2026 : CALENDAR_DATA),
+        ics: {
+            all:     { href: 'coptic_calendar_2026.ics', download: 'Coptic_Calendar_2026.ics' },
+            feasts:  { href: 'coptic_feasts_2026.ics',   download: 'Coptic_Feasts_2026.ics' },
+            saints:  { href: 'coptic_saints_2026.ics',   download: 'Coptic_Saints_2026.ics' },
+            sundays: { href: 'coptic_sundays_2026.ics',  download: 'Coptic_Sundays_2026.ics' },
+            fasts:   { href: 'coptic_fasts_2026.ics',    download: 'Coptic_Fasts_2026.ics' }
+        }
+    },
+    2027: {
+        year: 2027,
+        copticRange: '1743–1744 AM',
+        lentStart: new Date(2027, 2, 8),    // Mar 8, 2027
+        lentEnd: new Date(2027, 3, 25),     // Apr 25, 2027
+        holy50Start: new Date(2027, 4, 2),  // May 2, 2027
+        holy50End: new Date(2027, 5, 20),   // Jun 20, 2027
+        getData: () => CALENDAR_DATA,
+        ics: {
+            all:     { href: 'coptic_calendar_2027.ics', download: 'Coptic_Calendar_2027.ics' },
+            feasts:  { href: 'coptic_feasts.ics',        download: 'Coptic_Feasts_2027.ics' },
+            saints:  { href: 'coptic_saints.ics',        download: 'Coptic_Saints_2027.ics' },
+            sundays: { href: 'coptic_sundays.ics',       download: 'Coptic_Sundays_2027.ics' },
+            fasts:   { href: 'coptic_fasts.ics',         download: 'Coptic_Fasts_2027.ics' }
+        }
+    }
+};
+
+let activeYear = 2027;
 
 /**
  * Calculate the Coptic day for a given Gregorian day in the month.
  * Special handling for September (Mesore → Nesi → Thoout transition).
+ * Uses monthData.copticTransitionDay so both 5-day and 6-day (leap year) Nesi work.
  */
 function getCopticDay(monthData, gregDay) {
     if (monthData.isSeptember) {
         if (gregDay < 6) {
             return { day: 25 + gregDay, month: monthData.copticStart.month };
-        } else if (gregDay < 11) {
+        } else if (gregDay < monthData.copticTransitionDay) {
             return { day: gregDay - 5, month: 'Nesi' };
         } else {
-            return { day: gregDay - 10, month: monthData.copticNext };
+            return { day: gregDay - monthData.copticTransitionDay + 1, month: monthData.copticNext };
         }
     }
 
@@ -127,6 +165,11 @@ function buildCalendarGrid(monthData) {
         // Sunday Gospel reading periods with faint background colors
         // Only applied on Sundays within each liturgical period
         const m = mIdx;
+        const cfg = YEAR_CONFIG[monthData.year] || YEAR_CONFIG[2027];
+        const thisDay = new Date(monthData.year, m, dayNum);
+        const inLent = thisDay >= cfg.lentStart && thisDay <= cfg.lentEnd;
+        const inHoly50 = thisDay >= cfg.holy50Start && thisDay <= cfg.holy50End;
+
         let liturgicalClass = '';
         let gospelLabel = '';
 
@@ -137,11 +180,9 @@ function buildCalendarGrid(monthData) {
             const copticWeekLabel = `${ordinals[copticWeekNum] || copticWeekNum + 'th'} Sunday of ${coptic.month}`;
 
             // Great Lent Sundays (faint purple) — with Gospel titles
-            if ((m === 1 && dayNum >= 16) || (m === 2) || (m === 3 && dayNum <= 11)) {
+            if (inLent) {
                 liturgicalClass = ' period-lent';
-                const lentStart = new Date(2026, 1, 16);
-                const thisDay = new Date(2026, m, dayNum);
-                const weekNum = Math.ceil((thisDay - lentStart + 1) / (7 * 86400000));
+                const weekNum = Math.ceil((thisDay - cfg.lentStart + 1) / (7 * 86400000));
                 const lentTitles = [
                     '', 'Treasures in Heaven', 'Temptation', 'Prodigal Son',
                     'Samaritan Woman', 'Paralytic Man', 'Man Born Blind', 'Palm Sunday'
@@ -152,11 +193,9 @@ function buildCalendarGrid(monthData) {
                 gospelLabel = `<div class="gospel-label">${lentLabel}${title ? ' — ' + title : ''}</div>`;
             }
             // Holy 50 Sundays (faint gold) — with Gospel titles
-            else if ((m === 3 && dayNum >= 12) || (m === 4)) {
+            else if (inHoly50) {
                 liturgicalClass = ' period-holy50';
-                const h50Start = new Date(2026, 3, 12);
-                const thisDay = new Date(2026, m, dayNum);
-                const weekNum = Math.ceil((thisDay - h50Start + 1) / (7 * 86400000));
+                const weekNum = Math.ceil((thisDay - cfg.holy50Start + 1) / (7 * 86400000));
                 const h50Titles = [
                     '', 'Resurrection', 'Thomas Sunday', 'Bread of Life',
                     'Water of Life', 'Light of the World', 'The Way, The Truth, The Life',
@@ -167,20 +206,17 @@ function buildCalendarGrid(monthData) {
                 const h50Label = `${weekNum}${ordSuffix} Sunday of Holy 50`;
                 gospelLabel = `<div class="gospel-label">${h50Label}${title ? ' — ' + title : ''}</div>`;
             }
-            // Kiahk Sundays (faint green) — with Gospel titles
-            else if ((m === 11 && dayNum >= 10) || (m === 0 && dayNum <= 8)) {
+            // Kiahk Sundays (faint green) — with Gospel titles (works for any Coptic year, including leap year 1743/1744 AM)
+            else if (coptic.month === 'Kiahk') {
                 liturgicalClass = ' period-kiahk';
-                const kiahkStart = new Date(2025, 11, 10);
-                const thisDay = new Date(m === 0 ? 2026 : 2025, m, dayNum);
-                const weekNum = Math.ceil((thisDay - kiahkStart + 1) / (7 * 86400000));
+                const weekNum = Math.ceil(coptic.day / 7);
                 const kiahkTitles = [
                     '', 'Annunciation to Zechariah', 'Annunciation to Mary',
                     'Visitation', 'Birth of John'
                 ];
                 const title = kiahkTitles[weekNum] || '';
-                const kiahkWeekNum = weekNum;
-                const kiahkOrdSuffix = ['','st','nd','rd'][kiahkWeekNum] || 'th';
-                const kiahkLabel = `${kiahkWeekNum}${kiahkOrdSuffix} Sunday of Kiahk`;
+                const kiahkOrdSuffix = ['','st','nd','rd'][weekNum] || 'th';
+                const kiahkLabel = `${weekNum}${kiahkOrdSuffix} Sunday of Kiahk`;
                 gospelLabel = `<div class="gospel-label">${kiahkLabel}${title ? ' — ' + title : ''}</div>`;
             }
             // All other Sundays — just Coptic week label
@@ -188,9 +224,6 @@ function buildCalendarGrid(monthData) {
                 gospelLabel = `<div class="gospel-label">${copticWeekLabel}</div>`;
             }
         }
-
-        // Check if we're in the Holy 50 period
-        const inHoly50 = (m === 3 && dayNum >= 12) || (m === 4);
 
         // Check monthly commemorations
         // Skip 29th for Toba and Meshir; during Holy 50 only show Resurrection
@@ -268,7 +301,7 @@ function buildMonthPage(monthData) {
                 <div class="month-header-row">
                     <div class="month-header-text">
                         <div class="month-title">${monthData.month}</div>
-                        <div class="month-subtitle">Year of Our Lord 2026</div>
+                        <div class="month-subtitle">Year of Our Lord ${monthData.year}</div>
                         <div class="month-church">The Orthodox Church of Alexandria</div>
                     </div>
                     <div class="month-cross">
@@ -316,12 +349,14 @@ function whitenBackground(img, threshold = 235) {
 }
 
 /**
- * Render all 12 months.
+ * Render all 12 months for the selected year.
  */
-function renderCalendar() {
+function renderCalendar(year = activeYear) {
+    const cfg = YEAR_CONFIG[year] || YEAR_CONFIG[2027];
+    const data = cfg.getData();
     const container = document.getElementById('calendar-container');
     let html = '';
-    CALENDAR_DATA.forEach(monthData => {
+    data.forEach(monthData => {
         html += buildMonthPage(monthData);
     });
     container.innerHTML = html;
@@ -354,5 +389,55 @@ function renderCalendar() {
     });
 }
 
-// Initialize
-document.addEventListener('DOMContentLoaded', renderCalendar);
+/**
+ * Switch active calendar year (2026 or 2027), updating header, ICS links, and grid.
+ */
+function setYear(year, updateUrl = true) {
+    const yr = YEAR_CONFIG[year] ? Number(year) : 2027;
+    activeYear = yr;
+    const cfg = YEAR_CONFIG[yr];
+
+    try { localStorage.setItem('coptic_calendar_year', String(yr)); } catch (e) {}
+    if (updateUrl && window.history && window.history.replaceState) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('year', String(yr));
+        window.history.replaceState({}, '', url);
+    }
+
+    document.title = `Coptic Orthodox Calendar ${yr} — Year of Our Lord`;
+    const titleEl = document.getElementById('headerTitle');
+    const subEl = document.getElementById('headerSubtitle');
+    if (titleEl) titleEl.textContent = `Coptic Orthodox Calendar ${yr}`;
+    if (subEl) subEl.innerHTML = `Year of Our Lord ${yr} &bull; Coptic Year ${cfg.copticRange}`;
+
+    document.querySelectorAll('.year-btn').forEach(btn => {
+        btn.classList.toggle('active', Number(btn.dataset.year) === yr);
+    });
+
+    const linkMap = [
+        ['mainCalBtn', cfg.ics.all],
+        ['feastsCalBtn', cfg.ics.feasts],
+        ['saintsCalBtn', cfg.ics.saints],
+        ['sundaysCalBtn', cfg.ics.sundays],
+        ['fastsCalBtn', cfg.ics.fasts]
+    ];
+    linkMap.forEach(([id, info]) => {
+        const el = document.getElementById(id);
+        if (el && info) {
+            el.setAttribute('href', info.href);
+            el.setAttribute('download', info.download);
+        }
+    });
+
+    renderCalendar(yr);
+}
+
+// Initialize — check ?year= query param, then saved preference, default 2027
+document.addEventListener('DOMContentLoaded', () => {
+    const params = new URLSearchParams(window.location.search);
+    const paramYear = Number(params.get('year'));
+    let savedYear = 0;
+    try { savedYear = Number(localStorage.getItem('coptic_calendar_year')); } catch (e) {}
+    const initialYear = YEAR_CONFIG[paramYear] ? paramYear : (YEAR_CONFIG[savedYear] ? savedYear : 2027);
+    setYear(initialYear, false);
+});
