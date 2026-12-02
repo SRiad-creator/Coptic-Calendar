@@ -4,9 +4,9 @@
 <head> 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coptic Orthodox Calendar 2026 — Year of Our Lord</title>
+    <title>Coptic Orthodox Calendar 2027 — Year of Our Lord</title>
     <meta name="description"
-        content="Printable Coptic Orthodox Calendar for 2026 with feast days, fasting periods, saints, and Coptic dates. Designed for Coptic youth.">
+        content="Printable Coptic Orthodox Calendar for 2027 with feast days, fasting periods, saints, and Coptic dates. Designed for Coptic youth.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -24,23 +24,28 @@
     <div class="screen-header no-print">
         <div class="screen-header-inner">
             <span class="cross-icon">☦</span>
-            <h1>Coptic Orthodox Calendar 2026</h1>
-            <p>Year of Our Lord 2026 &bull; Coptic Year 1742–1743 AM</p>
+            <h1 id="headerTitle">Coptic Orthodox Calendar 2027</h1>
+            <p id="headerSubtitle">Year of Our Lord 2027 &bull; Coptic Year 1743–1744 AM</p>
+            <div class="year-switcher" role="group" aria-label="Select calendar year">
+                <button type="button" class="year-btn" data-year="2026" onclick="setYear(2026)">2026</button>
+                <button type="button" class="year-btn active" data-year="2027" onclick="setYear(2027)">2027</button>
+            </div>
             <div class="header-buttons">
                 <button id="printBtn" onclick="window.print()">🖨️ Print</button>
-                <a href="coptic_calendar_2026.ics" download="Coptic_Calendar_2026.ics" id="mainCalBtn" class="gcal-btn">📅 All Events</a>
+                <a href="coptic_calendar_2027.ics" download="Coptic_Calendar_2027.ics" id="mainCalBtn" class="gcal-btn">📅 All Events</a>
             </div>
             <div class="header-buttons ics-split">
-                <a href="coptic_feasts.ics" download="Coptic_Feasts.ics" class="gcal-btn gcal-feast">🎄 Feasts</a>
-                <a href="coptic_saints.ics" download="Coptic_Saints.ics" class="gcal-btn gcal-saint">☦️ Saints</a>
-                <a href="coptic_sundays.ics" download="Coptic_Sundays.ics" class="gcal-btn gcal-sunday">🟢 Sundays</a>
-                <a href="coptic_fasts.ics" download="Coptic_Fasts.ics" class="gcal-btn gcal-fast">🐟 Fasts</a>
+                <a href="coptic_feasts.ics" download="Coptic_Feasts_2027.ics" id="feastsCalBtn" class="gcal-btn gcal-feast">🎄 Feasts</a>
+                <a href="coptic_saints.ics" download="Coptic_Saints_2027.ics" id="saintsCalBtn" class="gcal-btn gcal-saint">☦️ Saints</a>
+                <a href="coptic_sundays.ics" download="Coptic_Sundays_2027.ics" id="sundaysCalBtn" class="gcal-btn gcal-sunday">🟢 Sundays</a>
+                <a href="coptic_fasts.ics" download="Coptic_Fasts_2027.ics" id="fastsCalBtn" class="gcal-btn gcal-fast">🐟 Fasts</a>
             </div>
         </div>
     </div>
 
     <div id="calendar-container"></div>
 
+    <script src="data_2026.js"></script>
     <script src="data.js"></script>
     <!-- ICS download links use native HTML download attribute - no JS needed -->
     <script src="app.js"></script>
@@ -48,7 +53,7 @@
         // One-time cache nuke to clear stale service workers
         (function() {
             if ('serviceWorker' in navigator) {
-                if (!localStorage.getItem('sw_v45_cleaned')) {
+                if (!localStorage.getItem('sw_v47_cleaned')) {
                     // Unregister ALL service workers
                     navigator.serviceWorker.getRegistrations().then(function(regs) {
                         var promises = regs.map(function(r) { return r.unregister(); });
@@ -59,7 +64,7 @@
                             return Promise.all(keys.map(function(k) { return caches.delete(k); }));
                         });
                     }).then(function() {
-                        localStorage.setItem('sw_v45_cleaned', '1');
+                        localStorage.setItem('sw_v47_cleaned', '1');
                         // Re-register fresh SW and reload
                         navigator.serviceWorker.register('sw.js').then(function() {
                             window.location.reload();
