@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Coptic Orthodox Calendar 2027
 X-WR-TIMEZONE:Australia/Sydney
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270107
 SUMMARY:🎄 Feast of Nativity (29 Kiahk)
 DTEND;VALUE=DATE:20270108
@@ -16,37 +16,17 @@ TRANSP:TRANSPARENT
 UID:feast-of-nativity-29-kiahk-2027-01-07@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270107
-SUMMARY:🎄 Feast of Nativity (29 Kiahk)
-DTEND;VALUE=DATE:20270108
-DESCRIPTION:Tune: Joyful. 29 Kiahk 1743 AM - Birth of our Lord Jesus Christ
-  in Bethlehem
-TRANSP:TRANSPARENT
-UID:feast-of-nativity-29-kiahk-2027-01-07@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270114
 SUMMARY:✨ Circumcision (6 Tobe)
 DTEND;VALUE=DATE:20270115
-DESCRIPTION:Tune: Joyful. 6 Tobe 1743 AM - Circumcision of our Lord on the 
- 8th day after Nativity
+DESCRIPTION:6 Tobe 1743 AM - Circumcision of our Lord on the 8th day after 
+ Nativity
 TRANSP:TRANSPARENT
 UID:circumcision-6-tobe-2027-01-14@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270114
-SUMMARY:✨ Circumcision (6 Tobe)
-DTEND;VALUE=DATE:20270115
-DESCRIPTION:Tune: Joyful. 6 Tobe 1743 AM - Circumcision of our Lord on the 
- 8th day after Nativity
-TRANSP:TRANSPARENT
-UID:circumcision-6-tobe-2027-01-14@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:💧 Theophany (11 Tobe)
 DTEND;VALUE=DATE:20270120
@@ -56,97 +36,47 @@ TRANSP:TRANSPARENT
 UID:theophany-11-tobe-2027-01-19@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270119
-SUMMARY:💧 Theophany (11 Tobe)
-DTEND;VALUE=DATE:20270120
-DESCRIPTION:Tune: Joyful. 11 Tobe 1743 AM - Baptism of our Lord in the Jord
- an by St. John the Baptist
-TRANSP:TRANSPARENT
-UID:theophany-11-tobe-2027-01-19@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:🍷 Miracle at Cana (13 Tobe)
 DTEND;VALUE=DATE:20270122
-DESCRIPTION:Tune: Joyful. 13 Tobe 1743 AM - First miracle of Christ, water 
- into wine (John 2:1-11)
+DESCRIPTION:13 Tobe 1743 AM - First miracle of Christ, water into wine (Joh
+ n 2:1-11)
 TRANSP:TRANSPARENT
 UID:miracle-at-cana-13-tobe-2027-01-21@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270121
-SUMMARY:🍷 Miracle at Cana (13 Tobe)
-DTEND;VALUE=DATE:20270122
-DESCRIPTION:Tune: Joyful. 13 Tobe 1743 AM - First miracle of Christ, water 
- into wine (John 2:1-11)
-TRANSP:TRANSPARENT
-UID:miracle-at-cana-13-tobe-2027-01-21@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:⛪ Presentation into the Temple (8 Meshir)
 DTEND;VALUE=DATE:20270216
-DESCRIPTION:Tune: Joyful. 8 Meshir 1743 AM - Presentation of our Lord 40 da
- ys after Nativity
+DESCRIPTION:8 Meshir 1743 AM - Presentation of our Lord 40 days after Nativ
+ ity
 TRANSP:TRANSPARENT
 UID:presentation-into-the-temple-8-meshir-2027-02-15@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270215
-SUMMARY:⛪ Presentation into the Temple (8 Meshir)
-DTEND;VALUE=DATE:20270216
-DESCRIPTION:Tune: Joyful. 8 Meshir 1743 AM - Presentation of our Lord 40 da
- ys after Nativity
-TRANSP:TRANSPARENT
-UID:presentation-into-the-temple-8-meshir-2027-02-15@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270225
 SUMMARY:🐳 Feast of Jonah (18 Meshir)
 DTEND;VALUE=DATE:20270226
-DESCRIPTION:Tune: Joyful. 18 Meshir 1743 AM - Celebration after the three-d
- ay Nineveh fast
+DESCRIPTION:18 Meshir 1743 AM - Celebration after the three-day Nineveh fas
+ t
 TRANSP:TRANSPARENT
 UID:feast-of-jonah-18-meshir-2027-02-25@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270225
-SUMMARY:🐳 Feast of Jonah (18 Meshir)
-DTEND;VALUE=DATE:20270226
-DESCRIPTION:Tune: Joyful. 18 Meshir 1743 AM - Celebration after the three-d
- ay Nineveh fast
-TRANSP:TRANSPARENT
-UID:feast-of-jonah-18-meshir-2027-02-25@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270319
 SUMMARY:✝ Feast of the Holy Cross (10 Paremhotep)
 DTEND;VALUE=DATE:20270320
-DESCRIPTION:Tune: Hosanna. 10 Paremhotep 1743 AM - Discovery of the True Cr
- oss by Empress Helena (326 AD)
+DESCRIPTION:10 Paremhotep 1743 AM - Discovery of the True Cross by Empress 
+ Helena (326 AD)
 TRANSP:TRANSPARENT
 UID:feast-of-the-holy-cross-10-paremhotep-2027-03-19@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270319
-SUMMARY:✝ Feast of the Holy Cross (10 Paremhotep)
-DTEND;VALUE=DATE:20270320
-DESCRIPTION:Tune: Hosanna. 10 Paremhotep 1743 AM - Discovery of the True Cr
- oss by Empress Helena (326 AD)
-TRANSP:TRANSPARENT
-UID:feast-of-the-holy-cross-10-paremhotep-2027-03-19@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270407
 SUMMARY:🕊️ Annunciation (29 Paremhotep)
 DTEND;VALUE=DATE:20270408
@@ -156,37 +86,17 @@ TRANSP:TRANSPARENT
 UID:annunciation-29-paremhotep-2027-04-07@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270407
-SUMMARY:🕊️ Annunciation (29 Paremhotep)
-DTEND;VALUE=DATE:20270408
-DESCRIPTION:Tune: Joyful. 29 Paremhotep 1743 AM - The Archangel Gabriel ann
- ounces to the Virgin Mary (Luke 1:26-38)
-TRANSP:TRANSPARENT
-UID:annunciation-29-paremhotep-2027-04-07@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270424
 SUMMARY:🪦 Lazarus Saturday (16 Parmoute)
 DTEND;VALUE=DATE:20270425
-DESCRIPTION:Tune: Joyful. 16 Parmoute 1743 AM - Raising of Lazarus from the
-  dead (John 11)
+DESCRIPTION:16 Parmoute 1743 AM - Raising of Lazarus from the dead (John 11
+ )
 TRANSP:TRANSPARENT
 UID:lazarus-saturday-16-parmoute-2027-04-24@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270424
-SUMMARY:🪦 Lazarus Saturday (16 Parmoute)
-DTEND;VALUE=DATE:20270425
-DESCRIPTION:Tune: Joyful. 16 Parmoute 1743 AM - Raising of Lazarus from the
-  dead (John 11)
-TRANSP:TRANSPARENT
-UID:lazarus-saturday-16-parmoute-2027-04-24@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270425
 SUMMARY:🌿 Palm Sunday (17 Parmoute)
 DTEND;VALUE=DATE:20270426
@@ -196,37 +106,17 @@ TRANSP:TRANSPARENT
 UID:palm-sunday-17-parmoute-2027-04-25@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270425
-SUMMARY:🌿 Palm Sunday (17 Parmoute)
-DTEND;VALUE=DATE:20270426
-DESCRIPTION:Tune: Hosanna. 17 Parmoute 1743 AM - Triumphal entry of Christ 
- into Jerusalem - Holy Week begins
-TRANSP:TRANSPARENT
-UID:palm-sunday-17-parmoute-2027-04-25@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270429
 SUMMARY:🍞 Covenant Thursday (21 Parmoute)
 DTEND;VALUE=DATE:20270430
-DESCRIPTION:Tune: Joyful. 21 Parmoute 1743 AM - The Last Supper, institutio
- n of the Holy Eucharist
+DESCRIPTION:21 Parmoute 1743 AM - The Last Supper, institution of the Holy 
+ Eucharist
 TRANSP:TRANSPARENT
 UID:covenant-thursday-21-parmoute-2027-04-29@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270429
-SUMMARY:🍞 Covenant Thursday (21 Parmoute)
-DTEND;VALUE=DATE:20270430
-DESCRIPTION:Tune: Joyful. 21 Parmoute 1743 AM - The Last Supper, institutio
- n of the Holy Eucharist
-TRANSP:TRANSPARENT
-UID:covenant-thursday-21-parmoute-2027-04-29@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270502
 SUMMARY:🌅 The Glorious Resurrection (24 Parmoute)
 DTEND;VALUE=DATE:20270503
@@ -237,18 +127,7 @@ TRANSP:TRANSPARENT
 UID:the-glorious-resurrection-24-parmoute-2027-05-02@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270502
-SUMMARY:🌅 The Glorious Resurrection (24 Parmoute)
-DTEND;VALUE=DATE:20270503
-DESCRIPTION:Tune: Joyful. 24 Parmoute 1743 AM - The Resurrection of our Lor
- d Jesus Christ from the dead! Xristos Anesti, Alithos Anesti! Pikhristos A
- ftonf, Khen O Methmi Aftonf!
-TRANSP:TRANSPARENT
-UID:the-glorious-resurrection-24-parmoute-2027-05-02@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270507
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Parmoute]
 DTEND;VALUE=DATE:20270508
@@ -257,47 +136,27 @@ TRANSP:TRANSPARENT
 UID:29th-29-parmoute-2027-05-07@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270509
 SUMMARY:🟡 Thomas Sunday (1 Pashons)
 DTEND;VALUE=DATE:20270510
-DESCRIPTION:Tune: Joyful. 1 Pashons 1743 AM - Jesus appears to Thomas - Ble
- ssed are those who have not seen
+DESCRIPTION:1 Pashons 1743 AM - Jesus appears to Thomas - Blessed are those
+  who have not seen
 TRANSP:TRANSPARENT
 UID:thomas-sunday-1-pashons-2027-05-09@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270509
-SUMMARY:🟡 Thomas Sunday (1 Pashons)
-DTEND;VALUE=DATE:20270510
-DESCRIPTION:Tune: Joyful. 1 Pashons 1743 AM - Jesus appears to Thomas - Ble
- ssed are those who have not seen
-TRANSP:TRANSPARENT
-UID:thomas-sunday-1-pashons-2027-05-09@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270601
 SUMMARY:⛪ Holy Family to Egypt (24 Pashons)
 DTEND;VALUE=DATE:20270602
-DESCRIPTION:Tune: Joyful. 24 Pashons 1743 AM - Flight of the Holy Family in
- to Egypt (Matthew 2:13-15)
+DESCRIPTION:24 Pashons 1743 AM - Flight of the Holy Family into Egypt (Matt
+ hew 2:13-15)
 TRANSP:TRANSPARENT
 UID:holy-family-to-egypt-24-pashons-2027-06-01@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270601
-SUMMARY:⛪ Holy Family to Egypt (24 Pashons)
-DTEND;VALUE=DATE:20270602
-DESCRIPTION:Tune: Joyful. 24 Pashons 1743 AM - Flight of the Holy Family in
- to Egypt (Matthew 2:13-15)
-TRANSP:TRANSPARENT
-UID:holy-family-to-egypt-24-pashons-2027-06-01@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270606
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Pashons]
 DTEND;VALUE=DATE:20270607
@@ -306,7 +165,7 @@ TRANSP:TRANSPARENT
 UID:29th-29-pashons-2027-06-06@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270610
 SUMMARY:☁ Feast of Ascension (3 Paone)
 DTEND;VALUE=DATE:20270611
@@ -316,17 +175,7 @@ TRANSP:TRANSPARENT
 UID:feast-of-ascension-3-paone-2027-06-10@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270610
-SUMMARY:☁ Feast of Ascension (3 Paone)
-DTEND;VALUE=DATE:20270611
-DESCRIPTION:Tune: Joyful. 3 Paone 1743 AM - Ascension of our Lord 40 days a
- fter Resurrection
-TRANSP:TRANSPARENT
-UID:feast-of-ascension-3-paone-2027-06-10@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270620
 SUMMARY:🔥 Feast of Pentecost (13 Paone)
 DTEND;VALUE=DATE:20270621
@@ -336,17 +185,7 @@ TRANSP:TRANSPARENT
 UID:feast-of-pentecost-13-paone-2027-06-20@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270620
-SUMMARY:🔥 Feast of Pentecost (13 Paone)
-DTEND;VALUE=DATE:20270621
-DESCRIPTION:Tune: Joyful. 13 Paone 1743 AM - Descent of the Holy Spirit upo
- n the Apostles (Acts 2)
-TRANSP:TRANSPARENT
-UID:feast-of-pentecost-13-paone-2027-06-20@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270706
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Paone]
 DTEND;VALUE=DATE:20270707
@@ -355,27 +194,17 @@ TRANSP:TRANSPARENT
 UID:29th-29-paone-2027-07-06@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270712
 SUMMARY:✨ Sts. Peter and Paul (5 Epep)
 DTEND;VALUE=DATE:20270713
-DESCRIPTION:Tune: Joyful. 5 Epep 1743 AM - Chief Apostles - feast celebrati
- ng their apostolic witness
+DESCRIPTION:5 Epep 1743 AM - Chief Apostles - feast celebrating their apost
+ olic witness
 TRANSP:TRANSPARENT
 UID:sts-peter-and-paul-5-epep-2027-07-12@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270712
-SUMMARY:✨ Sts. Peter and Paul (5 Epep)
-DTEND;VALUE=DATE:20270713
-DESCRIPTION:Tune: Joyful. 5 Epep 1743 AM - Chief Apostles - feast celebrati
- ng their apostolic witness
-TRANSP:TRANSPARENT
-UID:sts-peter-and-paul-5-epep-2027-07-12@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270805
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Epep]
 DTEND;VALUE=DATE:20270806
@@ -384,47 +213,27 @@ TRANSP:TRANSPARENT
 UID:29th-29-epep-2027-08-05@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270819
 SUMMARY:✨ Transfiguration (13 Mesore)
 DTEND;VALUE=DATE:20270820
-DESCRIPTION:Tune: Joyful. 13 Mesore 1743 AM - Transfiguration of Christ on 
- Mount Tabor (Matt 17:1-8)
+DESCRIPTION:13 Mesore 1743 AM - Transfiguration of Christ on Mount Tabor (M
+ att 17:1-8)
 TRANSP:TRANSPARENT
 UID:transfiguration-13-mesore-2027-08-19@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270819
-SUMMARY:✨ Transfiguration (13 Mesore)
-DTEND;VALUE=DATE:20270820
-DESCRIPTION:Tune: Joyful. 13 Mesore 1743 AM - Transfiguration of Christ on 
- Mount Tabor (Matt 17:1-8)
-TRANSP:TRANSPARENT
-UID:transfiguration-13-mesore-2027-08-19@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270822
 SUMMARY:🌹 Assumption of St. Mary (16 Mesore)
 DTEND;VALUE=DATE:20270823
-DESCRIPTION:Tune: Joyful. 16 Mesore 1743 AM - Assumption of the Blessed Vir
- gin Mary into heaven
+DESCRIPTION:16 Mesore 1743 AM - Assumption of the Blessed Virgin Mary into 
+ heaven
 TRANSP:TRANSPARENT
 UID:assumption-of-st-mary-16-mesore-2027-08-22@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270822
-SUMMARY:🌹 Assumption of St. Mary (16 Mesore)
-DTEND;VALUE=DATE:20270823
-DESCRIPTION:Tune: Joyful. 16 Mesore 1743 AM - Assumption of the Blessed Vir
- gin Mary into heaven
-TRANSP:TRANSPARENT
-UID:assumption-of-st-mary-16-mesore-2027-08-22@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270904
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Mesore]
 DTEND;VALUE=DATE:20270905
@@ -433,85 +242,45 @@ TRANSP:TRANSPARENT
 UID:29th-29-mesore-2027-09-04@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270912
 SUMMARY:🌟 Nayrouz (1 Thoout)
 DTEND;VALUE=DATE:20270913
-DESCRIPTION:Tune: Joyful. 1 Thoout 1744 AM - Feast of the Martyrs - Coptic 
- New Year 1744 AM
+DESCRIPTION:1 Thoout 1744 AM - Feast of the Martyrs - Coptic New Year 1744 
+ AM
 TRANSP:TRANSPARENT
 UID:nayrouz-1-thoout-2027-09-12@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270912
-SUMMARY:🌟 Nayrouz (1 Thoout)
-DTEND;VALUE=DATE:20270913
-DESCRIPTION:Tune: Joyful. 1 Thoout 1744 AM - Feast of the Martyrs - Coptic 
- New Year 1744 AM
-TRANSP:TRANSPARENT
-UID:nayrouz-1-thoout-2027-09-12@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270928
 SUMMARY:✝ Feast of the Cross (Day 1) (17 Thoout)
 DTEND;VALUE=DATE:20270929
-DESCRIPTION:Tune: Hosanna. 17 Thoout 1744 AM - Discovery of the True Cross 
- - three-day celebration
+DESCRIPTION:17 Thoout 1744 AM - Discovery of the True Cross - three-day cel
+ ebration
 TRANSP:TRANSPARENT
 UID:feast-of-the-cross-day-1-17-thoout-2027-09-28@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270928
-SUMMARY:✝ Feast of the Cross (Day 1) (17 Thoout)
-DTEND;VALUE=DATE:20270929
-DESCRIPTION:Tune: Hosanna. 17 Thoout 1744 AM - Discovery of the True Cross 
- - three-day celebration
-TRANSP:TRANSPARENT
-UID:feast-of-the-cross-day-1-17-thoout-2027-09-28@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270929
 SUMMARY:✝ Feast of the Cross (Day 2) (18 Thoout)
 DTEND;VALUE=DATE:20270930
-DESCRIPTION:Tune: Hosanna. 18 Thoout 1744 AM - Feast of the Cross continues
+DESCRIPTION:18 Thoout 1744 AM - Feast of the Cross continues
 TRANSP:TRANSPARENT
 UID:feast-of-the-cross-day-2-18-thoout-2027-09-29@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270929
-SUMMARY:✝ Feast of the Cross (Day 2) (18 Thoout)
-DTEND;VALUE=DATE:20270930
-DESCRIPTION:Tune: Hosanna. 18 Thoout 1744 AM - Feast of the Cross continues
-TRANSP:TRANSPARENT
-UID:feast-of-the-cross-day-2-18-thoout-2027-09-29@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20270930
 SUMMARY:✝ Feast of the Cross (Day 3) (19 Thoout)
 DTEND;VALUE=DATE:20271001
-DESCRIPTION:Tune: Hosanna. 19 Thoout 1744 AM - Third day of the Feast of th
- e Cross
+DESCRIPTION:19 Thoout 1744 AM - Third day of the Feast of the Cross
 TRANSP:TRANSPARENT
 UID:feast-of-the-cross-day-3-19-thoout-2027-09-30@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
-DTSTART;VALUE=DATE:20270930
-SUMMARY:✝ Feast of the Cross (Day 3) (19 Thoout)
-DTEND;VALUE=DATE:20271001
-DESCRIPTION:Tune: Hosanna. 19 Thoout 1744 AM - Third day of the Feast of th
- e Cross
-TRANSP:TRANSPARENT
-UID:feast-of-the-cross-day-3-19-thoout-2027-09-30@coptic-calendar
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20271010
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Thoout]
 DTEND;VALUE=DATE:20271011
@@ -520,7 +289,7 @@ TRANSP:TRANSPARENT
 UID:29th-29-thoout-2027-10-10@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20271109
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Paope]
 DTEND;VALUE=DATE:20271110
@@ -529,7 +298,7 @@ TRANSP:TRANSPARENT
 UID:29th-29-paope-2027-11-09@coptic-calendar
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T000920Z
+DTSTAMP:20261202T032749Z
 DTSTART;VALUE=DATE:20271209
 SUMMARY:📣 Annunciation, Nativity, Resurrection [29 Hator]
 DTEND;VALUE=DATE:20271210
