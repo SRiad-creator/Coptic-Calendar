@@ -27,6 +27,15 @@ const YEAR_CONFIG = {
         holy50Start: new Date(2027, 4, 2),  // May 2, 2027
         holy50End: new Date(2027, 5, 20),   // Jun 20, 2027
         getData: () => CALENDAR_DATA,
+        // Katameros Sunday labels that differ from the plain calendar week (per Coptic Reader):
+        // the Meshir Sundays move one week earlier because the Sunday before Lent takes the 4th slot.
+        sundayLabels: {
+            '2027-02-07': '1st Sunday of Meshir',
+            '2027-02-14': '2nd Sunday of Meshir',
+            '2027-02-21': '3rd Sunday of Meshir',
+            '2027-02-28': '4th Sunday of Meshir',
+            '2027-03-07': 'Sunday before the Great Fast'
+        },
         ics: {
             all:     { href: 'coptic_calendar_2027.ics', download: 'Coptic_Calendar_2027.ics' },
             feasts:  { href: 'coptic_feasts.ics',        download: 'Coptic_Feasts_2027.ics' },
@@ -219,9 +228,11 @@ function buildCalendarGrid(monthData) {
                 const kiahkLabel = `${weekNum}${kiahkOrdSuffix} Sunday of Kiahk`;
                 gospelLabel = `<div class="gospel-label">${kiahkLabel}${title ? ' — ' + title : ''}</div>`;
             }
-            // All other Sundays — just Coptic week label
+            // All other Sundays — Coptic week label (or Katameros override)
             else {
-                gospelLabel = `<div class="gospel-label">${copticWeekLabel}</div>`;
+                const iso = `${monthData.year}-${String(m + 1).padStart(2, '0')}-${String(dayNum).padStart(2, '0')}`;
+                const override = cfg.sundayLabels && cfg.sundayLabels[iso];
+                gospelLabel = `<div class="gospel-label">${override || copticWeekLabel}</div>`;
             }
         }
 
