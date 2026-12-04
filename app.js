@@ -12,11 +12,12 @@ const YEAR_CONFIG = {
         holy50End: new Date(2026, 4, 31),   // May 31, 2026
         getData: () => (typeof CALENDAR_DATA_2026 !== 'undefined' ? CALENDAR_DATA_2026 : CALENDAR_DATA),
         ics: {
-            all:     { href: 'coptic_calendar_2026.ics', download: 'Coptic_Calendar_2026.ics' },
-            feasts:  { href: 'coptic_feasts_2026.ics',   download: 'Coptic_Feasts_2026.ics' },
-            saints:  { href: 'coptic_saints_2026.ics',   download: 'Coptic_Saints_2026.ics' },
-            sundays: { href: 'coptic_sundays_2026.ics',  download: 'Coptic_Sundays_2026.ics' },
-            fasts:   { href: 'coptic_fasts_2026.ics',    download: 'Coptic_Fasts_2026.ics' }
+            all:        { href: 'coptic_calendar_2026.ics',   download: 'Coptic_Calendar_2026.ics' },
+            feasts:     { href: 'coptic_feasts_2026.ics',     download: 'Coptic_Feasts_2026.ics' },
+            saints:     { href: 'coptic_saints_2026.ics',     download: 'Coptic_Saints_2026.ics' },
+            sundays:    { href: 'coptic_sundays_2026.ics',    download: 'Coptic_Sundays_2026.ics' },
+            fasts:      { href: 'coptic_fasts_2026.ics',      download: 'Coptic_Fasts_2026.ics' },
+            synaxarium: { href: 'coptic_synaxarium_2026.ics', download: 'Coptic_Daily_Synaxarium_2026.ics' }
         }
     },
     2027: {
@@ -37,11 +38,12 @@ const YEAR_CONFIG = {
             '2027-03-07': 'Sunday before the Great Fast'
         },
         ics: {
-            all:     { href: 'coptic_calendar_2027.ics', download: 'Coptic_Calendar_2027.ics' },
-            feasts:  { href: 'coptic_feasts.ics',        download: 'Coptic_Feasts_2027.ics' },
-            saints:  { href: 'coptic_saints.ics',        download: 'Coptic_Saints_2027.ics' },
-            sundays: { href: 'coptic_sundays.ics',       download: 'Coptic_Sundays_2027.ics' },
-            fasts:   { href: 'coptic_fasts.ics',         download: 'Coptic_Fasts_2027.ics' }
+            all:        { href: 'coptic_calendar_2027.ics',   download: 'Coptic_Calendar_2027.ics' },
+            feasts:     { href: 'coptic_feasts.ics',          download: 'Coptic_Feasts_2027.ics' },
+            saints:     { href: 'coptic_saints.ics',          download: 'Coptic_Saints_2027.ics' },
+            sundays:    { href: 'coptic_sundays.ics',         download: 'Coptic_Sundays_2027.ics' },
+            fasts:      { href: 'coptic_fasts.ics',           download: 'Coptic_Fasts_2027.ics' },
+            synaxarium: { href: 'coptic_synaxarium_2027.ics', download: 'Coptic_Daily_Synaxarium_2027.ics' }
         }
     }
 };
@@ -430,7 +432,8 @@ function setYear(year, updateUrl = true) {
         ['feastsCalBtn', cfg.ics.feasts],
         ['saintsCalBtn', cfg.ics.saints],
         ['sundaysCalBtn', cfg.ics.sundays],
-        ['fastsCalBtn', cfg.ics.fasts]
+        ['fastsCalBtn', cfg.ics.fasts],
+        ['synaxCalBtn', cfg.ics.synaxarium]
     ];
     linkMap.forEach(([id, info]) => {
         const el = document.getElementById(id);
