@@ -1,4 +1,4 @@
-const CACHE_NAME = 'coptic-calendar-v49';
+const CACHE_NAME = 'coptic-calendar-v50';
 const urlsToCache = [
     '/Coptic-Calendar/',
     '/Coptic-Calendar/index.html',
