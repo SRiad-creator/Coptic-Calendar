@@ -1,0 +1,4174 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Coptic Orthodox Daily Synaxarium 2026//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coptic Daily Synaxarium 2026
+X-WR-TIMEZONE:Australia/Sydney
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260101
+SUMMARY:📖 Departure of David, the Prophet and King (+1 more) (23 Kiahk)
+DTEND;VALUE=DATE:20260102
+DESCRIPTION:23 Kiahk 1742 AM - The Departure of David, the Prophet and King
+  | The Departure of St. Timothy, the Anchorite
+TRANSP:TRANSPARENT
+UID:synaxarium-20260101@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260102
+SUMMARY:📖 Martyrdom of St. Ignatius, Theophorus, Patriarch of Antioch (2
+ 4 Kiahk)
+DTEND;VALUE=DATE:20260103
+DESCRIPTION:24 Kiahk 1742 AM - The Martyrdom of St. Ignatius, Theophorus, P
+ atriarch of Antioch
+TRANSP:TRANSPARENT
+UID:synaxarium-20260102@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260103
+SUMMARY:📖 Departure of St. John Kama (Khame), the Priest (+1 more) (25 K
+ iahk)
+DTEND;VALUE=DATE:20260104
+DESCRIPTION:25 Kiahk 1742 AM - The Departure of St. John Kama (Khame), the 
+ Priest | The Departure of St. Abshai of Mount Toud
+TRANSP:TRANSPARENT
+UID:synaxarium-20260103@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260104
+SUMMARY:📖 Martyrdom of St. Anastasia (+1 more) (26 Kiahk)
+DTEND;VALUE=DATE:20260105
+DESCRIPTION:26 Kiahk 1742 AM - The Martyrdom of St. Anastasia | The Consecr
+ ation of the Church of the Two Martyrs Anba Bishay and Anba Peter
+TRANSP:TRANSPARENT
+UID:synaxarium-20260104@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260105
+SUMMARY:📖 Martyrdom of Anba "Bisadi" (Psote), Bishop of Psoi (27 Kiahk)
+DTEND;VALUE=DATE:20260106
+DESCRIPTION:27 Kiahk 1742 AM - The Martyrdom of Anba "Bisadi" (Psote), Bish
+ op of Psoi
+TRANSP:TRANSPARENT
+UID:synaxarium-20260105@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260106
+SUMMARY:📖 Paramoun of the Holy Nativity Feast (+2 more) (28 Kiahk)
+DTEND;VALUE=DATE:20260107
+DESCRIPTION:28 Kiahk 1742 AM - The Paramoun of the Holy Nativity Feast | Th
+ e Martyrdom of 150 Men and 24 Women from the City of Ansena | The Grand Op
+ ening of the Cathedral of the Nativity of Christ
+TRANSP:TRANSPARENT
+UID:synaxarium-20260106@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260107
+SUMMARY:📖 Feast of the Glorified Birth of Our Lord Jesus Christ (Christm
+ as) (+1 more) (29 Kiahk)
+DTEND;VALUE=DATE:20260108
+DESCRIPTION:29 Kiahk 1742 AM - The Feast of the Glorified Birth of Our Lord
+  Jesus Christ (Christmas) | The commemoration of the Martyrs of Akhmeem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260107@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260108
+SUMMARY:📖 Departure of St. John (Youannis), the Hegumen of Scetis (+3 mo
+ re) (30 Kiahk)
+DTEND;VALUE=DATE:20260109
+DESCRIPTION:30 Kiahk 1742 AM - The Departure of St. John (Youannis), the He
+ gumen of Scetis | The Adoration of the Wise men (Magi) for the Savior | Th
+ e Martyrdom of the Saint the Hegumen Michael el-Tokhy | The Martyrdom of Z
+ acharias the Child and His Companions in Akhmeem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260108@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260109
+SUMMARY:📖 Martyrdom of St. Stephen the Archdeacon (+2 more) (1 Tobe)
+DTEND;VALUE=DATE:20260110
+DESCRIPTION:1 Tobe 1742 AM - The Martyrdom of St. Stephen the Archdeacon | 
+ The Martyrdom of St. Lawindianus (Leontius) | The Martyrdom of St. Dioscor
+ us and his Brother Esculapius
+TRANSP:TRANSPARENT
+UID:synaxarium-20260109@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260110
+SUMMARY:📖 Departure of Anba Theonas, 16th Pope of Alexandria (+2 more) (
+ 2 Tobe)
+DTEND;VALUE=DATE:20260111
+DESCRIPTION:2 Tobe 1742 AM - The Departure of Anba Theonas, 16th Pope of Al
+ exandria | The Martyrdom of St. Callinicus, Bishop of Oseem | The Departur
+ e of Anba Youna
+TRANSP:TRANSPARENT
+UID:synaxarium-20260110@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260111
+SUMMARY:📖 Martyrdom of the Children of Bethlehem (3 Tobe)
+DTEND;VALUE=DATE:20260112
+DESCRIPTION:3 Tobe 1742 AM - The Martyrdom of the Children of Bethlehem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260111@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260112
+SUMMARY:📖 Departure of St. John the Evangelist (4 Tobe)
+DTEND;VALUE=DATE:20260113
+DESCRIPTION:4 Tobe 1742 AM - The Departure of St. John the Evangelist
+TRANSP:TRANSPARENT
+UID:synaxarium-20260112@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260113
+SUMMARY:📖 Martyrdom of St. Eusegnius (Eugenius) the Soldier (+3 more) (5
+  Tobe)
+DTEND;VALUE=DATE:20260114
+DESCRIPTION:5 Tobe 1742 AM - The Martyrdom of St. Eusegnius (Eugenius) the 
+ Soldier | The Martyrdom of St. Banikarous (Panekyris, the Persian) | The D
+ eparture of Pope Theodosius II, the 79th Pope of Alexandria | The Departur
+ e of Pope Mettaos I (Matthew), the 87th Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260113@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260114
+SUMMARY:📖 Honorable Feast of Circumcision (+7 more) (6 Tobe)
+DTEND;VALUE=DATE:20260115
+DESCRIPTION:6 Tobe 1742 AM - The Honorable Feast of Circumcision | The Comm
+ emoration of the Ascension of the Prophet Elijah alive into Heaven | The M
+ artyrdom of the Four Archons in Esna | The Departure of Pope Marcianus, 8t
+ h Patriarch of Alexandria | The Departure of Pope Mark III, 73rd Patriarch
+  of Alexandria | The Departure of Pope Gabriel III, 77th Patriarch of Alex
+ andria | The Departure of St. Basil the Great, the Archbishop of Caesarea,
+  Cappadocia | The Consecration of the Church of St. Isaac of Tiphre
+TRANSP:TRANSPARENT
+UID:synaxarium-20260114@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260115
+SUMMARY:📖 Departure of St. Silvester, Pope of Rome (7 Tobe)
+DTEND;VALUE=DATE:20260116
+DESCRIPTION:7 Tobe 1742 AM - The Departure of St. Silvester, Pope of Rome
+TRANSP:TRANSPARENT
+UID:synaxarium-20260115@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260116
+SUMMARY:📖 Return of the Head of St. Mark the Apostle (+4 more) (8 Tobe)
+DTEND;VALUE=DATE:20260117
+DESCRIPTION:8 Tobe 1742 AM - The Return of the Head of St. Mark the Apostle
+  | The Departure of Pope Andronicus, 37th Pope of Alexandria | The Departu
+ re of Pope Benjamin I, 38th Pope of Alexandria | The Departure of Pope Gab
+ riel V, 88th Pope of Alexandria | The Consecration of the Church of St. Ma
+ carius the Great
+TRANSP:TRANSPARENT
+UID:synaxarium-20260116@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260117
+SUMMARY:📖 Departure of St. Abraam, Friend of Abba Gawarga (+1 more) (9 T
+ obe)
+DTEND;VALUE=DATE:20260118
+DESCRIPTION:9 Tobe 1742 AM - The Departure of St. Abraam, Friend of Abba Ga
+ warga | The Departure of the Saint Abba Phees
+TRANSP:TRANSPARENT
+UID:synaxarium-20260117@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260118
+SUMMARY:📖 Paramouni of the Honorable Theophany Feast (Epiphany) (+1 more
+ ) (10 Tobe)
+DTEND;VALUE=DATE:20260119
+DESCRIPTION:10 Tobe 1742 AM - Paramouni of the Honorable Theophany Feast (E
+ piphany) | The Departure of St. Justus, Disciple of Anba Samuel the confes
+ sor
+TRANSP:TRANSPARENT
+UID:synaxarium-20260118@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260119
+SUMMARY:📖 Theophany Feast of Our Lord, Epiphany (Baptism of the Lord Chr
+ ist) (+2 more) (11 Tobe)
+DTEND;VALUE=DATE:20260120
+DESCRIPTION:11 Tobe 1742 AM - The Theophany Feast of Our Lord, Epiphany (Ba
+ ptism of the Lord Christ) | The Departure of Pope Youannes (John) VI, 74th
+  Patriarch of Alexandria | The Departure of Pope Benjamin II, 82nd Patriar
+ ch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260119@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260120
+SUMMARY:📖 Second day of the feast of Holy Theophany (+3 more) (12 Tobe)
+DTEND;VALUE=DATE:20260121
+DESCRIPTION:12 Tobe 1742 AM - The Second day of the feast of Holy Theophany
+  | The Commemoration of the Honorable Archangel Michael | The Martyrdom of
+  St. Theodore El-Mishreke (Oriental) | The Martyrdom of St. Anatolius
+TRANSP:TRANSPARENT
+UID:synaxarium-20260120@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260121
+SUMMARY:📖 Feast of the Wedding at Cana of Galilee (+2 more) (13 Tobe)
+DTEND;VALUE=DATE:20260122
+DESCRIPTION:13 Tobe 1742 AM - The Feast of the Wedding at Cana of Galilee |
+  The Martyrdom of St. Demiana | The Departure of St. Theophilus, the Monk
+TRANSP:TRANSPARENT
+UID:synaxarium-20260121@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260122
+SUMMARY:📖 Departure of St. Archelides the monk (+2 more) (14 Tobe)
+DTEND;VALUE=DATE:20260123
+DESCRIPTION:14 Tobe 1742 AM - The Departure of St. Archelides the monk | Th
+ e Martyrdom of St. Mahrati (Mohrael) | The Departure of St. Maximus, the B
+ rother of St. Dometius
+TRANSP:TRANSPARENT
+UID:synaxarium-20260122@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260123
+SUMMARY:📖 Departure of Obadiah, the Prophet (15 Tobe)
+DTEND;VALUE=DATE:20260124
+DESCRIPTION:15 Tobe 1742 AM - The Departure of Obadiah, the Prophet
+TRANSP:TRANSPARENT
+UID:synaxarium-20260123@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260124
+SUMMARY:📖 Martyrdom of St. Philotheus (+1 more) (16 Tobe)
+DTEND;VALUE=DATE:20260125
+DESCRIPTION:16 Tobe 1742 AM - The Martyrdom of St. Philotheus | The Departu
+ re of Pope John IV, 48th patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260124@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260125
+SUMMARY:📖 Departure of St. Dometius, the Brother of St. Maximus (+1 more
+ ) (17 Tobe)
+DTEND;VALUE=DATE:20260126
+DESCRIPTION:17 Tobe 1742 AM - The Departure of St. Dometius, the Brother of
+  St. Maximus | The Departure of Anba Yusab el-Abbah, Bishop of Girga
+TRANSP:TRANSPARENT
+UID:synaxarium-20260125@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260126
+SUMMARY:📖 Departure of St. James, Bishop of Nisibis (+2 more) (18 Tobe)
+DTEND;VALUE=DATE:20260127
+DESCRIPTION:18 Tobe 1742 AM - The Departure of St. James, Bishop of Nisibis
+  | The commemoration of Mary and Martha, the Sisters of the Beloved Lazaru
+ s | The Departure of Anba Andrew (Andras), known as Abou El-Leef
+TRANSP:TRANSPARENT
+UID:synaxarium-20260126@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260127
+SUMMARY:📖 Discovery of the Relics of St. Abahour (Pihour), St. Bisoura (
+ Pisoura) and their Mother Ampera (Asra) (19 Tobe)
+DTEND;VALUE=DATE:20260128
+DESCRIPTION:19 Tobe 1742 AM - The Discovery of the Relics of St. Abahour (P
+ ihour), St. Bisoura (Pisoura) and their Mother Ampera (Asra)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260127@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260128
+SUMMARY:📖 Departure of St. Prochorus, One of the Seventy Disciples (+3 m
+ ore) (20 Tobe)
+DTEND;VALUE=DATE:20260129
+DESCRIPTION:20 Tobe 1742 AM - The Departure of St. Prochorus, One of the Se
+ venty Disciples | The Martyrdom of Anba Kloag (Bagoug), the Priest | The M
+ artyrdom of St. Behna (Bahnou) | The Commemoration of the Consecration of 
+ the Church of St. John, the Owner of the Golden Gospel
+TRANSP:TRANSPARENT
+UID:synaxarium-20260128@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260129
+SUMMARY:📖 Departure of the Virgin St. Mary, the Mother of God (+1 more) 
+ (21 Tobe)
+DTEND;VALUE=DATE:20260130
+DESCRIPTION:21 Tobe 1742 AM - The Departure of the Virgin St. Mary, the Mot
+ her of God | The Departure of St. Hilaria, the Daughter of Emperor Zeno
+TRANSP:TRANSPARENT
+UID:synaxarium-20260129@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260130
+SUMMARY:📖 Departure of the Great Saint Anba Anthony (Antonius) the Fathe
+ r of all Monks (22 Tobe)
+DTEND;VALUE=DATE:20260131
+DESCRIPTION:22 Tobe 1742 AM - The Departure of the Great Saint Anba Anthony
+  (Antonius) the Father of all Monks
+TRANSP:TRANSPARENT
+UID:synaxarium-20260130@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260131
+SUMMARY:📖 Martyrdom of St. Timothy the Apostle (+1 more) (23 Tobe)
+DTEND;VALUE=DATE:20260201
+DESCRIPTION:23 Tobe 1742 AM - The Martyrdom of St. Timothy the Apostle | Th
+ e Departure of Pope Cyril (Kyrillos) IV, 110th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260131@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260201
+SUMMARY:📖 Departure of St. Mary the Ascetic (The Shut-In) (+1 more) (24 
+ Tobe)
+DTEND;VALUE=DATE:20260202
+DESCRIPTION:24 Tobe 1742 AM - The Departure of St. Mary the Ascetic (The Sh
+ ut-In) | The Martyrdom of Anba Bisada the Priest
+TRANSP:TRANSPARENT
+UID:synaxarium-20260201@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260202
+SUMMARY:📖 Departure of St. Peter of Scetis (the Ascetic) (+1 more) (25 T
+ obe)
+DTEND;VALUE=DATE:20260203
+DESCRIPTION:25 Tobe 1742 AM - The Departure of St. Peter of Scetis (the Asc
+ etic) | The Martyrdom of St. Askala (Asela)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260202@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260203
+SUMMARY:📖 Martyrdom of the Forty-Nine Saints, the Elders of Shiheet (Sce
+ tis) (+2 more) (26 Tobe)
+DTEND;VALUE=DATE:20260204
+DESCRIPTION:26 Tobe 1742 AM - The Martyrdom of the Forty-Nine Saints, the E
+ lders of Shiheet (Scetis) | The Martyrdom of St. Bagoush | The Departure o
+ f St. Anastasia
+TRANSP:TRANSPARENT
+UID:synaxarium-20260203@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260204
+SUMMARY:📖 Commemoration of the Honorable Archangel Suriel (+3 more) (27 
+ Tobe)
+DTEND;VALUE=DATE:20260205
+DESCRIPTION:27 Tobe 1742 AM - The Commemoration of the Honorable Archangel 
+ Suriel | The Martyrdom of St. Abe-Fam the Soldier (St. Phoebammon) | The M
+ artyrdom of St. Serapion | The Translocation of the Relics of St. Timothy 
+ the Apostle
+TRANSP:TRANSPARENT
+UID:synaxarium-20260204@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260205
+SUMMARY:📖 Martyrdom of the Saint Anba Kaou (+2 more) (28 Tobe)
+DTEND;VALUE=DATE:20260206
+DESCRIPTION:28 Tobe 1742 AM - The Martyrdom of the Saint Anba Kaou | The Ma
+ rtyrdom of St. Clement, Bishop of Angora | The Martyrdom of St. Babylas (P
+ hilyas) Bishop of Thmoui (Tamai) El-Amdid
+TRANSP:TRANSPARENT
+UID:synaxarium-20260205@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260206
+SUMMARY:📖 Departure of St. Eksanie (St. Xene) (+1 more) (29 Tobe)
+DTEND;VALUE=DATE:20260207
+DESCRIPTION:29 Tobe 1742 AM - The Departure of St. Eksanie (St. Xene) | The
+  Departure of St. Seriakus (Syriacus) the Struggle-mantled
+TRANSP:TRANSPARENT
+UID:synaxarium-20260206@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260207
+SUMMARY:📖 Martyrdom of the Virginal Saints Pistis, Helpis, Agape and the
+ ir Mother Sophia (+2 more) (30 Tobe)
+DTEND;VALUE=DATE:20260208
+DESCRIPTION:30 Tobe 1742 AM - The Martyrdom of the Virginal Saints Pistis, 
+ Helpis, Agape and their Mother Sophia | The Departure of Pope Mina I, the 
+ 47th Patriarch of Alexandria | The Departure of St. Ibrahim el-Rahawy the 
+ Hermit
+TRANSP:TRANSPARENT
+UID:synaxarium-20260207@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260208
+SUMMARY:📖 Commemoration of the Second Universal Council in the city of C
+ onstantinople (+2 more) (1 Meshir)
+DTEND;VALUE=DATE:20260209
+DESCRIPTION:1 Meshir 1742 AM - The Commemoration of the Second Universal Co
+ uncil in the city of Constantinople | The Martyrdom of St. Abadion Bishop 
+ of Ansena | The Consecration of the Church of St. Peter, the Seal of Marty
+ rs in the City of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260208@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260209
+SUMMARY:📖 Departure of the Great Saint Anba Paul, the First Hermit (+1 m
+ ore) (2 Meshir)
+DTEND;VALUE=DATE:20260210
+DESCRIPTION:2 Meshir 1742 AM - The Departure of the Great Saint Anba Paul, 
+ the First Hermit | The Departure of St. Longinus, Abbot of El-Zugag Monast
+ ery and his father St. Lucianus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260209@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260210
+SUMMARY:📖 Departure of St. James, the Monk (+1 more) (3 Meshir)
+DTEND;VALUE=DATE:20260211
+DESCRIPTION:3 Meshir 1742 AM - The Departure of St. James, the Monk | The D
+ eparture of St. Hedra, of the Rock of Banhadab
+TRANSP:TRANSPARENT
+UID:synaxarium-20260210@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260211
+SUMMARY:📖 Martyrdom of St. Agabus, One of the Seventy Disciples (4 Meshi
+ r)
+DTEND;VALUE=DATE:20260212
+DESCRIPTION:4 Meshir 1742 AM - The Martyrdom of St. Agabus, One of the Seve
+ nty Disciples
+TRANSP:TRANSPARENT
+UID:synaxarium-20260211@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260212
+SUMMARY:📖 Commemoration of the Relocation of the Relics of the Forty-Nin
+ e Elders of the Wilderness of Shiheet (+5 more) (5 Meshir)
+DTEND;VALUE=DATE:20260213
+DESCRIPTION:5 Meshir 1742 AM - The Commemoration of the Relocation of the R
+ elics of the Forty-Nine Elders of the Wilderness of Shiheet | The Departur
+ e of St. Agrippinus, 10th Pope of Alexandria | The Departure of the Saint 
+ Anba Bishay the Founder of the Red Monastery | The Departure of St. Apollo
+ , the Companion of Anba Abib | The Martyrdom of St. Hippolytus, Pope of Ro
+ me | The Departure of St. Aba-Noub, the Owner of the Golden Fan
+TRANSP:TRANSPARENT
+UID:synaxarium-20260212@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260213
+SUMMARY:📖 Martyrdom of Sts. Cyrus, John, the Three Virgins and Their Mot
+ her (+2 more) (6 Meshir)
+DTEND;VALUE=DATE:20260214
+DESCRIPTION:6 Meshir 1742 AM - The Martyrdom of Sts. Cyrus, John, the Three
+  Virgins and Their Mother | The Departure of Pope Mark (Marcus) IV, 84th P
+ atriarch of Alexandria | The Departure of St. Zanofios
+TRANSP:TRANSPARENT
+UID:synaxarium-20260213@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260214
+SUMMARY:📖 Departure of St. Alexandros II, 43rd Pope of Alexandria (+1 mo
+ re) (7 Meshir)
+DTEND;VALUE=DATE:20260215
+DESCRIPTION:7 Meshir 1742 AM - The Departure of St. Alexandros II, 43rd Pop
+ e of Alexandria | The Departure of St. Theodorus (Theodore), 45th Pope of 
+ Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260214@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260215
+SUMMARY:📖 Feast of Presenting the Lord Christ to the Temple (+2 more) (8
+  Meshir)
+DTEND;VALUE=DATE:20260216
+DESCRIPTION:8 Meshir 1742 AM - The Feast of Presenting the Lord Christ to t
+ he Temple | The Departure of St. Simeon the Elder | The Commemoration of t
+ he Contemporary Martyrs of the Coptic Church
+TRANSP:TRANSPARENT
+UID:synaxarium-20260215@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260216
+SUMMARY:📖 Departure of St. Barsauma, the Father of the Syrian Monks (+3 
+ more) (9 Meshir)
+DTEND;VALUE=DATE:20260217
+DESCRIPTION:9 Meshir 1742 AM - The Departure of St. Barsauma, the Father of
+  the Syrian Monks | The Martyrdom of St. Paul the Syrian | The Martyrdom o
+ f St. Simeon | The Departure of St. Euphrosyne of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260216@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260217
+SUMMARY:📖 Martyrdom of St. Philo, Bishop of the Persians (+2 more) (10 M
+ eshir)
+DTEND;VALUE=DATE:20260218
+DESCRIPTION:10 Meshir 1742 AM - The Martyrdom of St. Philo, Bishop of the P
+ ersians | The Martyrdom of St. Justus, the Son of Emperor Numerian | The D
+ eparture of St. Isidore of Pelusium
+TRANSP:TRANSPARENT
+UID:synaxarium-20260217@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260218
+SUMMARY:📖 Departure of Pope Yoannis XIII (John), 94th Patriarch of Alexa
+ ndria (+1 more) (11 Meshir)
+DTEND;VALUE=DATE:20260219
+DESCRIPTION:11 Meshir 1742 AM - The Departure of Pope Yoannis XIII (John), 
+ 94th Patriarch of Alexandria | The Martyrdom of St. Fabianus (Fabrianus), 
+ Pope of Rome
+TRANSP:TRANSPARENT
+UID:synaxarium-20260218@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260219
+SUMMARY:📖 Commemoration of the Honorable Archangel Michael (+1 more) (12
+  Meshir)
+DTEND;VALUE=DATE:20260220
+DESCRIPTION:12 Meshir 1742 AM - The Commemoration of the Honorable Archange
+ l Michael | The Departure of St. Gelasius, the Ascetic
+TRANSP:TRANSPARENT
+UID:synaxarium-20260219@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260220
+SUMMARY:📖 Martyrdom of St. Sergius of Atripe, His Father, Mother, Sister
+ , and Many Others with Them (+1 more) (13 Meshir)
+DTEND;VALUE=DATE:20260221
+DESCRIPTION:13 Meshir 1742 AM - The Martyrdom of St. Sergius of Atripe, His
+  Father, Mother, Sister, and Many Others with Them | The Departure of St. 
+ Timothy III, the 32nd Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260220@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260221
+SUMMARY:📖 Departure of St. Severus, Patriarch of Antioch (+1 more) (14 M
+ eshir)
+DTEND;VALUE=DATE:20260222
+DESCRIPTION:14 Meshir 1742 AM - The Departure of St. Severus, Patriarch of 
+ Antioch | The Departure of St. James (Jacob), 50th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260221@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260222
+SUMMARY:📖 Departure of St. Paphnoute, the Monk (+3 more) (15 Meshir)
+DTEND;VALUE=DATE:20260223
+DESCRIPTION:15 Meshir 1742 AM - The Departure of St. Paphnoute, the Monk | 
+ The Martyrdom of the Righteous Zechariah the Prophet the Son of Berechiah,
+  the Son of Iddo | The Martyrdom of Anba Begoul (Pigol) the Priest | The C
+ onsecration of the First Church Dedicated for the Forty Martyrs of Sebaste
+TRANSP:TRANSPARENT
+UID:synaxarium-20260222@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260223
+SUMMARY:📖 Departure of St. Elizabeth, Mother of St. John the Baptist (+2
+  more) (16 Meshir)
+DTEND;VALUE=DATE:20260224
+DESCRIPTION:16 Meshir 1742 AM - The Departure of St. Elizabeth, Mother of S
+ t. John the Baptist | The Departure of Pope Michael III, the 92nd Patriarc
+ h of Alexandria | The Departure of the Hegumen Michael (Mikhael) el-Behair
+ y, el Muharraqy
+TRANSP:TRANSPARENT
+UID:synaxarium-20260223@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260224
+SUMMARY:📖 Martyrdom of St. Mina the Monk (+1 more) (17 Meshir)
+DTEND;VALUE=DATE:20260225
+DESCRIPTION:17 Meshir 1742 AM - The Martyrdom of St. Mina the Monk | The Co
+ nsecration of the Church of St. Castor of Bardanouha
+TRANSP:TRANSPARENT
+UID:synaxarium-20260224@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260225
+SUMMARY:📖 Departure of St. Malatius the Confessor, Patriarch of Antioch 
+ (+1 more) (18 Meshir)
+DTEND;VALUE=DATE:20260226
+DESCRIPTION:18 Meshir 1742 AM - The Departure of St. Malatius the Confessor
+ , Patriarch of Antioch | The Consecration of the Church of St. Paul the Si
+ mple
+TRANSP:TRANSPARENT
+UID:synaxarium-20260225@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260226
+SUMMARY:📖 Commemoration of the Relocation of the Relics of St. Martianus
+  the Monk to Antioch (19 Meshir)
+DTEND;VALUE=DATE:20260227
+DESCRIPTION:19 Meshir 1742 AM - The Commemoration of the Relocation of the 
+ Relics of St. Martianus the Monk to Antioch
+TRANSP:TRANSPARENT
+UID:synaxarium-20260226@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260227
+SUMMARY:📖 Departure of St. Peter II, 21st Patriarch of Alexandria (+1 mo
+ re) (20 Meshir)
+DTEND;VALUE=DATE:20260228
+DESCRIPTION:20 Meshir 1742 AM - The Departure of St. Peter II, 21st Patriar
+ ch of Alexandria | The Martyrdom of the Saints, Basil, Theodore and Timoth
+ y in Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260227@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260228
+SUMMARY:📖 Commemoration of the Virgin St. Mary, the Theotokos (+3 more) 
+ (21 Meshir)
+DTEND;VALUE=DATE:20260301
+DESCRIPTION:21 Meshir 1742 AM - The Commemoration of the Virgin St. Mary, t
+ he Theotokos | The Martyrdom of St. Onesimus, the Disciple of the Apostle 
+ St. Paul | The Departure of St. Gabriel I, 57th Patriarch of Alexandria | 
+ The Departure of St. Zacharias, Bishop of Sakha
+TRANSP:TRANSPARENT
+UID:synaxarium-20260228@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260301
+SUMMARY:📖 Departure of St. Maruta (Marouta) the Bishop (22 Meshir)
+DTEND;VALUE=DATE:20260302
+DESCRIPTION:22 Meshir 1742 AM - The Departure of St. Maruta (Marouta) the B
+ ishop
+TRANSP:TRANSPARENT
+UID:synaxarium-20260301@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260302
+SUMMARY:📖 Martyrdom of St. Eusebius, Son of Basilides the Vizier (23 Mes
+ hir)
+DTEND;VALUE=DATE:20260303
+DESCRIPTION:23 Meshir 1742 AM - The Martyrdom of St. Eusebius, Son of Basil
+ ides the Vizier
+TRANSP:TRANSPARENT
+UID:synaxarium-20260302@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260303
+SUMMARY:📖 Departure of St. Agapetus the Bishop (+1 more) (24 Meshir)
+DTEND;VALUE=DATE:20260304
+DESCRIPTION:24 Meshir 1742 AM - The Departure of St. Agapetus the Bishop | 
+ The Martyrdom of St. Timothy and St. Matthias
+TRANSP:TRANSPARENT
+UID:synaxarium-20260303@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260304
+SUMMARY:📖 Martyrdom of Sts. Philemon, Apphia, and their Son Archippus (+
+ 3 more) (25 Meshir)
+DTEND;VALUE=DATE:20260305
+DESCRIPTION:25 Meshir 1742 AM - The Martyrdom of Sts. Philemon, Apphia, and
+  their Son Archippus | The Martyrdom of St. Quona, in the City of Rome | T
+ he Martyrdom of St. Mina, in the City of Quos | The Departure of St. Abu-F
+ ana in Mount Delga
+TRANSP:TRANSPARENT
+UID:synaxarium-20260304@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260305
+SUMMARY:📖 Departure of the Righteous Hosea, the Prophet (+2 more) (26 Me
+ shir)
+DTEND;VALUE=DATE:20260306
+DESCRIPTION:26 Meshir 1742 AM - The Departure of the Righteous Hosea, the P
+ rophet | The Martyrdom of St. Zadok and the 128 who were with Him | The Ma
+ rtyrdom of the Two Bishops, Tyranius and Silvanus and the Priest Zinopius 
+ and Their Companions in the city of Tyre
+TRANSP:TRANSPARENT
+UID:synaxarium-20260305@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260306
+SUMMARY:📖 Departure of St. Eustathius, Patriarch of Antioch (+1 more) (2
+ 7 Meshir)
+DTEND;VALUE=DATE:20260307
+DESCRIPTION:27 Meshir 1742 AM - The Departure of St. Eustathius, Patriarch 
+ of Antioch | The Martyrdom of St. Perpetua and her Companions
+TRANSP:TRANSPARENT
+UID:synaxarium-20260306@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260307
+SUMMARY:📖 Relocation of the Relics of the Martyr St. Theodore (Tadros), 
+ the Oriental (el-Mishreke) (28 Meshir)
+DTEND;VALUE=DATE:20260308
+DESCRIPTION:28 Meshir 1742 AM - The Relocation of the Relics of the Martyr 
+ St. Theodore (Tadros), the Oriental (el-Mishreke)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260307@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260308
+SUMMARY:📖 Martyrdom of St. Polycarp, Bishop of Smyrna (29 Meshir)
+DTEND;VALUE=DATE:20260309
+DESCRIPTION:29 Meshir 1742 AM - The Martyrdom of St. Polycarp, Bishop of Sm
+ yrna
+TRANSP:TRANSPARENT
+UID:synaxarium-20260308@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260309
+SUMMARY:📖 Appearance of the Head of St. John the Baptist (+1 more) (30 M
+ eshir)
+DTEND;VALUE=DATE:20260310
+DESCRIPTION:30 Meshir 1742 AM - The Appearance of the Head of St. John the 
+ Baptist | The Departure of Pope Kyrollos VI, the 116th Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260309@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260310
+SUMMARY:📖 Martyrdom of St. Makronius and Thecla (+4 more) (1 Paremhotep)
+DTEND;VALUE=DATE:20260311
+DESCRIPTION:1 Paremhotep 1742 AM - The Martyrdom of St. Makronius and Thecl
+ a | The Martyrdom of St. Alexandrus, the Soldier | The Departure of St. Na
+ rcissus, Bishop of Jerusalem | The Departure of Anba Marcura, the Bishop |
+  The Departure of the Monk George (Guirguis) Ebn El-A’ameed known as Ebn
+  el-Makeen
+TRANSP:TRANSPARENT
+UID:synaxarium-20260310@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260311
+SUMMARY:📖 Martyrdom of St. Macrobius (Macrawy) the Bishop (2 Paremhotep)
+DTEND;VALUE=DATE:20260312
+DESCRIPTION:2 Paremhotep 1742 AM - The Martyrdom of St. Macrobius (Macrawy)
+  the Bishop
+TRANSP:TRANSPARENT
+UID:synaxarium-20260311@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260312
+SUMMARY:📖 Departure of the Holy Father Pope Cosmas, 58th Patriarch of Al
+ exandria (+3 more) (3 Paremhotep)
+DTEND;VALUE=DATE:20260313
+DESCRIPTION:3 Paremhotep 1742 AM - The Departure of the Holy Father Pope Co
+ smas, 58th Patriarch of Alexandria | The Martyrdom of St. Porphyry | The D
+ eparture of St. Porphyry, Bishop of Gaza | The Departure of St. Hadid the 
+ priest
+TRANSP:TRANSPARENT
+UID:synaxarium-20260312@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260313
+SUMMARY:📖 Assembly of a Holy Council on the island of Bani-Omar (+1 more
+ ) (4 Paremhotep)
+DTEND;VALUE=DATE:20260314
+DESCRIPTION:4 Paremhotep 1742 AM - The Assembly of a Holy Council on the is
+ land of Bani-Omar | The Martyrdom of St. Haboulyous (Hanulius) the prince
+TRANSP:TRANSPARENT
+UID:synaxarium-20260313@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260314
+SUMMARY:📖 Departure of Anba Serapamon, Hegumen of Abba Yehnis (John) mon
+ astery (+1 more) (5 Paremhotep)
+DTEND;VALUE=DATE:20260315
+DESCRIPTION:5 Paremhotep 1742 AM - The Departure of Anba Serapamon, Hegumen
+  of Abba Yehnis (John) monastery | The Martyrdom of St. Eudoxia (Eutychia)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260314@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260315
+SUMMARY:📖 Martyrdom of St. Dioscorus (+1 more) (6 Paremhotep)
+DTEND;VALUE=DATE:20260316
+DESCRIPTION:6 Paremhotep 1742 AM - The Martyrdom of St. Dioscorus | The Dep
+ arture of the Bishop St. Theodotus, the Confessor.
+TRANSP:TRANSPARENT
+UID:synaxarium-20260315@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260316
+SUMMARY:📖 Martyrdom of Sts. Philemon and Apollonius (+1 more) (7 Paremho
+ tep)
+DTEND;VALUE=DATE:20260317
+DESCRIPTION:7 Paremhotep 1742 AM - The Martyrdom of Sts. Philemon and Apoll
+ onius | The Martyrdom of St. Mary the Israelite
+TRANSP:TRANSPARENT
+UID:synaxarium-20260316@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260317
+SUMMARY:📖 Martyrdom of St. Matthias, the apostle (+3 more) (8 Paremhotep
+ )
+DTEND;VALUE=DATE:20260318
+DESCRIPTION:8 Paremhotep 1742 AM - The Martyrdom of St. Matthias, the apost
+ le | The Departure of St. Julian, the Eleventh Pope of Alexandria | The Ma
+ rtyrdom of St. Arianus, the Governor of Ansena | The Departure of Pope She
+ nouda III, the 117th Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260317@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260318
+SUMMARY:📖 Departure of St. Konan, the Confessor (+1 more) (9 Paremhotep)
+DTEND;VALUE=DATE:20260319
+DESCRIPTION:9 Paremhotep 1742 AM - The Departure of St. Konan, the Confesso
+ r | The Martyrdom of Sts. Andrianus, Martha his wife, Eusebius, Armanius, 
+ and Forty Martyrs
+TRANSP:TRANSPARENT
+UID:synaxarium-20260318@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260319
+SUMMARY:📖 Commemoration of the Appearance of the Honorable Cross (10 Par
+ emhotep)
+DTEND;VALUE=DATE:20260320
+DESCRIPTION:10 Paremhotep 1742 AM - Commemoration of the Appearance of the 
+ Honorable Cross
+TRANSP:TRANSPARENT
+UID:synaxarium-20260319@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260320
+SUMMARY:📖 Martyrdom of St. Basil (Basilius) the Bishop (11 Paremhotep)
+DTEND;VALUE=DATE:20260321
+DESCRIPTION:11 Paremhotep 1742 AM - The Martyrdom of St. Basil (Basilius) t
+ he Bishop
+TRANSP:TRANSPARENT
+UID:synaxarium-20260320@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260321
+SUMMARY:📖 Commemoration of the Honorable Archangel Michael (+4 more) (12
+  Paremhotep)
+DTEND;VALUE=DATE:20260322
+DESCRIPTION:12 Paremhotep 1742 AM - The Commemoration of the Honorable Arch
+ angel Michael | The revealing of the virginity of St. Demetrius, 12th Pope
+  of Alexandria | The Martyrdom of St. Malachi (Malachious) of Palestine | 
+ The Martyrdom of St. Glathinos in Damascus | The Departure of the Saint He
+ gumen Pishoy Kamel
+TRANSP:TRANSPARENT
+UID:synaxarium-20260321@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260322
+SUMMARY:📖 Martyrdom of the Forty Martyrs of Sebaste (+2 more) (13 Paremh
+ otep)
+DTEND;VALUE=DATE:20260323
+DESCRIPTION:13 Paremhotep 1742 AM - The Martyrdom of the Forty Martyrs of S
+ ebaste | The Departure of Pope Dionysius, 14th Patriarch of Alexandria | T
+ he Return of the Great Sts. Anba Macarius the Great and Anba Macarius of A
+ lexandria, from Exile
+TRANSP:TRANSPARENT
+UID:synaxarium-20260322@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260323
+SUMMARY:📖 Martyrdom of the Bishops Eugenius, Agathodorus and Elpidius (+
+ 2 more) (14 Paremhotep)
+DTEND;VALUE=DATE:20260324
+DESCRIPTION:14 Paremhotep 1742 AM - The Martyrdom of the Bishops Eugenius, 
+ Agathodorus and Elpidius | The Martyrdom of St. Shenouda (Sinouti) El Bahn
+ asawy | The Departure of Anba Kyrillos (Cyril) III, 75th Patriarch of Alex
+ andria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260323@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260324
+SUMMARY:📖 Departure of St. Sarah the Nun (+1 more) (15 Paremhotep)
+DTEND;VALUE=DATE:20260325
+DESCRIPTION:15 Paremhotep 1742 AM - The Departure of St. Sarah the Nun | Th
+ e Martyrdom of St. Helias of Ahnas
+TRANSP:TRANSPARENT
+UID:synaxarium-20260324@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260325
+SUMMARY:📖 Apparition of the Virgin St. Mary in the church of St. Demiana
+  in Papadouplo, Shoubra, Cairo, Egypt (+1 more) (16 Paremhotep)
+DTEND;VALUE=DATE:20260326
+DESCRIPTION:16 Paremhotep 1742 AM - The Apparition of the Virgin St. Mary i
+ n the church of St. Demiana in Papadouplo, Shoubra, Cairo, Egypt | The Dep
+ arture of Pope Khail I (Mikhael), 46th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260325@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260326
+SUMMARY:📖 Departure of Lazarus, the beloved of the Lord (+3 more) (17 Pa
+ remhotep)
+DTEND;VALUE=DATE:20260327
+DESCRIPTION:17 Paremhotep 1742 AM - The Departure of Lazarus, the beloved o
+ f the Lord | The Martyrdom of St. Sidhom Bishay in Domiat | The Departure 
+ of St. Basilius, Bishop of Jerusalem | The Commemoration of St. George the
+  ascetic, St. Belasius the martyr, and Anba Joseph the bishop
+TRANSP:TRANSPARENT
+UID:synaxarium-20260326@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260327
+SUMMARY:📖 Martyrdom of St. Isidore, Friend of St. Sina the Soldier (18 P
+ aremhotep)
+DTEND;VALUE=DATE:20260328
+DESCRIPTION:18 Paremhotep 1742 AM - The Martyrdom of St. Isidore, Friend of
+  St. Sina the Soldier
+TRANSP:TRANSPARENT
+UID:synaxarium-20260327@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260328
+SUMMARY:📖 Martyrdom of St. Aristobulus, one of the 70 Apostles (+1 more)
+  (19 Paremhotep)
+DTEND;VALUE=DATE:20260329
+DESCRIPTION:19 Paremhotep 1742 AM - The Martyrdom of St. Aristobulus, one o
+ f the 70 Apostles | The Martyrdom of Sts. Alexander, Agabius and their com
+ panions
+TRANSP:TRANSPARENT
+UID:synaxarium-20260328@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260329
+SUMMARY:📖 Departure of Pope Khail III, 56th Patriarch of Alexandria (+1 
+ more) (20 Paremhotep)
+DTEND;VALUE=DATE:20260330
+DESCRIPTION:20 Paremhotep 1742 AM - The Departure of Pope Khail III, 56th P
+ atriarch of Alexandria | The Commemoration of Raising Lazarus, from the de
+ ad
+TRANSP:TRANSPARENT
+UID:synaxarium-20260329@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260330
+SUMMARY:📖 Commemoration of the Theotokos, the Pure Virgin St. Mary (+2 m
+ ore) (21 Paremhotep)
+DTEND;VALUE=DATE:20260331
+DESCRIPTION:21 Paremhotep 1742 AM - The Commemoration of the Theotokos, the
+  Pure Virgin St. Mary | The visit of the Savior to Bethany and the Consult
+ ation of the chief Priests to kill Lazarus, whom the Lord raised from the 
+ dead | The Martyrdom of Sts. Theodore and Timothy
+TRANSP:TRANSPARENT
+UID:synaxarium-20260330@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260331
+SUMMARY:📖 Departure of St. Kyrollos (Cyril), Bishop of Jerusalem (+2 mor
+ e) (22 Paremhotep)
+DTEND;VALUE=DATE:20260401
+DESCRIPTION:22 Paremhotep 1742 AM - The Departure of St. Kyrollos (Cyril), 
+ Bishop of Jerusalem | The Departure of the Just Man Joseph of Arimathea | 
+ The Departure of St. Michael, Bishop of Naqadah
+TRANSP:TRANSPARENT
+UID:synaxarium-20260331@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260401
+SUMMARY:📖 Departure of the Great Prophet Daniel (23 Paremhotep)
+DTEND;VALUE=DATE:20260402
+DESCRIPTION:23 Paremhotep 1742 AM - The Departure of the Great Prophet Dani
+ el
+TRANSP:TRANSPARENT
+UID:synaxarium-20260401@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260402
+SUMMARY:📖 Apparition of the Pure Virgin St. Mary on her church in Zeiton
+  (+1 more) (24 Paremhotep)
+DTEND;VALUE=DATE:20260403
+DESCRIPTION:24 Paremhotep 1742 AM - The Apparition of the Pure Virgin St. M
+ ary on her church in Zeiton | The Departure of Pope Macarius I, 59th Patri
+ arch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260402@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260403
+SUMMARY:📖 Departure of St. Prisca, One of the Seventy Apostles (+2 more)
+  (25 Paremhotep)
+DTEND;VALUE=DATE:20260404
+DESCRIPTION:25 Paremhotep 1742 AM - The Departure of St. Prisca, One of the
+  Seventy Apostles | The Martyrdom of St. Onesiphorus, one of the Seventy A
+ postles | The Departure of Pope Mattheos III, the One Hundredth Patriarch 
+ of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260403@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260404
+SUMMARY:📖 Departure of St. Euphrasia (Eupraxia), the virgin (+1 more) (2
+ 6 Paremhotep)
+DTEND;VALUE=DATE:20260405
+DESCRIPTION:26 Paremhotep 1742 AM - The Departure of St. Euphrasia (Eupraxi
+ a), the virgin | The Departure of Pope Peter VI, 104th Patriarch of Alexan
+ dria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260404@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260405
+SUMMARY:📖 Commemoration of the Crucifixion of Our Lord Jesus Christ (+2 
+ more) (27 Paremhotep)
+DTEND;VALUE=DATE:20260406
+DESCRIPTION:27 Paremhotep 1742 AM - The Commemoration of the Crucifixion of
+  Our Lord Jesus Christ | The Departure of St. Macarius the Great | The Mar
+ tyrdom of St. Domicos
+TRANSP:TRANSPARENT
+UID:synaxarium-20260405@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260406
+SUMMARY:✝️ Holy Monday (28 Paremhotep)
+DTEND;VALUE=DATE:20260407
+DESCRIPTION:28 Paremhotep 1742 AM - Holy Monday (Synaxarium not read in Lit
+ urgy during Holy Week/Pascha). Coptic date commemorations: The Departure o
+ f Emperor Constantine the Great | The Departure of Pope Peter (Petros) VII
+ , 109th Patriarch of Alexandria | The Departure of Anba Sarabamon, known a
+ s "Abu Tarha" Bishop of El-Menufia
+TRANSP:TRANSPARENT
+UID:synaxarium-20260406@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260407
+SUMMARY:✝️ Holy Tuesday (29 Paremhotep)
+DTEND;VALUE=DATE:20260408
+DESCRIPTION:29 Paremhotep 1742 AM - Holy Tuesday (Synaxarium not read in Li
+ turgy during Holy Week/Pascha). Coptic date commemorations: The Feast of t
+ he Glorious Annunciation | The Commemoration of the Resurrection of the Lo
+ rd Christ from the dead
+TRANSP:TRANSPARENT
+UID:synaxarium-20260407@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260408
+SUMMARY:✝️ Holy Wednesday (30 Paremhotep)
+DTEND;VALUE=DATE:20260409
+DESCRIPTION:30 Paremhotep 1742 AM - Holy Wednesday (Synaxarium not read in 
+ Liturgy during Holy Week/Pascha). Coptic date commemorations: The Commemor
+ ation of the Archangel Gabriel the Announcer | The Departure of Samson, On
+ e of the Judges of Israel | The Commemoration of the Relocation of the Rel
+ ics of St. James the Persian, known as Intercisus or Sawn-Asunder
+TRANSP:TRANSPARENT
+UID:synaxarium-20260408@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260409
+SUMMARY:🍞 Covenant Thursday (1 Parmoute)
+DTEND;VALUE=DATE:20260410
+DESCRIPTION:1 Parmoute 1742 AM - Covenant Thursday (Synaxarium not read in 
+ Liturgy during Holy Week/Pascha). Coptic date commemorations: The Departur
+ e of St. Silvanus the monk | The Departure of Aaron the priest | The Raid 
+ of the Arabs of Upper Egypt on the Wilderness of Shiheet (Scetis)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260409@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260410
+SUMMARY:✝️ Good Friday (2 Parmoute)
+DTEND;VALUE=DATE:20260411
+DESCRIPTION:2 Parmoute 1742 AM - Good Friday (Synaxarium not read in Liturg
+ y during Holy Week/Pascha). Coptic date commemorations: The Martyrdom of S
+ t. Christopher | The Departure of Pope Yoannis IX, 81st Patriarch of Alexa
+ ndria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260410@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260411
+SUMMARY:📖 Departure of Pope Michael II, 71st Patriarch of Alexandria (+1
+  more) (3 Parmoute)
+DTEND;VALUE=DATE:20260412
+DESCRIPTION:3 Parmoute 1742 AM - The Departure of Pope Michael II, 71st Pat
+ riarch of Alexandria | The Departure of St. John, Bishop of Jerusalem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260411@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260412
+SUMMARY:🌅 The Glorious Resurrection (4 Parmoute)
+DTEND;VALUE=DATE:20260413
+DESCRIPTION:4 Parmoute 1742 AM - The Glorious Resurrection (Synaxarium not 
+ read in Liturgy during Holy Week/Pascha). Coptic date commemorations: The 
+ Martyrdom of Sts. Victor, Decius, Eirene the Virgin and those who were wit
+ h them; men, women and virgins | The Departure of St. Okeen
+TRANSP:TRANSPARENT
+UID:synaxarium-20260412@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260413
+SUMMARY:📖 Martyrdom of the Prophet Ezekiel, son of Buzi (+1 more) (5 Par
+ moute)
+DTEND;VALUE=DATE:20260414
+DESCRIPTION:5 Parmoute 1742 AM - The Martyrdom of the Prophet Ezekiel, son 
+ of Buzi | The Martyrdom of St. Hepatius, Bishop of Gangara
+TRANSP:TRANSPARENT
+UID:synaxarium-20260413@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260414
+SUMMARY:📖 Departure of St. Mary of Egypt, the Anchorite (6 Parmoute)
+DTEND;VALUE=DATE:20260415
+DESCRIPTION:6 Parmoute 1742 AM - The Departure of St. Mary of Egypt, the An
+ chorite
+TRANSP:TRANSPARENT
+UID:synaxarium-20260414@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260415
+SUMMARY:📖 Departure of the Righteous St. Joachim, the Father of the Bles
+ sed Virgin St. Mary (+2 more) (7 Parmoute)
+DTEND;VALUE=DATE:20260416
+DESCRIPTION:7 Parmoute 1742 AM - The Departure of the Righteous St. Joachim
+ , the Father of the Blessed Virgin St. Mary | The Departure of St. Macrobi
+ us | The Martyrdom of Sts. Agapius and Theodora
+TRANSP:TRANSPARENT
+UID:synaxarium-20260415@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260416
+SUMMARY:📖 Martyrdom of the Holy Virgins: Agape, Eirene, and Shiona (+1 m
+ ore) (8 Parmoute)
+DTEND;VALUE=DATE:20260417
+DESCRIPTION:8 Parmoute 1742 AM - The Martyrdom of the Holy Virgins: Agape, 
+ Eirene, and Shiona | The Martyrdom of the 150 believers by the hand of kin
+ g of Persia
+TRANSP:TRANSPARENT
+UID:synaxarium-20260416@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260417
+SUMMARY:📖 Departure of St. Zosima (Zosimus) the Priest (+1 more) (9 Parm
+ oute)
+DTEND;VALUE=DATE:20260418
+DESCRIPTION:9 Parmoute 1742 AM - The Departure of St. Zosima (Zosimus) the 
+ Priest | The commemoration of the Sign that took place by the hands of Pop
+ e Shenouda I, 55th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260417@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260418
+SUMMARY:📖 Departure of Anba Isaac, the Disciple of Anba Apollo (+1 more)
+  (10 Parmoute)
+DTEND;VALUE=DATE:20260419
+DESCRIPTION:10 Parmoute 1742 AM - The Departure of Anba Isaac, the Disciple
+  of Anba Apollo | The Departure of Pope Gabriel II, 70th patriarch of Alex
+ andria, known as Ibn Turayk
+TRANSP:TRANSPARENT
+UID:synaxarium-20260418@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260419
+SUMMARY:📖 Departure of St. Theodora the Nun (+1 more) (11 Parmoute)
+DTEND;VALUE=DATE:20260420
+DESCRIPTION:11 Parmoute 1742 AM - The Departure of St. Theodora the Nun | T
+ he Departure of St. John, Bishop of Gaza
+TRANSP:TRANSPARENT
+UID:synaxarium-20260419@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260420
+SUMMARY:📖 Commemoration of the Honorable Archangel Michael (+2 more) (12
+  Parmoute)
+DTEND;VALUE=DATE:20260421
+DESCRIPTION:12 Parmoute 1742 AM - The Commemoration of the Honorable Archan
+ gel Michael | The Departure of St. Alexander, the Confessor, Bishop of Jer
+ usalem | The Departure of St. Antonios, Bishop of Thmoui
+TRANSP:TRANSPARENT
+UID:synaxarium-20260420@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260421
+SUMMARY:📖 Martyrdom of Sts. Joshua and Joseph (+3 more) (13 Parmoute)
+DTEND;VALUE=DATE:20260422
+DESCRIPTION:13 Parmoute 1742 AM - The Martyrdom of Sts. Joshua and Joseph |
+  The Departure of Pope Yoannis XVII, 105th Patriarch of Alexandria | The D
+ eparture of St. Dionisa (Denisa) the Deaconess | The Martyrdom of St. Midi
+ us
+TRANSP:TRANSPARENT
+UID:synaxarium-20260421@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260422
+SUMMARY:📖 Departure of Pope Maximus, 15th Patriarch of Alexandria (+1 mo
+ re) (14 Parmoute)
+DTEND;VALUE=DATE:20260423
+DESCRIPTION:14 Parmoute 1742 AM - The Departure of Pope Maximus, 15th Patri
+ arch of Alexandria | The Departure of St. Ehron the Syrian
+TRANSP:TRANSPARENT
+UID:synaxarium-20260422@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260423
+SUMMARY:📖 Consecration of the church of St. Agabus, one of the Seventy D
+ isciples (+2 more) (15 Parmoute)
+DTEND;VALUE=DATE:20260424
+DESCRIPTION:15 Parmoute 1742 AM - The Consecration of the church of St. Aga
+ bus, one of the Seventy Disciples | The Martyrdom of St. Alexandra, the Em
+ press | The Departure of Pope Mark VI, 101st Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260423@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260424
+SUMMARY:📖 Martyrdom of St. Antipas, Bishop of Pergamos (+1 more) (16 Par
+ moute)
+DTEND;VALUE=DATE:20260425
+DESCRIPTION:16 Parmoute 1742 AM - The Martyrdom of St. Antipas, Bishop of P
+ ergamos | the Commemoration of Enoch the Just, being taken alive to Heaven
+TRANSP:TRANSPARENT
+UID:synaxarium-20260424@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260425
+SUMMARY:📖 Martyrdom of St. James One of the Twelve Apostles and the Brot
+ her of St. John the Beloved (+1 more) (17 Parmoute)
+DTEND;VALUE=DATE:20260426
+DESCRIPTION:17 Parmoute 1742 AM - The Martyrdom of St. James One of the Twe
+ lve Apostles and the Brother of St. John the Beloved | The Departure of St
+ . Nicodemus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260425@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260426
+SUMMARY:📖 Martyrdom of St. Arsenius, the Disciple of St. Sousnyous (+1 m
+ ore) (18 Parmoute)
+DTEND;VALUE=DATE:20260427
+DESCRIPTION:18 Parmoute 1742 AM - The Martyrdom of St. Arsenius, the Discip
+ le of St. Sousnyous | The Departure of St. Apollo, the disciple of St. Sam
+ uel the Confessor
+TRANSP:TRANSPARENT
+UID:synaxarium-20260426@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260427
+SUMMARY:📖 Martyrdom of St. Simeon the Armenian, Bishop of the country of
+  Persia (+2 more) (19 Parmoute)
+DTEND;VALUE=DATE:20260428
+DESCRIPTION:19 Parmoute 1742 AM - The Martyrdom of St. Simeon the Armenian,
+  Bishop of the country of Persia | The Martyrdom of the blessed Youhanna (
+ John) Abu Nagaah El-Kabeer, the Vizier Abu Elaala Fahd ibn Ibrahim and the
+ ir companions | The Martyrdom of the Monk Daoud (David) ibn Ghobrial el-Ba
+ rgy
+TRANSP:TRANSPARENT
+UID:synaxarium-20260427@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260428
+SUMMARY:📖 Martyrdom of St. Babnuda (Paphnute) of Dendereh (20 Parmoute)
+DTEND;VALUE=DATE:20260429
+DESCRIPTION:20 Parmoute 1742 AM - The Martyrdom of St. Babnuda (Paphnute) o
+ f Dendereh
+TRANSP:TRANSPARENT
+UID:synaxarium-20260428@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260429
+SUMMARY:📖 Commemoration of the Virgin St. Mary, the Theotokos (+1 more) 
+ (21 Parmoute)
+DTEND;VALUE=DATE:20260430
+DESCRIPTION:21 Parmoute 1742 AM - The Commemoration of the Virgin St. Mary,
+  the Theotokos | The Departure of St. Hierotheos, Bishop of Athens
+TRANSP:TRANSPARENT
+UID:synaxarium-20260429@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260430
+SUMMARY:📖 Departure of Pope Alexander I, 19th Patriarch of Alexandria (+
+ 3 more) (22 Parmoute)
+DTEND;VALUE=DATE:20260501
+DESCRIPTION:22 Parmoute 1742 AM - The Departure of Pope Alexander I, 19th P
+ atriarch of Alexandria | The Departure of Pope Mark II, 49th Patriarch of 
+ Alexandria | The Departure of Pope Khail II, 53rd Patriarch of Alexandria 
+ | The Departure of St. Isaac (Ishaq), of Hourin
+TRANSP:TRANSPARENT
+UID:synaxarium-20260430@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260501
+SUMMARY:📖 Martyrdom of St. George Prince of the Martyrs (23 Parmoute)
+DTEND;VALUE=DATE:20260502
+DESCRIPTION:23 Parmoute 1742 AM - The Martyrdom of St. George Prince of the
+  Martyrs
+TRANSP:TRANSPARENT
+UID:synaxarium-20260501@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260502
+SUMMARY:📖 Martyrdom of St. Sina, the Soldier (+1 more) (24 Parmoute)
+DTEND;VALUE=DATE:20260503
+DESCRIPTION:24 Parmoute 1742 AM - The Martyrdom of St. Sina, the Soldier | 
+ The Departure of Pope Sinuthius (Shenouda I), 55th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260502@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260503
+SUMMARY:📖 Martyrdom of St. Sarah and her two sons (+1 more) (25 Parmoute
+ )
+DTEND;VALUE=DATE:20260504
+DESCRIPTION:25 Parmoute 1742 AM - The Martyrdom of St. Sarah and her two so
+ ns | The Commemoration of St. Theodore the hermit and the One hundred and 
+ twenty martyrs
+TRANSP:TRANSPARENT
+UID:synaxarium-20260503@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260504
+SUMMARY:📖 Martyrdom of St. Sousnyos (+1 more) (26 Parmoute)
+DTEND;VALUE=DATE:20260505
+DESCRIPTION:26 Parmoute 1742 AM - The Martyrdom of St. Sousnyos | The Depar
+ ture of Pope Yoannis VII, 78th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260504@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260505
+SUMMARY:📖 Martyrdom of St. Boctor Ebn Romanus (27 Parmoute)
+DTEND;VALUE=DATE:20260506
+DESCRIPTION:27 Parmoute 1742 AM - The Martyrdom of St. Boctor Ebn Romanus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260505@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260506
+SUMMARY:📖 Martyrdom of St. Milius, the Ascetic (28 Parmoute)
+DTEND;VALUE=DATE:20260507
+DESCRIPTION:28 Parmoute 1742 AM - The Martyrdom of St. Milius, the Ascetic
+TRANSP:TRANSPARENT
+UID:synaxarium-20260506@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260507
+SUMMARY:📖 commemoration of the Three Major Feasts of the Lord (+2 more) 
+ (29 Parmoute)
+DTEND;VALUE=DATE:20260508
+DESCRIPTION:29 Parmoute 1742 AM - The commemoration of the Three Major Feas
+ ts of the Lord | The Departure of St. Erastus, the Apostle | The Departure
+  of St. Acacius, Bishop of Jerusalem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260507@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260508
+SUMMARY:📖 Martyrdom of the Great Saint Mark, the Apostle, the Evangelist
+  of the Land of Egypt (30 Parmoute)
+DTEND;VALUE=DATE:20260509
+DESCRIPTION:30 Parmoute 1742 AM - The Martyrdom of the Great Saint Mark, th
+ e Apostle, the Evangelist of the Land of Egypt
+TRANSP:TRANSPARENT
+UID:synaxarium-20260508@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260509
+SUMMARY:📖 Nativity of the Blessed Virgin Mary the Mother of God (1 Pasho
+ ns)
+DTEND;VALUE=DATE:20260510
+DESCRIPTION:1 Pashons 1742 AM - The Nativity of the Blessed Virgin Mary the
+  Mother of God
+TRANSP:TRANSPARENT
+UID:synaxarium-20260509@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260510
+SUMMARY:📖 Departure of the Righteous Job (+2 more) (2 Pashons)
+DTEND;VALUE=DATE:20260511
+DESCRIPTION:2 Pashons 1742 AM - The Departure of the Righteous Job | The De
+ parture of St. Tadros (Theodore) of Tabennisis, the Disciple of St. Pachom
+ ius | The Martyrdom of St. Philotheos
+TRANSP:TRANSPARENT
+UID:synaxarium-20260510@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260511
+SUMMARY:📖 Departure of St. Jason, One of the Seventy Disciples (+2 more)
+  (3 Pashons)
+DTEND;VALUE=DATE:20260512
+DESCRIPTION:3 Pashons 1742 AM - The Departure of St. Jason, One of the Seve
+ nty Disciples | The Martyrdom of St. Otimus, the Priest | The Departure of
+  Pope Gabriel IV, the 86th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260511@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260512
+SUMMARY:📖 Departure of Pope John I (Yoannis), the 29th Patriarch of Alex
+ andria (+1 more) (4 Pashons)
+DTEND;VALUE=DATE:20260513
+DESCRIPTION:4 Pashons 1742 AM - The Departure of Pope John I (Yoannis), the
+  29th Patriarch of Alexandria | The Departure of Pope Yoannis V, the 72nd 
+ Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260512@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260513
+SUMMARY:📖 Martyrdom of Jeremiah the Prophet (5 Pashons)
+DTEND;VALUE=DATE:20260514
+DESCRIPTION:5 Pashons 1742 AM - The Martyrdom of Jeremiah the Prophet
+TRANSP:TRANSPARENT
+UID:synaxarium-20260513@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260514
+SUMMARY:📖 Martyrdom of St. Isaac of Tiphre (El-Defrawi) (+4 more) (6 Pas
+ hons)
+DTEND;VALUE=DATE:20260515
+DESCRIPTION:6 Pashons 1742 AM - The Martyrdom of St. Isaac of Tiphre (El-De
+ frawi) | The Martyrdom of Mother Dolagy and Her Four Children | The Martyr
+ dom of Anba Paphnute of El-Bandarah | The Departure of St. Macarius of Ale
+ xandria | The Arrival of the Relics of the Coptic Martyrs of Libya
+TRANSP:TRANSPARENT
+UID:synaxarium-20260514@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260515
+SUMMARY:📖 Departure of St. Athanasius the Apostolic the 20th Pope of Ale
+ xandria (7 Pashons)
+DTEND;VALUE=DATE:20260516
+DESCRIPTION:7 Pashons 1742 AM - The Departure of St. Athanasius the Apostol
+ ic the 20th Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260515@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260516
+SUMMARY:📖 Commemoration of the Ascension of Our Lord Jesus Christ to Hea
+ ven (+2 more) (8 Pashons)
+DTEND;VALUE=DATE:20260517
+DESCRIPTION:8 Pashons 1742 AM - The Commemoration of the Ascension of Our L
+ ord Jesus Christ to Heaven | The Martyrdom of St. John of Senhout | The De
+ parture of St. Daniel the Hegumen of the Wilderness of Shiheet (Scetis)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260516@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260517
+SUMMARY:📖 Departure of St. Helena, the Queen (+2 more) (9 Pashons)
+DTEND;VALUE=DATE:20260518
+DESCRIPTION:9 Pashons 1742 AM - The Departure of St. Helena, the Queen | Th
+ e Departure of Pope Yoannis XI, 89th Patriarch of Alexandria | The Departu
+ re of Pope Gabriel VIII, 97th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260517@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260518
+SUMMARY:📖 Departure of the Three Holy Young Men Hananiah, Azariah and Mi
+ shael (10 Pashons)
+DTEND;VALUE=DATE:20260519
+DESCRIPTION:10 Pashons 1742 AM - The Departure of the Three Holy Young Men 
+ Hananiah, Azariah and Mishael
+TRANSP:TRANSPARENT
+UID:synaxarium-20260518@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260519
+SUMMARY:📖 Departure of St. Paphnotius (St. Paphnute), the Bishop (+1 mor
+ e) (11 Pashons)
+DTEND;VALUE=DATE:20260520
+DESCRIPTION:11 Pashons 1742 AM - The Departure of St. Paphnotius (St. Paphn
+ ute), the Bishop | The Martyrdom of St. Theoclia, the wife of St. Justus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260519@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260520
+SUMMARY:📖 Commemoration of the Honorable Archangel Michael (+5 more) (12
+  Pashons)
+DTEND;VALUE=DATE:20260521
+DESCRIPTION:12 Pashons 1742 AM - The Commemoration of the Honorable Archang
+ el Michael | The Commemoration of the Relocation of the relics of St. John
+  Chrysostom | The Commemoration of the Appearance of a Cross of light abov
+ e Golgotha | The Departure of Pope Mark VII, 106th Patriarch of Alexandria
+  | The Martyrdom of Master (Moallem) Malati | The Commemoration of the Con
+ secration of the church of St. Demiana
+TRANSP:TRANSPARENT
+UID:synaxarium-20260520@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260521
+SUMMARY:📖 Departure of St. Arsenius, the Tutor of the Emperor's Children
+  (+1 more) (13 Pashons)
+DTEND;VALUE=DATE:20260522
+DESCRIPTION:13 Pashons 1742 AM - The Departure of St. Arsenius, the Tutor o
+ f the Emperor's Children | The Martyrdom of the Saint Abba Pigol (Begoul) 
+ the Soldier
+TRANSP:TRANSPARENT
+UID:synaxarium-20260521@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260522
+SUMMARY:📖 Departure of St. Pachomius (Pakhom), the Father of the Spiritu
+ al Communal Monastic life (Cenobitic life) (+1 more) (14 Pashons)
+DTEND;VALUE=DATE:20260523
+DESCRIPTION:14 Pashons 1742 AM - The Departure of St. Pachomius (Pakhom), t
+ he Father of the Spiritual Communal Monastic life (Cenobitic life) | The M
+ artyrdom of St. Epimachus (Ephimachus) of Pelusium
+TRANSP:TRANSPARENT
+UID:synaxarium-20260522@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260523
+SUMMARY:📖 Martyrdom of St. Simon the Zealot (Simon the Canaanite), one o
+ f the Twelve Apostles (+3 more) (15 Pashons)
+DTEND;VALUE=DATE:20260524
+DESCRIPTION:15 Pashons 1742 AM - The Martyrdom of St. Simon the Zealot (Sim
+ on the Canaanite), one of the Twelve Apostles | The Martyrdom of 400 marty
+ rs in Dandara (Denderah) | The Martyrdom of the Hermit St. Mina the Deacon
+  | The Departure of the Priest Shams El-Ri'asah Abi El-Barakat known as Eb
+ n Kabr
+TRANSP:TRANSPARENT
+UID:synaxarium-20260523@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260524
+SUMMARY:📖 Consecration of the church of St. John the Evangelist in the c
+ ity of Alexandria (16 Pashons)
+DTEND;VALUE=DATE:20260525
+DESCRIPTION:16 Pashons 1742 AM - The Consecration of the church of St. John
+  the Evangelist in the city of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260524@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260525
+SUMMARY:📖 Departure of St. Epiphanius, Bishop of Cyprus (17 Pashons)
+DTEND;VALUE=DATE:20260526
+DESCRIPTION:17 Pashons 1742 AM - The Departure of St. Epiphanius, Bishop of
+  Cyprus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260525@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260526
+SUMMARY:📖 Commemoration of the feast of Pentecost (+1 more) (18 Pashons)
+DTEND;VALUE=DATE:20260527
+DESCRIPTION:18 Pashons 1742 AM - The Commemoration of the feast of Pentecos
+ t | The Departure of St. George (Ga'orgi), the Friend of St. Abraam
+TRANSP:TRANSPARENT
+UID:synaxarium-20260526@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260527
+SUMMARY:📖 Departure of Abba Isaac, the Priest of El-Qalali (Cells) (+1 m
+ ore) (19 Pashons)
+DTEND;VALUE=DATE:20260528
+DESCRIPTION:19 Pashons 1742 AM - The Departure of Abba Isaac, the Priest of
+  El-Qalali (Cells) | The Martyrdom of St. Isidorus (Isidore) of Antioch
+TRANSP:TRANSPARENT
+UID:synaxarium-20260527@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260528
+SUMMARY:📖 Martyrdom of the Six Soldiers who accompanied Claudius Stratel
+ ates, the Martyr (+1 more) (20 Pashons)
+DTEND;VALUE=DATE:20260529
+DESCRIPTION:20 Pashons 1742 AM - The Martyrdom of the Six Soldiers who acco
+ mpanied Claudius Stratelates, the Martyr | The Departure of St. Ammonius t
+ he Hermit
+TRANSP:TRANSPARENT
+UID:synaxarium-20260528@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260529
+SUMMARY:📖 Commemoration of the Holy and Pure Virgin St. Mary (+1 more) (
+ 21 Pashons)
+DTEND;VALUE=DATE:20260530
+DESCRIPTION:21 Pashons 1742 AM - The Commemoration of the Holy and Pure Vir
+ gin St. Mary | The Departure of St. Marcian (Martinianus)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260529@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260530
+SUMMARY:📖 Departure of St. Andronicus, one of the Seventy Disciples (+2 
+ more) (22 Pashons)
+DTEND;VALUE=DATE:20260531
+DESCRIPTION:22 Pashons 1742 AM - The Departure of St. Andronicus, one of th
+ e Seventy Disciples | The martyrdom of 142 Young Men and 28 Women | The De
+ parture of St. Amoun, the Founder of the Wilderness of Nitria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260530@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260531
+SUMMARY:📖 Departure of St. Junia, One of the Seventy Apostles (+3 more) 
+ (23 Pashons)
+DTEND;VALUE=DATE:20260601
+DESCRIPTION:23 Pashons 1742 AM - The Departure of St. Junia, One of the Sev
+ enty Apostles | The Martyrdom of St. Thecla during the passion of St. Clau
+ dius | The Departure of St. Botamoun the Confessor | The Martyrdom of St. 
+ Julian (Yulianus) and his Mother in Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260531@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260601
+SUMMARY:📖 Commemoration of the Entrance of the Lord Christ into Egypt (+
+ 2 more) (24 Pashons)
+DTEND;VALUE=DATE:20260602
+DESCRIPTION:24 Pashons 1742 AM - The Commemoration of the Entrance of the L
+ ord Christ into Egypt | The Departure of Habakkuk the Prophet | The Martyr
+ dom of the Monk St. Bashnouna El-Maqari
+TRANSP:TRANSPARENT
+UID:synaxarium-20260601@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260602
+SUMMARY:📖 Martyrdom of St. Colluthus of Antinoe (Known as Abu Colta) the
+  Physician (+1 more) (25 Pashons)
+DTEND;VALUE=DATE:20260603
+DESCRIPTION:25 Pashons 1742 AM - The Martyrdom of St. Colluthus of Antinoe 
+ (Known as Abu Colta) the Physician | The Departure of the Honored Archon E
+ l-Mo’alem Ibrahim El-Gohari
+TRANSP:TRANSPARENT
+UID:synaxarium-20260602@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260603
+SUMMARY:📖 Martyrdom of St. Thomas the Apostle (26 Pashons)
+DTEND;VALUE=DATE:20260604
+DESCRIPTION:26 Pashons 1742 AM - The Martyrdom of St. Thomas the Apostle
+TRANSP:TRANSPARENT
+UID:synaxarium-20260603@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260604
+SUMMARY:📖 Departure of Lazarus the Beloved of the Lord (+2 more) (27 Pas
+ hons)
+DTEND;VALUE=DATE:20260605
+DESCRIPTION:27 Pashons 1742 AM - The Departure of Lazarus the Beloved of th
+ e Lord | The Departure of St. Thomas the Anchorite of Shinshif Mount | The
+  Departure of Pope Yoannis II, the 30th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260604@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260605
+SUMMARY:📖 Commemoration of the Relocation of the Body of St. Epiphanius,
+  Bishop of Cyprus (28 Pashons)
+DTEND;VALUE=DATE:20260606
+DESCRIPTION:28 Pashons 1742 AM - The Commemoration of the Relocation of the
+  Body of St. Epiphanius, Bishop of Cyprus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260605@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260606
+SUMMARY:📖 Commemoration of the Three Major Feasts of the Lord (+1 more) 
+ (29 Pashons)
+DTEND;VALUE=DATE:20260607
+DESCRIPTION:29 Pashons 1742 AM - The Commemoration of the Three Major Feast
+ s of the Lord | The Departure of St. Simon the Stylite
+TRANSP:TRANSPARENT
+UID:synaxarium-20260606@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260607
+SUMMARY:📖 Departure of St. Fournos (Fores), one of the seventy disciples
+  (+1 more) (30 Pashons)
+DTEND;VALUE=DATE:20260608
+DESCRIPTION:30 Pashons 1742 AM - The Departure of St. Fournos (Fores), one 
+ of the seventy disciples | The Departure of Pope Michael I, the 68th Patri
+ arch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260607@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260608
+SUMMARY:📖 Departure of St. Corpus, One of the Seventy (+4 more) (1 Paone
+ )
+DTEND;VALUE=DATE:20260609
+DESCRIPTION:1 Paone 1742 AM - The Departure of St. Corpus, One of the Seven
+ ty | The Martyrdom of St. Abe-Fame (Bifam) El-Tahawy the soldier | The Con
+ secration of the church of St. Leontief of Tripoli | The Martyrdom of St. 
+ Qozman El-Tahawy and his companions | The Martyrdom of St. Zikam
+TRANSP:TRANSPARENT
+UID:synaxarium-20260608@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260609
+SUMMARY:📖 Appearance of the Bodies of St. John the Baptist and Elisha th
+ e Prophet (+1 more) (2 Paone)
+DTEND;VALUE=DATE:20260610
+DESCRIPTION:2 Paone 1742 AM - The Appearance of the Bodies of St. John the 
+ Baptist and Elisha the Prophet | The Departure of Pope Yoannis XVIII, 107t
+ h Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260609@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260610
+SUMMARY:📖 Martyrdom of St. Alladius the Bishop (+2 more) (3 Paone)
+DTEND;VALUE=DATE:20260611
+DESCRIPTION:3 Paone 1742 AM - The Martyrdom of St. Alladius the Bishop | Th
+ e Departure of St. Abraam, Bishop of El Fayyom | The Departure of the Asce
+ tic St. Martha of Egypt
+TRANSP:TRANSPARENT
+UID:synaxarium-20260610@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260611
+SUMMARY:📖 Martyrdom of St. Shinosy (Sanusi) (+4 more) (4 Paone)
+DTEND;VALUE=DATE:20260612
+DESCRIPTION:4 Paone 1742 AM - The Martyrdom of St. Shinosy (Sanusi) | The M
+ artyrdom of John of Heraclia | The Martyrdom of the Saints Anba Amoun and 
+ the Righteous Sophia | The Departure of St. Abba Or | The Departure of Pop
+ e Yoannis VIII, 80th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260611@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260612
+SUMMARY:📖 Departure of St. James the Oriental, the Confessor (+3 more) (
+ 5 Paone)
+DTEND;VALUE=DATE:20260613
+DESCRIPTION:5 Paone 1742 AM - The Departure of St. James the Oriental, the 
+ Confessor | The Martyrdom of St Bifam | The Martyrdom of Sts. Anba Bishay 
+ (Ebsoy) and Anba Botros (Peter) | The Consecration of the church of St. Bo
+ ctor (Victor) in the region of Sho
+TRANSP:TRANSPARENT
+UID:synaxarium-20260612@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260613
+SUMMARY:📖 Martyrdom of St. Theodore, the Monk (+2 more) (6 Paone)
+DTEND;VALUE=DATE:20260614
+DESCRIPTION:6 Paone 1742 AM - The Martyrdom of St. Theodore, the Monk | The
+  Martyrdom of the Four Archons in Esna | The Departure of St. Didymus the 
+ Blind
+TRANSP:TRANSPARENT
+UID:synaxarium-20260613@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260614
+SUMMARY:📖 Martyrdom of St. Abaskhiroun of Qalin, the Soldier (+2 more) (
+ 7 Paone)
+DTEND;VALUE=DATE:20260615
+DESCRIPTION:7 Paone 1742 AM - The Martyrdom of St. Abaskhiroun of Qalin, th
+ e Soldier | The Departure of St. Moises of Akhmim Mount | The Consecration
+  of the church of St. Matthew (Mettaos) el-Fakhory in Esna Mount
+TRANSP:TRANSPARENT
+UID:synaxarium-20260614@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260615
+SUMMARY:📖 Commemoration of the Consecration of the Church of the Virgin 
+ Lady known as El-Mahamma (+2 more) (8 Paone)
+DTEND;VALUE=DATE:20260616
+DESCRIPTION:8 Paone 1742 AM - The Commemoration of the Consecration of the 
+ Church of the Virgin Lady known as El-Mahamma | The Martyrdom of St. Georg
+ e (Girgis), the new martyr | The Commemoration of St. Tamada and her child
+ ren, and Armenius and his mother
+TRANSP:TRANSPARENT
+UID:synaxarium-20260615@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260616
+SUMMARY:📖 Departure of Samuel the Prophet (+3 more) (9 Paone)
+DTEND;VALUE=DATE:20260617
+DESCRIPTION:9 Paone 1742 AM - The Departure of Samuel the Prophet | The Mar
+ tyrdom of St. Lucilianus and four others with him | The Martyrdom of Sts. 
+ Abamoun and Serna | The Relocation of the Relics of St. Mercurius Abu Safa
+ in to Cairo
+TRANSP:TRANSPARENT
+UID:synaxarium-20260616@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260617
+SUMMARY:📖 Martyrdom of the Priest St. Maxy el-Shinrawy (+3 more) (10 Pao
+ ne)
+DTEND;VALUE=DATE:20260618
+DESCRIPTION:10 Paone 1742 AM - The Martyrdom of the Priest St. Maxy el-Shin
+ rawy | The Martyrdom of St. Dabamon, her Sister Epistemon and their Mother
+  Sophia | The Commemoration of Opening the Churches | The Departure of Pop
+ e Yoannis XVI, 103rd Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260617@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260618
+SUMMARY:📖 Martyrdom of St. Claudius (+1 more) (11 Paone)
+DTEND;VALUE=DATE:20260619
+DESCRIPTION:11 Paone 1742 AM - The Martyrdom of St. Claudius | The Commemor
+ ation of the Consecration of the Altar of the Forty Martyrs in Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260618@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260619
+SUMMARY:📖 Commemoration of Archangel Michael (+3 more) (12 Paone)
+DTEND;VALUE=DATE:20260620
+DESCRIPTION:12 Paone 1742 AM - The Commemoration of Archangel Michael | The
+  Departure of St. Euphemia | The Departure of St. Justus, 6th Patriarch of
+  Alexandria | The Departure of Pope Kyrillos II, 67th Patriarch of the See
+  of St. Mark
+TRANSP:TRANSPARENT
+UID:synaxarium-20260619@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260620
+SUMMARY:📖 Commemoration of the Archangel Gabriel, the Announcer (+1 more
+ ) (13 Paone)
+DTEND;VALUE=DATE:20260621
+DESCRIPTION:13 Paone 1742 AM - The Commemoration of the Archangel Gabriel, 
+ the Announcer | The Departure of St. John, Bishop of Jerusalem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260620@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260621
+SUMMARY:📖 Martyrdom of Sts. Apakir, John, Ptolemy and Philip (+1 more) (
+ 14 Paone)
+DTEND;VALUE=DATE:20260622
+DESCRIPTION:14 Paone 1742 AM - The Martyrdom of Sts. Apakir, John, Ptolemy 
+ and Philip | The Departure of Pope John (Yoannis) XIX, 113th Patriarch of 
+ the See of St. Mark
+TRANSP:TRANSPARENT
+UID:synaxarium-20260621@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260622
+SUMMARY:📖 Consecration of the Church of Mari Mina, the Wonder worker, at
+  Mariut (+1 more) (15 Paone)
+DTEND;VALUE=DATE:20260623
+DESCRIPTION:15 Paone 1742 AM - The Consecration of the Church of Mari Mina,
+  the Wonder worker, at Mariut | Receiving the Relics of St. Mark
+TRANSP:TRANSPARENT
+UID:synaxarium-20260622@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260623
+SUMMARY:📖 Departure of Abba Nofer the Anchorite (16 Paone)
+DTEND;VALUE=DATE:20260624
+DESCRIPTION:16 Paone 1742 AM - The Departure of Abba Nofer the Anchorite
+TRANSP:TRANSPARENT
+UID:synaxarium-20260623@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260624
+SUMMARY:📖 Departure of St. Latsoun el-Behnesawy (+1 more) (17 Paone)
+DTEND;VALUE=DATE:20260625
+DESCRIPTION:17 Paone 1742 AM - The Departure of St. Latsoun el-Behnesawy | 
+ The Return of the Relics of St. Mark to the New St. Mark Cathedral
+TRANSP:TRANSPARENT
+UID:synaxarium-20260624@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260625
+SUMMARY:📖 Departure of Pope Demianos, 35th Patriarch of Alexandria (+1 m
+ ore) (18 Paone)
+DTEND;VALUE=DATE:20260626
+DESCRIPTION:18 Paone 1742 AM - The Departure of Pope Demianos, 35th Patriar
+ ch of Alexandria | The Inauguration of the New St. Mark Cathedral in the M
+ onastery of Anba Roweis in Cairo
+TRANSP:TRANSPARENT
+UID:synaxarium-20260625@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260626
+SUMMARY:📖 Martyrdom of St. George (Girgis) known as el-Mozahim (the Zahi
+ mian) (+3 more) (19 Paone)
+DTEND;VALUE=DATE:20260627
+DESCRIPTION:19 Paone 1742 AM - The Martyrdom of St. George (Girgis) known a
+ s el-Mozahim (the Zahimian) | The Martyrdom of St. Bishai Anoub | The Depa
+ rture of Pope Archillas (Archilaous), 18th Patriarch of Alexandria | The F
+ irst Pontifical Liturgy in the New St. Mark Cathedral in the Monastery of 
+ Anba Roweis and placing the relics of St. Mark in the Shrine prepared for 
+ him under the altar of the Cathedral
+TRANSP:TRANSPARENT
+UID:synaxarium-20260626@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260627
+SUMMARY:📖 Departure of Elisha, the Prophet (+1 more) (20 Paone)
+DTEND;VALUE=DATE:20260628
+DESCRIPTION:20 Paone 1742 AM - The Departure of Elisha, the Prophet | The C
+ onsecration of the church of Abba Klog, the Priest
+TRANSP:TRANSPARENT
+UID:synaxarium-20260627@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260628
+SUMMARY:📖 Commemoration of the First Church Built for the Virgin Mary in
+  the city of Philippi (+3 more) (21 Paone)
+DTEND;VALUE=DATE:20260629
+DESCRIPTION:21 Paone 1742 AM - The Commemoration of the First Church Built 
+ for the Virgin Mary in the city of Philippi | The Commemoration of the Mir
+ acle of Melting the Iron in the city of Bartus by the Prayers of the Virgi
+ n St. Mary | The Martyrdom of St. Timothy of Memphis (El-Masry) | The Depa
+ rture of St. Kedron, 4th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260628@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260629
+SUMMARY:📖 Consecration of the Church of Sts. Cosmas, Demian, Their Broth
+ ers and Mother (22 Paone)
+DTEND;VALUE=DATE:20260630
+DESCRIPTION:22 Paone 1742 AM - The Consecration of the Church of Sts. Cosma
+ s, Demian, Their Brothers and Mother
+TRANSP:TRANSPARENT
+UID:synaxarium-20260629@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260630
+SUMMARY:📖 Departure of the Saint Abba Noub the Confessor (23 Paone)
+DTEND;VALUE=DATE:20260701
+DESCRIPTION:23 Paone 1742 AM - The Departure of the Saint Abba Noub the Con
+ fessor
+TRANSP:TRANSPARENT
+UID:synaxarium-20260630@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260701
+SUMMARY:📖 Martyrdom of the Mighty Saint Abba Moses the Ethiopian (+1 mor
+ e) (24 Paone)
+DTEND;VALUE=DATE:20260702
+DESCRIPTION:24 Paone 1742 AM - The Martyrdom of the Mighty Saint Abba Moses
+  the Ethiopian | The Departure of St. Isidore, the Priest of Scetis
+TRANSP:TRANSPARENT
+UID:synaxarium-20260701@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260702
+SUMMARY:📖 Departure of Pope Peter IV, 34th Patriarch of Alexandria (25 P
+ aone)
+DTEND;VALUE=DATE:20260703
+DESCRIPTION:25 Paone 1742 AM - The Departure of Pope Peter IV, 34th Patriar
+ ch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260702@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260703
+SUMMARY:📖 Consecration of the Church of Archangel Gabriel (+1 more) (26 
+ Paone)
+DTEND;VALUE=DATE:20260704
+DESCRIPTION:26 Paone 1742 AM - The Consecration of the Church of Archangel 
+ Gabriel | The Commemoration of the Miracle of the Sign "The Sun Standing S
+ till" Through The Prayers of Joshua Son of Nun
+TRANSP:TRANSPARENT
+UID:synaxarium-20260703@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260704
+SUMMARY:📖 Martyrdom of St. Ananias, the Apostle (+2 more) (27 Paone)
+DTEND;VALUE=DATE:20260705
+DESCRIPTION:27 Paone 1742 AM - The Martyrdom of St. Ananias, the Apostle | 
+ The Martyrdom of St. Thomas of Shentalet | The Departure of St. John Ebn e
+ l-Abah
+TRANSP:TRANSPARENT
+UID:synaxarium-20260704@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260705
+SUMMARY:📖 Departure of Pope Theodosius, 33rd Patriarch of Alexandria (+1
+  more) (28 Paone)
+DTEND;VALUE=DATE:20260706
+DESCRIPTION:28 Paone 1742 AM - The Departure of Pope Theodosius, 33rd Patri
+ arch of Alexandria | The Commemoration of the Consecration of the Church o
+ f Anba Sarabamon, Bishop of Nikios
+TRANSP:TRANSPARENT
+UID:synaxarium-20260705@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260706
+SUMMARY:📖 Commemoration of the Three Major Feasts of the Lord (+2 more) 
+ (29 Paone)
+DTEND;VALUE=DATE:20260707
+DESCRIPTION:29 Paone 1742 AM - The Commemoration of the Three Major Feasts 
+ of the Lord | The Martyrdom of the Seven Ascetics in Tounah Mount | The Ma
+ rtyrdom of Sts. Abba Hour and his Mother Theodora
+TRANSP:TRANSPARENT
+UID:synaxarium-20260706@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260707
+SUMMARY:📖 Nativity of St. John, the Baptist (+1 more) (30 Paone)
+DTEND;VALUE=DATE:20260708
+DESCRIPTION:30 Paone 1742 AM - The Nativity of St. John, the Baptist | The 
+ Departure of Pope Cosmas I, 44th Patriarch of the See of St. Mark
+TRANSP:TRANSPARENT
+UID:synaxarium-20260707@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260708
+SUMMARY:📖 Martyrdom of Saint Febronia, the Ascetic (+2 more) (1 Epep)
+DTEND;VALUE=DATE:20260709
+DESCRIPTION:1 Epep 1742 AM - The Martyrdom of Saint Febronia, the Ascetic |
+  The Departure of Sts Bioukha and Tayaban the priests | The Consecration o
+ f the church of the Martyr Mari Mina in Mount Abnoub
+TRANSP:TRANSPARENT
+UID:synaxarium-20260708@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260709
+SUMMARY:📖 Departure of St. Jude, the Apostle (Lebbaeus whose surname was
+  Thaddaeus) (2 Epep)
+DTEND;VALUE=DATE:20260710
+DESCRIPTION:2 Epep 1742 AM - The Departure of St. Jude, the Apostle (Lebbae
+ us whose surname was Thaddaeus)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260709@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260710
+SUMMARY:📖 Departure of St. Cyril (Kyrillos) I, 24th Pope of Alexandria (
+ +1 more) (3 Epep)
+DTEND;VALUE=DATE:20260711
+DESCRIPTION:3 Epep 1742 AM - The Departure of St. Cyril (Kyrillos) I, 24th 
+ Pope of Alexandria | The Departure of St. Celestine, Pope of Rome
+TRANSP:TRANSPARENT
+UID:synaxarium-20260710@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260711
+SUMMARY:📖 Commemoration of the Relocation of the Relics of the Two Marty
+ rs Apakir and John (4 Epep)
+DTEND;VALUE=DATE:20260712
+DESCRIPTION:4 Epep 1742 AM - The Commemoration of the Relocation of the Rel
+ ics of the Two Martyrs Apakir and John
+TRANSP:TRANSPARENT
+UID:synaxarium-20260711@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260712
+SUMMARY:📖 Martyrdom of Sts. Peter and Paul, the Apostles (+1 more) (5 Ep
+ ep)
+DTEND;VALUE=DATE:20260713
+DESCRIPTION:5 Epep 1742 AM - The Martyrdom of Sts. Peter and Paul, the Apos
+ tles | The Martyrdom of St. Marcus, governor of el-Borolus and Father of S
+ t. Demiana
+TRANSP:TRANSPARENT
+UID:synaxarium-20260712@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260713
+SUMMARY:📖 Martyrdom of St. Aoulimpas, One of the Seventy Disciples (+1 m
+ ore) (6 Epep)
+DTEND;VALUE=DATE:20260714
+DESCRIPTION:6 Epep 1742 AM - The Martyrdom of St. Aoulimpas, One of the Sev
+ enty Disciples | The Martyrdom of St. Theodosia and her companions
+TRANSP:TRANSPARENT
+UID:synaxarium-20260713@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260714
+SUMMARY:📖 Departure of St. Shenouda (Shenoute), the Archimandrite (7 Epe
+ p)
+DTEND;VALUE=DATE:20260715
+DESCRIPTION:7 Epep 1742 AM - The Departure of St. Shenouda (Shenoute), the 
+ Archimandrite
+TRANSP:TRANSPARENT
+UID:synaxarium-20260714@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260715
+SUMMARY:📖 Departure of St. Anba Pishoy (+5 more) (8 Epep)
+DTEND;VALUE=DATE:20260716
+DESCRIPTION:8 Epep 1742 AM - The Departure of St. Anba Pishoy | The Martyrd
+ om of St. Piroou and St. Athom | The Martyrdom of St. Balanah, the Priest 
+ | The Martyrdom of St. Epime (Pimanon) | The Departure of St. Cyrus (Karas
+ ), the Anchorite | The Departure of St. Marcus (Mark) el-Antony
+TRANSP:TRANSPARENT
+UID:synaxarium-20260715@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260716
+SUMMARY:📖 Martyrdom of St. Simon son of Clopas, the Apostle and Bishop o
+ f Jerusalem (+1 more) (9 Epep)
+DTEND;VALUE=DATE:20260717
+DESCRIPTION:9 Epep 1742 AM - The Martyrdom of St. Simon son of Clopas, the 
+ Apostle and Bishop of Jerusalem | The Departure of Pope Cladianus (Celadio
+ n), 9th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260716@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260717
+SUMMARY:📖 Martyrdom of St. Theodore, Bishop of Pentapolis (+1 more) (10 
+ Epep)
+DTEND;VALUE=DATE:20260718
+DESCRIPTION:10 Epep 1742 AM - The Martyrdom of St. Theodore, Bishop of Pent
+ apolis | The Martyrdom of St. Theodore, Bishop of Corinth, and his compani
+ ons
+TRANSP:TRANSPARENT
+UID:synaxarium-20260717@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260718
+SUMMARY:📖 Martyrdom of Sts. John and Simon, his cousin (+1 more) (11 Epe
+ p)
+DTEND;VALUE=DATE:20260719
+DESCRIPTION:11 Epep 1742 AM - The Martyrdom of Sts. John and Simon, his cou
+ sin | The Departure of St. Isaiah of Scetis
+TRANSP:TRANSPARENT
+UID:synaxarium-20260718@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260719
+SUMMARY:📖 Commemoration of Archangel Michael (+2 more) (12 Epep)
+DTEND;VALUE=DATE:20260720
+DESCRIPTION:12 Epep 1742 AM - The Commemoration of Archangel Michael | The 
+ Martyrdom of St. Abba Hour El-Siriakousy | The Departure of Anba Sisoes (S
+ hishoy) the Great
+TRANSP:TRANSPARENT
+UID:synaxarium-20260719@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260720
+SUMMARY:📖 Departure of St. Pisentius, Bishop of Qift (+2 more) (13 Epep)
+DTEND;VALUE=DATE:20260721
+DESCRIPTION:13 Epep 1742 AM - The Departure of St. Pisentius, Bishop of Qif
+ t | The Martyrdom of St. Apamon (Ammon) of Toukh | The Martyrdom of St. Sh
+ enoute, during the Early Arab Rule
+TRANSP:TRANSPARENT
+UID:synaxarium-20260720@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260721
+SUMMARY:📖 Martyrdom of St. Proconius (Procopius) of Jerusalem (+1 more) 
+ (14 Epep)
+DTEND;VALUE=DATE:20260722
+DESCRIPTION:14 Epep 1742 AM - The Martyrdom of St. Proconius (Procopius) of
+  Jerusalem | The Departure of Pope Peter V, 83rd Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260721@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260722
+SUMMARY:📖 Departure of St. Ephrem the Syrian (+2 more) (15 Epep)
+DTEND;VALUE=DATE:20260723
+DESCRIPTION:15 Epep 1742 AM - The Departure of St. Ephrem the Syrian | The 
+ Martyrdom of St. Cyriacus and St. Julitta, his Mother | The Martyrdom of S
+ t. Horesius (Harsios) of Soul
+TRANSP:TRANSPARENT
+UID:synaxarium-20260722@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260723
+SUMMARY:📖 Departure of St. John, the Owner of the Golden Gospel (+2 more
+ ) (16 Epep)
+DTEND;VALUE=DATE:20260724
+DESCRIPTION:16 Epep 1742 AM - The Departure of St. John, the Owner of the G
+ olden Gospel | The Relocation of the Relics of St. George, the Great Marty
+ r to his Church in Old Cairo | The Consecration of the church of St. Philo
+ theos
+TRANSP:TRANSPARENT
+UID:synaxarium-20260723@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260724
+SUMMARY:📖 Martyrdom of St. Euphemia (+1 more) (17 Epep)
+DTEND;VALUE=DATE:20260725
+DESCRIPTION:17 Epep 1742 AM - The Martyrdom of St. Euphemia | The Martyrdom
+  of the Two Saints Thecla and Martha who were from Esna
+TRANSP:TRANSPARENT
+UID:synaxarium-20260724@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260725
+SUMMARY:📖 Martyrdom of St. James the Apostle, the Brother of the Lord, B
+ ishop of Jerusalem (18 Epep)
+DTEND;VALUE=DATE:20260726
+DESCRIPTION:18 Epep 1742 AM - The Martyrdom of St. James the Apostle, the B
+ rother of the Lord, Bishop of Jerusalem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260725@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260726
+SUMMARY:📖 Martyrdom of Sts. Bidaba, Bishop of Qift, Anba Andrew, and Anb
+ a Christodolos (+3 more) (19 Epep)
+DTEND;VALUE=DATE:20260727
+DESCRIPTION:19 Epep 1742 AM - The Martyrdom of Sts. Bidaba, Bishop of Qift,
+  Anba Andrew, and Anba Christodolos | The Martyrdom of the Martyrs of the 
+ Massacre of Esna | The Martyrdom of St. Pantaleemon the Physician | The De
+ parture of Pope Yoannis X, 85th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260726@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260727
+SUMMARY:📖 Martyrdom of St. Theodore of Shotep (20 Epep)
+DTEND;VALUE=DATE:20260728
+DESCRIPTION:20 Epep 1742 AM - The Martyrdom of St. Theodore of Shotep
+TRANSP:TRANSPARENT
+UID:synaxarium-20260727@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260728
+SUMMARY:📖 Commemoration of the Lady, the Virgin St. Mary (+1 more) (21 E
+ pep)
+DTEND;VALUE=DATE:20260729
+DESCRIPTION:21 Epep 1742 AM - The Commemoration of the Lady, the Virgin St.
+  Mary | The Departure of St. Sisinnios (Sosenius), the Eunuch
+TRANSP:TRANSPARENT
+UID:synaxarium-20260728@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260729
+SUMMARY:📖 Martyrdom of St. Macarius, the Son of Basilides (Wasilides) th
+ e Minister (+1 more) (22 Epep)
+DTEND;VALUE=DATE:20260730
+DESCRIPTION:22 Epep 1742 AM - The Martyrdom of St. Macarius, the Son of Bas
+ ilides (Wasilides) the Minister | The Martyrdom of St. Leontius of Tripoli
+  (Lawendius)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260729@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260730
+SUMMARY:📖 Martyrdom of St. Longinus the Soldier (+1 more) (23 Epep)
+DTEND;VALUE=DATE:20260731
+DESCRIPTION:23 Epep 1742 AM - The Martyrdom of St. Longinus the Soldier | T
+ he Martyrdom of St. Marina, of Antioch
+TRANSP:TRANSPARENT
+UID:synaxarium-20260730@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260731
+SUMMARY:📖 Martyrdom of St. Apa-Noub of Nahisah (+1 more) (24 Epep)
+DTEND;VALUE=DATE:20260801
+DESCRIPTION:24 Epep 1742 AM - The Martyrdom of St. Apa-Noub of Nahisah | Th
+ e Departure of Pope Simeon I, 42nd Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260731@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260801
+SUMMARY:📖 Consecration of the Church of St. Mercurius Abu-Safain (+7 mor
+ e) (25 Epep)
+DTEND;VALUE=DATE:20260802
+DESCRIPTION:25 Epep 1742 AM - The Consecration of the Church of St. Mercuri
+ us Abu-Safain | The Martyrdom of St. Isaac | The Martyrdom of St. Hilaria 
+ | The Martyrdom of Sts. Thecla and Mouji | The Martyrdom of St. Antonius (
+ Anthony) of Beba | The Martyrdom of St. Abakragoun | The Martyrdom of St. 
+ Dometius El-Souriany (The Syrian) | The Departure of St. Palamon
+TRANSP:TRANSPARENT
+UID:synaxarium-20260801@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260802
+SUMMARY:📖 Departure of the Upright St. Joseph, the Carpenter (+1 more) (
+ 26 Epep)
+DTEND;VALUE=DATE:20260803
+DESCRIPTION:26 Epep 1742 AM - The Departure of the Upright St. Joseph, the 
+ Carpenter | The Departure of St. Timothy, 22nd Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260802@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260803
+SUMMARY:📖 Martyrdom of St. Apamon (Abba Amoun) (+1 more) (27 Epep)
+DTEND;VALUE=DATE:20260804
+DESCRIPTION:27 Epep 1742 AM - The Martyrdom of St. Apamon (Abba Amoun) | Th
+ e Consecration of the Church of St. Abba Fam (Bifam), the Soldier of Oseem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260803@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260804
+SUMMARY:📖 Departure of St. Mary Magdalene (28 Epep)
+DTEND;VALUE=DATE:20260805
+DESCRIPTION:28 Epep 1742 AM - The Departure of St. Mary Magdalene
+TRANSP:TRANSPARENT
+UID:synaxarium-20260804@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260805
+SUMMARY:📖 Commemoration of the Three Major Feasts of the Lord (+2 more) 
+ (29 Epep)
+DTEND;VALUE=DATE:20260806
+DESCRIPTION:29 Epep 1742 AM - The Commemoration of the Three Major Feasts o
+ f the Lord | The Commemoration of the Relocation of the Relics of St. Andr
+ ew, the Apostle | The Martyrdom of St. Ouarshenoufa (Warshenofius)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260805@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260806
+SUMMARY:📖 Martyrdom of Sts. Mercurius and Ephraem (30 Epep)
+DTEND;VALUE=DATE:20260807
+DESCRIPTION:30 Epep 1742 AM - The Martyrdom of Sts. Mercurius and Ephraem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260806@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260807
+SUMMARY:📖 Martyrdom of St. Apoli, Son of Justus (+1 more) (1 Mesore)
+DTEND;VALUE=DATE:20260808
+DESCRIPTION:1 Mesore 1742 AM - The Martyrdom of St. Apoli, Son of Justus | 
+ The Departure of Pope Kyrillos V (Cyril), 112th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260807@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260808
+SUMMARY:📖 Departure of St. Pa'esa (Athanasia) (2 Mesore)
+DTEND;VALUE=DATE:20260809
+DESCRIPTION:2 Mesore 1742 AM - The Departure of St. Pa'esa (Athanasia)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260808@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260809
+SUMMARY:📖 Relocation of the Body of St. Simon (Simeon) the Stylite to th
+ e city of Constantinople (+1 more) (3 Mesore)
+DTEND;VALUE=DATE:20260810
+DESCRIPTION:3 Mesore 1742 AM - The Relocation of the Body of St. Simon (Sim
+ eon) the Stylite to the city of Constantinople | The Departure of Pope Ebr
+ imus (Primus), Fifth Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260809@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260810
+SUMMARY:📖 Departure of Hezekiah, the Righteous King (+1 more) (4 Mesore)
+DTEND;VALUE=DATE:20260811
+DESCRIPTION:4 Mesore 1742 AM - The Departure of Hezekiah, the Righteous Kin
+ g | The Consecration of the Church of the Great St. Anthony (Antonius)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260810@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260811
+SUMMARY:📖 Martyrdom of St. John the Soldier (5 Mesore)
+DTEND;VALUE=DATE:20260812
+DESCRIPTION:5 Mesore 1742 AM - The Martyrdom of St. John the Soldier
+TRANSP:TRANSPARENT
+UID:synaxarium-20260811@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260812
+SUMMARY:📖 Martyrdom of St. Julietta (+2 more) (6 Mesore)
+DTEND;VALUE=DATE:20260813
+DESCRIPTION:6 Mesore 1742 AM - The Martyrdom of St. Julietta | The Departur
+ e of St. Jacob al-Baradai | The Departure of Abba Besa, the Disciple of St
+ . Shenouda the Archimandrite
+TRANSP:TRANSPARENT
+UID:synaxarium-20260812@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260813
+SUMMARY:📖 Annunciation of the Angel to St. Joachim with the Birth of the
+  Virgin St. Mary (+2 more) (7 Mesore)
+DTEND;VALUE=DATE:20260814
+DESCRIPTION:7 Mesore 1742 AM - The Annunciation of the Angel to St. Joachim
+  with the Birth of the Virgin St. Mary | The Departure of Pope Timothy II,
+  26th Patriarch of Alexandria | The Departure of St. Pisentius the Hermit 
+ in the Todd Mount
+TRANSP:TRANSPARENT
+UID:synaxarium-20260813@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260814
+SUMMARY:📖 Martyrdom of Sts. Eleazar, Salome, His Wife, and Their Childre
+ n (8 Mesore)
+DTEND;VALUE=DATE:20260815
+DESCRIPTION:8 Mesore 1742 AM - The Martyrdom of Sts. Eleazar, Salome, His W
+ ife, and Their Children
+TRANSP:TRANSPARENT
+UID:synaxarium-20260814@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260815
+SUMMARY:📖 Martyrdom of St. Ari, the Priest of Shatanof (9 Mesore)
+DTEND;VALUE=DATE:20260816
+DESCRIPTION:9 Mesore 1742 AM - The Martyrdom of St. Ari, the Priest of Shat
+ anof
+TRANSP:TRANSPARENT
+UID:synaxarium-20260815@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260816
+SUMMARY:📖 Martyrdom of St. Pihebs (Bekhibs) (+1 more) (10 Mesore)
+DTEND;VALUE=DATE:20260817
+DESCRIPTION:10 Mesore 1742 AM - The Martyrdom of St. Pihebs (Bekhibs) | The
+  Martyrdom of St. Matra
+TRANSP:TRANSPARENT
+UID:synaxarium-20260816@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260817
+SUMMARY:📖 Departure of St. Moisis, Bishop of Ouseem (11 Mesore)
+DTEND;VALUE=DATE:20260818
+DESCRIPTION:11 Mesore 1742 AM - The Departure of St. Moisis, Bishop of Ouse
+ em
+TRANSP:TRANSPARENT
+UID:synaxarium-20260817@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260818
+SUMMARY:📖 Commemoration of the Honorable Archangel Michael (+1 more) (12
+  Mesore)
+DTEND;VALUE=DATE:20260819
+DESCRIPTION:12 Mesore 1742 AM - The Commemoration of the Honorable Archange
+ l Michael | The commemoration of the Reign of Emperor Constantine, in Rome
+TRANSP:TRANSPARENT
+UID:synaxarium-20260818@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260819
+SUMMARY:📖 Feast of Transfiguration of Our Lord on Mount Tabor (13 Mesore
+ )
+DTEND;VALUE=DATE:20260820
+DESCRIPTION:13 Mesore 1742 AM - The Feast of Transfiguration of Our Lord on
+  Mount Tabor
+TRANSP:TRANSPARENT
+UID:synaxarium-20260819@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260820
+SUMMARY:📖 Commemoration of the Great Sign, the Lord had Manifested Durin
+ g the Papacy of Pope Theophilus (14 Mesore)
+DTEND;VALUE=DATE:20260821
+DESCRIPTION:14 Mesore 1742 AM - The Commemoration of the Great Sign, the Lo
+ rd had Manifested During the Papacy of Pope Theophilus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260820@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260821
+SUMMARY:📖 Departure of St. Mary Known as Marina, the Ascetic (+1 more) (
+ 15 Mesore)
+DTEND;VALUE=DATE:20260822
+DESCRIPTION:15 Mesore 1742 AM - The Departure of St. Mary Known as Marina, 
+ the Ascetic | The Departure of the Saintly Archdeacon Habib Girgis
+TRANSP:TRANSPARENT
+UID:synaxarium-20260821@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260822
+SUMMARY:📖 Revealing of the Assumption of the Body of the Pure Virgin St.
+  Mary to Heaven (+1 more) (16 Mesore)
+DTEND;VALUE=DATE:20260823
+DESCRIPTION:16 Mesore 1742 AM - The Revealing of the Assumption of the Body
+  of the Pure Virgin St. Mary to Heaven | The Departure of Pope Matthew IV 
+ (Mattheos), 102nd Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260822@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260823
+SUMMARY:📖 Martyrdom of St. James the Soldier (17 Mesore)
+DTEND;VALUE=DATE:20260824
+DESCRIPTION:17 Mesore 1742 AM - The Martyrdom of St. James the Soldier
+TRANSP:TRANSPARENT
+UID:synaxarium-20260823@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260824
+SUMMARY:📖 Departure of St. Alexander, Patriarch of Constantinople (+1 mo
+ re) (18 Mesore)
+DTEND;VALUE=DATE:20260825
+DESCRIPTION:18 Mesore 1742 AM - The Departure of St. Alexander, Patriarch o
+ f Constantinople | The Martyrdom of St. Eudaemon, of Armant (El-Armanti)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260824@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260825
+SUMMARY:📖 Return of the Body of St. Macarius the Great to His Monastery 
+ in Scetis (19 Mesore)
+DTEND;VALUE=DATE:20260826
+DESCRIPTION:19 Mesore 1742 AM - The Return of the Body of St. Macarius the 
+ Great to His Monastery in Scetis
+TRANSP:TRANSPARENT
+UID:synaxarium-20260825@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260826
+SUMMARY:📖 Martyrdom of the Seven Young Men of Ephesus (20 Mesore)
+DTEND;VALUE=DATE:20260827
+DESCRIPTION:20 Mesore 1742 AM - The Martyrdom of the Seven Young Men of Eph
+ esus
+TRANSP:TRANSPARENT
+UID:synaxarium-20260826@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260827
+SUMMARY:📖 Commemoration of the Virgin St. Mary, the Mother of God (+1 mo
+ re) (21 Mesore)
+DTEND;VALUE=DATE:20260828
+DESCRIPTION:21 Mesore 1742 AM - The Commemoration of the Virgin St. Mary, t
+ he Mother of God | The Departure of St. Irene (Eirene)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260827@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260828
+SUMMARY:📖 Departure of Micah, the Prophet (+1 more) (22 Mesore)
+DTEND;VALUE=DATE:20260829
+DESCRIPTION:22 Mesore 1742 AM - The Departure of Micah, the Prophet | The D
+ eparture of St. Augustine
+TRANSP:TRANSPARENT
+UID:synaxarium-20260828@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260829
+SUMMARY:📖 Martyrdom of Thirty Thousand Christians in Alexandria (+1 more
+ ) (23 Mesore)
+DTEND;VALUE=DATE:20260830
+DESCRIPTION:23 Mesore 1742 AM - The Martyrdom of Thirty Thousand Christians
+  in Alexandria | The Martyrdom of St. Demian in Antioch
+TRANSP:TRANSPARENT
+UID:synaxarium-20260829@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260830
+SUMMARY:📖 Departure of St. Thomas, Bishop of Mar'ash (Syria) (+1 more) (
+ 24 Mesore)
+DTEND;VALUE=DATE:20260831
+DESCRIPTION:24 Mesore 1742 AM - The Departure of St. Thomas, Bishop of Mar'
+ ash (Syria) | The Departure of St. Takla Haymanot, the Ethiopian
+TRANSP:TRANSPARENT
+UID:synaxarium-20260830@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260831
+SUMMARY:📖 Departure of St. Bessarion, the Great (+1 more) (25 Mesore)
+DTEND;VALUE=DATE:20260901
+DESCRIPTION:25 Mesore 1742 AM - The Departure of St. Bessarion, the Great |
+  The Departure of Pope Macarius III, 114th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260831@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260901
+SUMMARY:📖 Martyrdom of St. Moses (Moisees) and his Sister Sarah (+1 more
+ ) (26 Mesore)
+DTEND;VALUE=DATE:20260902
+DESCRIPTION:26 Mesore 1742 AM - The Martyrdom of St. Moses (Moisees) and hi
+ s Sister Sarah | The Martyrdom of St. Agabius, the Soldier, and his Sister
+  Thecla
+TRANSP:TRANSPARENT
+UID:synaxarium-20260901@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260902
+SUMMARY:📖 Martyrdom of Sts. Benjamin and his Sister Eudoxia (+1 more) (2
+ 7 Mesore)
+DTEND;VALUE=DATE:20260903
+DESCRIPTION:27 Mesore 1742 AM - The Martyrdom of Sts. Benjamin and his Sist
+ er Eudoxia | The Martyrdom of St. Mary, the Armenian
+TRANSP:TRANSPARENT
+UID:synaxarium-20260902@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260903
+SUMMARY:📖 Commemoration of the Patriarchs: Abraham, Isaac, and Jacob (28
+  Mesore)
+DTEND;VALUE=DATE:20260904
+DESCRIPTION:28 Mesore 1742 AM - The Commemoration of the Patriarchs: Abraha
+ m, Isaac, and Jacob
+TRANSP:TRANSPARENT
+UID:synaxarium-20260903@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260904
+SUMMARY:📖 Commemoration of the Three Major Feasts of the Lord (+2 more) 
+ (29 Mesore)
+DTEND;VALUE=DATE:20260905
+DESCRIPTION:29 Mesore 1742 AM - The Commemoration of the Three Major Feasts
+  of the Lord | The Martyrdom of Sts. Athanasius, the Bishop and his two Se
+ rvants | The Arrival of the Relic of St. John, the Short, to the Wildernes
+ s of Scetis
+TRANSP:TRANSPARENT
+UID:synaxarium-20260904@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260905
+SUMMARY:📖 Departure of Malachi, the Prophet (30 Mesore)
+DTEND;VALUE=DATE:20260906
+DESCRIPTION:30 Mesore 1742 AM - The Departure of Malachi, the Prophet
+TRANSP:TRANSPARENT
+UID:synaxarium-20260905@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260906
+SUMMARY:📖 Departure of St. Eutychus (+1 more) (1 Nesi)
+DTEND;VALUE=DATE:20260907
+DESCRIPTION:1 Nesi 1742 AM - The Departure of St. Eutychus | The Martyrdom 
+ of St. Pishay (Abshai), the Antiochian
+TRANSP:TRANSPARENT
+UID:synaxarium-20260906@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260907
+SUMMARY:📖 Departure of St. Titus, the Apostle (2 Nesi)
+DTEND;VALUE=DATE:20260908
+DESCRIPTION:2 Nesi 1742 AM - The Departure of St. Titus, the Apostle
+TRANSP:TRANSPARENT
+UID:synaxarium-20260907@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260908
+SUMMARY:📖 commemoration of the Archangel Raphael (+2 more) (3 Nesi)
+DTEND;VALUE=DATE:20260909
+DESCRIPTION:3 Nesi 1742 AM - The commemoration of the Archangel Raphael | T
+ he Martyrdom of Sts. Andrianus, and his companions | The Departure of Pope
+  Yoannis XIV, 96th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20260908@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260909
+SUMMARY:📖 Departure of St. Poimen, the Hermit (4 Nesi)
+DTEND;VALUE=DATE:20260910
+DESCRIPTION:4 Nesi 1742 AM - The Departure of St. Poimen, the Hermit
+TRANSP:TRANSPARENT
+UID:synaxarium-20260909@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260910
+SUMMARY:📖 Departure of the Righteous Amos, the Prophet (+3 more) (5 Nesi
+ )
+DTEND;VALUE=DATE:20260911
+DESCRIPTION:5 Nesi 1742 AM - The Departure of the Righteous Amos, the Proph
+ et | The Departure of St. James, Bishop of Misr | The Departure of St. Yoa
+ nnis XV, 99th Pope of Alexandria | The Departure of St. Barsoum, the "Nake
+ d"
+TRANSP:TRANSPARENT
+UID:synaxarium-20260910@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260911
+SUMMARY:📖 Feast of El-Nayrouz (Beginning of the New Coptic Year) (+4 mor
+ e) (1 Thoout)
+DTEND;VALUE=DATE:20260912
+DESCRIPTION:1 Thoout 1743 AM - Feast of El-Nayrouz (Beginning of the New Co
+ ptic Year) | The Commemoration of the Healing of the Righteous Job | The M
+ artyrdom of St. Bartholomew the Apostle | The Departure of Pope Milius (Mi
+ lio), the Third Patriarch of the See of St. Mark | The Departure of Pope M
+ arcus (Mark) the Fifth, the Ninety-Eighth Patriarch of the See of St. Mark
+TRANSP:TRANSPARENT
+UID:synaxarium-20260911@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260912
+SUMMARY:📖 Martyrdom of St. John the Baptist (+1 more) (2 Thoout)
+DTEND;VALUE=DATE:20260913
+DESCRIPTION:2 Thoout 1743 AM - The Martyrdom of St. John the Baptist | The 
+ Martyrdom of St. Dasya the Soldier
+TRANSP:TRANSPARENT
+UID:synaxarium-20260912@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260913
+SUMMARY:📖 A Council held in the city of Alexandria, during the papacy of
+  Pope Dionysius, in reference to the immortality of the spirit (+1 more) (
+ 3 Thoout)
+DTEND;VALUE=DATE:20260914
+DESCRIPTION:3 Thoout 1743 AM - A Council held in the city of Alexandria, du
+ ring the papacy of Pope Dionysius, in reference to the immortality of the 
+ spirit | The Departure of St. Theodora the Penitent (of Alexandria)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260913@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260914
+SUMMARY:📖 Commemoration of Joshua, the son of Nun (+2 more) (4 Thoout)
+DTEND;VALUE=DATE:20260915
+DESCRIPTION:4 Thoout 1743 AM - The Commemoration of Joshua, the son of Nun 
+ | The Departure of Pope Macarius II, 69th Pope of Alexandria | The Departu
+ re of St. Verena
+TRANSP:TRANSPARENT
+UID:synaxarium-20260914@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:📖 Martyrdom of Saint Sophia (5 Thoout)
+DTEND;VALUE=DATE:20260916
+DESCRIPTION:5 Thoout 1743 AM - The Martyrdom of Saint Sophia
+TRANSP:TRANSPARENT
+UID:synaxarium-20260915@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260916
+SUMMARY:📖 Martyrdom of Isaiah the Prophet, Son of Amoz (+1 more) (6 Thoo
+ ut)
+DTEND;VALUE=DATE:20260917
+DESCRIPTION:6 Thoout 1743 AM - The Martyrdom of Isaiah the Prophet, Son of 
+ Amoz | The Martyrdom of Saint Basilissa
+TRANSP:TRANSPARENT
+UID:synaxarium-20260916@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260917
+SUMMARY:📖 Departure of Pope Dioscorus, 25th Pope of Alexandria (+3 more)
+  (7 Thoout)
+DTEND;VALUE=DATE:20260918
+DESCRIPTION:7 Thoout 1743 AM - The Departure of Pope Dioscorus, 25th Pope o
+ f Alexandria | The Departure of Pope Youannes (John) XII, 93rd Pope of Ale
+ xandria | The Martyrdom of St. Rebecca and her five children, Agathon, Pet
+ er, John, Amun and Amuna | The Departure of St. Severian (Severianus), Bis
+ hop of Gabala
+TRANSP:TRANSPARENT
+UID:synaxarium-20260917@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260918
+SUMMARY:📖 Departure of Moses the Prophet (+2 more) (8 Thoout)
+DTEND;VALUE=DATE:20260919
+DESCRIPTION:8 Thoout 1743 AM - The Departure of Moses the Prophet | The Mar
+ tyrdom of Zacharias the Priest | The Martyrdom of St. Dimides (Diomede), t
+ he Presbyter
+TRANSP:TRANSPARENT
+UID:synaxarium-20260918@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260919
+SUMMARY:📖 Martyrdom of St. Pisora the Bishop (+1 more) (9 Thoout)
+DTEND;VALUE=DATE:20260920
+DESCRIPTION:9 Thoout 1743 AM - The Martyrdom of St. Pisora the Bishop | The
+  Martyrdom of the Honorable Bishops, Pilus and Nylios
+TRANSP:TRANSPARENT
+UID:synaxarium-20260919@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260920
+SUMMARY:📖 Martyrdom of Sts. Youannes the Egyptian and his companions (+2
+  more) (10 Thoout)
+DTEND;VALUE=DATE:20260921
+DESCRIPTION:10 Thoout 1743 AM - The Martyrdom of Sts. Youannes the Egyptian
+  and his companions | The Martyrdom of Saint Matruna | The Commemoration o
+ f Sts. Basin and Her Three Children
+TRANSP:TRANSPARENT
+UID:synaxarium-20260920@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260921
+SUMMARY:📖 Martyrdom of Saint Basilides (Wasilides), the Minister (+1 mor
+ e) (11 Thoout)
+DTEND;VALUE=DATE:20260922
+DESCRIPTION:11 Thoout 1743 AM - The Martyrdom of Saint Basilides (Wasilides
+ ), the Minister | The Martyrdom of the Three Farmers in Esna
+TRANSP:TRANSPARENT
+UID:synaxarium-20260921@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260922
+SUMMARY:📖 Commemoration of the Archangel Michael (+2 more) (12 Thoout)
+DTEND;VALUE=DATE:20260923
+DESCRIPTION:12 Thoout 1743 AM - The Commemoration of the Archangel Michael 
+ | The Commemoration of the Assembly of the Third Ecumenical Council at Eph
+ esus | The Translocation of the relics of Sts. Clemus (Aklimos) and his co
+ mpanions
+TRANSP:TRANSPARENT
+UID:synaxarium-20260922@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260923
+SUMMARY:📖 Commemoration of the Miracle performed by St. Basilius (Basil)
+  the Great, Bishop of Caesarea, Cappadocia (+1 more) (13 Thoout)
+DTEND;VALUE=DATE:20260924
+DESCRIPTION:13 Thoout 1743 AM - The Commemoration of the Miracle performed 
+ by St. Basilius (Basil) the Great, Bishop of Caesarea, Cappadocia | The De
+ parture of Pope Mettaos II (Matthew II), 90th Patriarch of the See of St. 
+ Mark
+TRANSP:TRANSPARENT
+UID:synaxarium-20260923@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260924
+SUMMARY:📖 Departure of St. Agathon the Stylite (+1 more) (14 Thoout)
+DTEND;VALUE=DATE:20260925
+DESCRIPTION:14 Thoout 1743 AM - The Departure of St. Agathon the Stylite | 
+ The Martyrdom of Sts. Felix and Regula, his Sister, and St. Exuperantius
+TRANSP:TRANSPARENT
+UID:synaxarium-20260924@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260925
+SUMMARY:📖 Translocation of the Body of St. Stephen the Archdeacon (+1 mo
+ re) (15 Thoout)
+DTEND;VALUE=DATE:20260926
+DESCRIPTION:15 Thoout 1743 AM - The Translocation of the Body of St. Stephe
+ n the Archdeacon | The Departure of Anba Athanasius El-Quosy
+TRANSP:TRANSPARENT
+UID:synaxarium-20260925@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260926
+SUMMARY:📖 Consecration of the church of Resurrection in Jerusalem (16 Th
+ oout)
+DTEND;VALUE=DATE:20260927
+DESCRIPTION:16 Thoout 1743 AM - The Consecration of the church of Resurrect
+ ion in Jerusalem
+TRANSP:TRANSPARENT
+UID:synaxarium-20260926@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260927
+SUMMARY:📖 commemoration of the Celebration of the Honorable Cross in the
+  Church of Resurrection (+3 more) (17 Thoout)
+DTEND;VALUE=DATE:20260928
+DESCRIPTION:17 Thoout 1743 AM - The commemoration of the Celebration of the
+  Honorable Cross in the Church of Resurrection | The Martyrdom of St. Cast
+ or, the Presbyter | The Departure of St. Theognosta | The Departure of the
+  Saint el-Moallem (Master) Girgis el-Gohari
+TRANSP:TRANSPARENT
+UID:synaxarium-20260927@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260928
+SUMMARY:📖 Second day of the Feast of the Cross (+2 more) (18 Thoout)
+DTEND;VALUE=DATE:20260929
+DESCRIPTION:18 Thoout 1743 AM - The Second day of the Feast of the Cross | 
+ The Martyrdom of St. Prophorius (Porphyrius) | The Martyrdom of St. Stephe
+ n the Presbyter, and St. Niceta (Niketa)
+TRANSP:TRANSPARENT
+UID:synaxarium-20260928@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260929
+SUMMARY:📖 Third day of the Feast of the Cross (+1 more) (19 Thoout)
+DTEND;VALUE=DATE:20260930
+DESCRIPTION:19 Thoout 1743 AM - The Third day of the Feast of the Cross | T
+ he Commemoration of the lifting up of St. Gregory, from the Pit
+TRANSP:TRANSPARENT
+UID:synaxarium-20260929@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20260930
+SUMMARY:📖 Departure of St. Theopista (+2 more) (20 Thoout)
+DTEND;VALUE=DATE:20261001
+DESCRIPTION:20 Thoout 1743 AM - The Departure of St. Theopista | The Depart
+ ure of Pope Athanasius the Second, the Twenty-Eighth Patriarch of the See 
+ of St. Mark | The Martyrdom of St. Melitina the Virgin
+TRANSP:TRANSPARENT
+UID:synaxarium-20260930@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261001
+SUMMARY:📖 Commemoration of the Virgin St. Mary, the Theotokos (+1 more) 
+ (21 Thoout)
+DTEND;VALUE=DATE:20261002
+DESCRIPTION:21 Thoout 1743 AM - The Commemoration of the Virgin St. Mary, t
+ he Theotokos | The Martyrdom of St. Cyprian (Cyprianus) the Bishop and St.
+  Justina
+TRANSP:TRANSPARENT
+UID:synaxarium-20261001@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261002
+SUMMARY:📖 Martyrdom of Saints Cotylas (Kobtlas) and Axoua, his Sister, a
+ nd Tatas, his Friend (+1 more) (22 Thoout)
+DTEND;VALUE=DATE:20261003
+DESCRIPTION:22 Thoout 1743 AM - The Martyrdom of Saints Cotylas (Kobtlas) a
+ nd Axoua, his Sister, and Tatas, his Friend | The Martyrdom of St. Julius 
+ of Aqfahs (El-Akfehasi), the Writer of the Biography of Martyrs, and his c
+ ompanions
+TRANSP:TRANSPARENT
+UID:synaxarium-20261002@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261003
+SUMMARY:📖 Martyrdom of Sts. Eunapius (Onanius) and Andrew his Brother (+
+ 1 more) (23 Thoout)
+DTEND;VALUE=DATE:20261004
+DESCRIPTION:23 Thoout 1743 AM - The Martyrdom of Sts. Eunapius (Onanius) an
+ d Andrew his Brother | The Commemoration of the Martyr St. Thecla
+TRANSP:TRANSPARENT
+UID:synaxarium-20261003@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261004
+SUMMARY:📖 Martyrdom of St. Quadratus, One of the Seventy Disciples (+2 m
+ ore) (24 Thoout)
+DTEND;VALUE=DATE:20261005
+DESCRIPTION:24 Thoout 1743 AM - The Martyrdom of St. Quadratus, One of the 
+ Seventy Disciples | The Departure of St. Gregory, the Theologian | The Dep
+ arture of St. Gregory, the Monk
+TRANSP:TRANSPARENT
+UID:synaxarium-20261004@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261005
+SUMMARY:📖 Departure of Jonah, the Great Prophet (+1 more) (25 Thoout)
+DTEND;VALUE=DATE:20261006
+DESCRIPTION:25 Thoout 1743 AM - The Departure of Jonah, the Great Prophet |
+  The Martyrdom of St. Maurice, the Leader of the Theban Legion
+TRANSP:TRANSPARENT
+UID:synaxarium-20261005@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261006
+SUMMARY:📖 Annunciation of Zacharias the Priest with the Birth of John th
+ e Baptist (26 Thoout)
+DTEND;VALUE=DATE:20261007
+DESCRIPTION:26 Thoout 1743 AM - The Annunciation of Zacharias the Priest wi
+ th the Birth of John the Baptist
+TRANSP:TRANSPARENT
+UID:synaxarium-20261006@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261007
+SUMMARY:📖 Martyrdom of St. Eustathius, his Two Sons and his Wife (27 Tho
+ out)
+DTEND;VALUE=DATE:20261008
+DESCRIPTION:27 Thoout 1743 AM - The Martyrdom of St. Eustathius, his Two So
+ ns and his Wife
+TRANSP:TRANSPARENT
+UID:synaxarium-20261007@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261008
+SUMMARY:📖 Martyrdom of Saints Abadir (Apater) and Era-ee (Erini), his Si
+ ster (28 Thoout)
+DTEND;VALUE=DATE:20261009
+DESCRIPTION:28 Thoout 1743 AM - The Martyrdom of Saints Abadir (Apater) and
+  Era-ee (Erini), his Sister
+TRANSP:TRANSPARENT
+UID:synaxarium-20261008@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261009
+SUMMARY:📖 Commemoration of the Three Major Feasts of the Lord (+2 more) 
+ (29 Thoout)
+DTEND;VALUE=DATE:20261010
+DESCRIPTION:29 Thoout 1743 AM - The Commemoration of the Three Major Feasts
+  of the Lord | The Martyrdom of St. Arbsima (Repsima), Agatha her Mother a
+ nd the 72 Virgins | The Martyrdom of St. Febronia (the Coptic Nun)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261009@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261010
+SUMMARY:📖 Commemoration of the Miracle that God Performed for St. Athana
+ sius the Apostolic (30 Thoout)
+DTEND;VALUE=DATE:20261011
+DESCRIPTION:30 Thoout 1743 AM - The Commemoration of the Miracle that God P
+ erformed for St. Athanasius the Apostolic
+TRANSP:TRANSPARENT
+UID:synaxarium-20261010@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261011
+SUMMARY:📖 Martyrdom of Saint Anastasia (1 Paope)
+DTEND;VALUE=DATE:20261012
+DESCRIPTION:1 Paope 1743 AM - The Martyrdom of Saint Anastasia
+TRANSP:TRANSPARENT
+UID:synaxarium-20261011@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261012
+SUMMARY:📖 Coming of Saint Severus, Patriarch of Antioch, to Egypt (2 Pao
+ pe)
+DTEND;VALUE=DATE:20261013
+DESCRIPTION:2 Paope 1743 AM - The Coming of Saint Severus, Patriarch of Ant
+ ioch, to Egypt
+TRANSP:TRANSPARENT
+UID:synaxarium-20261012@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261013
+SUMMARY:📖 Departure of St. Siemon II, 51st Pope of the See of St. Mark (
+ +3 more) (3 Paope)
+DTEND;VALUE=DATE:20261014
+DESCRIPTION:3 Paope 1743 AM - The Departure of St. Siemon II, 51st Pope of 
+ the See of St. Mark | The Martyrdom of Sts. Ursus and Victor of the Theban
+  Legion | The Departure of Empress Theodora | The Martyrdom of St. John El
+ -Ashruby, the Soldier
+TRANSP:TRANSPARENT
+UID:synaxarium-20261013@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261014
+SUMMARY:📖 Martyrdom of St. Bacchus, the Friend of St. Sergius (4 Paope)
+DTEND;VALUE=DATE:20261015
+DESCRIPTION:4 Paope 1743 AM - The Martyrdom of St. Bacchus, the Friend of S
+ t. Sergius
+TRANSP:TRANSPARENT
+UID:synaxarium-20261014@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261015
+SUMMARY:📖 Martyrdom of St. Paul, Patriarch of Constantinople (+1 more) (
+ 5 Paope)
+DTEND;VALUE=DATE:20261016
+DESCRIPTION:5 Paope 1743 AM - The Martyrdom of St. Paul, Patriarch of Const
+ antinople | The Departure of Anba Peter, Bishop of El-Bahnasa
+TRANSP:TRANSPARENT
+UID:synaxarium-20261015@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261016
+SUMMARY:📖 Departure of the Righteous Hannah, Mother of Samuel, the Proph
+ et (6 Paope)
+DTEND;VALUE=DATE:20261017
+DESCRIPTION:6 Paope 1743 AM - The Departure of the Righteous Hannah, Mother
+  of Samuel, the Prophet
+TRANSP:TRANSPARENT
+UID:synaxarium-20261016@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261017
+SUMMARY:📖 Departure of St. Paul of Tammoh (7 Paope)
+DTEND;VALUE=DATE:20261018
+DESCRIPTION:7 Paope 1743 AM - The Departure of St. Paul of Tammoh
+TRANSP:TRANSPARENT
+UID:synaxarium-20261017@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261018
+SUMMARY:📖 Martyrdom of St. Matra (+2 more) (8 Paope)
+DTEND;VALUE=DATE:20261019
+DESCRIPTION:8 Paope 1743 AM - The Martyrdom of St. Matra | The Martyrdom of
+  the Saints Abba Or, Tosia (Susanna) and their Children | The Departure of
+  Abba Agathon, the Hermit
+TRANSP:TRANSPARENT
+UID:synaxarium-20261018@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261019
+SUMMARY:📖 Departure of Pope Omanious (Eumenes), the Seventh Patriarch of
+  the See of St. Mark (+1 more) (9 Paope)
+DTEND;VALUE=DATE:20261020
+DESCRIPTION:9 Paope 1743 AM - The Departure of Pope Omanious (Eumenes), the
+  Seventh Patriarch of the See of St. Mark | The Commemoration of St. Simon
+  (Simeon), the Bishop
+TRANSP:TRANSPARENT
+UID:synaxarium-20261019@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261020
+SUMMARY:📖 Martyrdom of St. Sergius, the Friend of St. Bacchus (10 Paope)
+DTEND;VALUE=DATE:20261021
+DESCRIPTION:10 Paope 1743 AM - The Martyrdom of St. Sergius, the Friend of 
+ St. Bacchus
+TRANSP:TRANSPARENT
+UID:synaxarium-20261020@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261021
+SUMMARY:📖 Departure of St. James, Patriarch of Antioch (+1 more) (11 Pao
+ pe)
+DTEND;VALUE=DATE:20261022
+DESCRIPTION:11 Paope 1743 AM - The Departure of St. James, Patriarch of Ant
+ ioch | The Departure of St. Pelagia, the Penitent
+TRANSP:TRANSPARENT
+UID:synaxarium-20261021@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261022
+SUMMARY:📖 Commemoration of the Honorable Archangel Michael (+2 more) (12
+  Paope)
+DTEND;VALUE=DATE:20261023
+DESCRIPTION:12 Paope 1743 AM - The Commemoration of the Honorable Archangel
+  Michael | The Martyrdom of St. Matthew the Evangelist | The Departure of 
+ Abba Demetrius I, the Vinedresser, 12th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261022@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261023
+SUMMARY:📖 Departure of Saint Zacharias, the Monk (13 Paope)
+DTEND;VALUE=DATE:20261024
+DESCRIPTION:13 Paope 1743 AM - The Departure of Saint Zacharias, the Monk
+TRANSP:TRANSPARENT
+UID:synaxarium-20261023@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261024
+SUMMARY:📖 Departure of St. Philip, One of the Seven Deacons (14 Paope)
+DTEND;VALUE=DATE:20261025
+DESCRIPTION:14 Paope 1743 AM - The Departure of St. Philip, One of the Seve
+ n Deacons
+TRANSP:TRANSPARENT
+UID:synaxarium-20261024@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261025
+SUMMARY:📖 Martyrdom of Saint Panteleimon, the Physician (15 Paope)
+DTEND;VALUE=DATE:20261026
+DESCRIPTION:15 Paope 1743 AM - The Martyrdom of Saint Panteleimon, the Phys
+ ician
+TRANSP:TRANSPARENT
+UID:synaxarium-20261025@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261026
+SUMMARY:📖 Departure of St. Agathon, 39th Pope of Alexandria (+1 more) (1
+ 6 Paope)
+DTEND;VALUE=DATE:20261027
+DESCRIPTION:16 Paope 1743 AM - The Departure of St. Agathon, 39th Pope of A
+ lexandria | The Commemoration of the Sts. Carpus, Apollo and Peter
+TRANSP:TRANSPARENT
+UID:synaxarium-20261026@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261027
+SUMMARY:📖 Departure of St. Dioscorus II, 31st Pope of Alexandria (17 Pao
+ pe)
+DTEND;VALUE=DATE:20261028
+DESCRIPTION:17 Paope 1743 AM - The Departure of St. Dioscorus II, 31st Pope
+  of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261027@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261028
+SUMMARY:📖 Departure of the Honorable Father Saint Theophilus, 23rd Pope 
+ of Alexandria (18 Paope)
+DTEND;VALUE=DATE:20261029
+DESCRIPTION:18 Paope 1743 AM - The Departure of the Honorable Father Saint 
+ Theophilus, 23rd Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261028@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261029
+SUMMARY:📖 Martyrdom of Sts. Theophilus and His Wife in Fayyum (+1 more) 
+ (19 Paope)
+DTEND;VALUE=DATE:20261030
+DESCRIPTION:19 Paope 1743 AM - The Martyrdom of Sts. Theophilus and His Wif
+ e in Fayyum | The Assembly of a Council in Antioch against Paul of Samosat
+ a
+TRANSP:TRANSPARENT
+UID:synaxarium-20261029@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261030
+SUMMARY:📖 Departure of the Great St. John Colobos (the Short) (20 Paope)
+DTEND;VALUE=DATE:20261031
+DESCRIPTION:20 Paope 1743 AM - The Departure of the Great St. John Colobos 
+ (the Short)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261030@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261031
+SUMMARY:📖 Commemoration of the Theotokos, the Virgin St. Mary (+3 more) 
+ (21 Paope)
+DTEND;VALUE=DATE:20261101
+DESCRIPTION:21 Paope 1743 AM - The Commemoration of the Theotokos, the Virg
+ in St. Mary | The Departure of Joel the Prophet | The Relocation of the Bo
+ dy of Lazarus, the Beloved of the Lord | The Departure of Anba Roweis, (St
+ . Freig, Ava Tegi)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261031@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261101
+SUMMARY:📖 Martyrdom of Saint Luke the Evangelist (22 Paope)
+DTEND;VALUE=DATE:20261102
+DESCRIPTION:22 Paope 1743 AM - The Martyrdom of Saint Luke the Evangelist
+TRANSP:TRANSPARENT
+UID:synaxarium-20261101@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261102
+SUMMARY:📖 Martyrdom of St. Dionysius, Bishop of Corinth (+1 more) (23 Pa
+ ope)
+DTEND;VALUE=DATE:20261103
+DESCRIPTION:23 Paope 1743 AM - The Martyrdom of St. Dionysius, Bishop of Co
+ rinth | The Departure of St. Yousab, 52nd Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261102@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261103
+SUMMARY:📖 Departure of the Great Father Abba Hilarion, the Monk (+1 more
+ ) (24 Paope)
+DTEND;VALUE=DATE:20261104
+DESCRIPTION:24 Paope 1743 AM - The Departure of the Great Father Abba Hilar
+ ion, the Monk | The Martyrdom of the Sts. Paul, Longinus and Deenah (Zena)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261103@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261104
+SUMMARY:📖 Departure of Saint Abib, the Friend of St. Apollo (+1 more) (2
+ 5 Paope)
+DTEND;VALUE=DATE:20261105
+DESCRIPTION:25 Paope 1743 AM - The Departure of Saint Abib, the Friend of S
+ t. Apollo | The Consecration of the Church of the martyr Julius El-Akfehas
+ i (Aqfahs), the Writer of the Biography of Martyrs
+TRANSP:TRANSPARENT
+UID:synaxarium-20261104@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261105
+SUMMARY:📖 Martyrdom of Saint Timon the Apostle (+1 more) (26 Paope)
+DTEND;VALUE=DATE:20261106
+DESCRIPTION:26 Paope 1743 AM - The Martyrdom of Saint Timon the Apostle | T
+ he Commemoration of the Seven Martyrs on the Mount of St. Antonius
+TRANSP:TRANSPARENT
+UID:synaxarium-20261105@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261106
+SUMMARY:📖 Martyrdom of St. Macarius, Bishop of Edko (Tkoou) (27 Paope)
+DTEND;VALUE=DATE:20261107
+DESCRIPTION:27 Paope 1743 AM - The Martyrdom of St. Macarius, Bishop of Edk
+ o (Tkoou)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261106@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261107
+SUMMARY:📖 Martyrdom of the Sts. Marcian (Marcianus) and Mercurius (28 Pa
+ ope)
+DTEND;VALUE=DATE:20261108
+DESCRIPTION:28 Paope 1743 AM - Martyrdom of the Sts. Marcian (Marcianus) an
+ d Mercurius
+TRANSP:TRANSPARENT
+UID:synaxarium-20261107@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261108
+SUMMARY:📖 commemoration of the Three Major Feasts of the Lord (+2 more) 
+ (29 Paope)
+DTEND;VALUE=DATE:20261109
+DESCRIPTION:29 Paope 1743 AM - The commemoration of the Three Major Feasts 
+ of the Lord | The Martyrdom of St. Demetrius of Thessalonica | The Departu
+ re of Pope Gabriel VII, the 95th Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261108@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261109
+SUMMARY:📖 Appearance of the Holy Head of St. Mark the Evangelist and the
+  Consecration of his Church (+1 more) (30 Paope)
+DTEND;VALUE=DATE:20261110
+DESCRIPTION:30 Paope 1743 AM - The Appearance of the Holy Head of St. Mark 
+ the Evangelist and the Consecration of his Church | The Departure of St. I
+ brahim El-Menofy, the Hermit
+TRANSP:TRANSPARENT
+UID:synaxarium-20261109@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261110
+SUMMARY:📖 Martyrdom of ST. Cleopas the Apostle, one of the two Disciples
+  of Emmaus (+3 more) (1 Hator)
+DTEND;VALUE=DATE:20261111
+DESCRIPTION:1 Hator 1743 AM - The Martyrdom of ST. Cleopas the Apostle, one
+  of the two Disciples of Emmaus | The Martyrdom of St. Cyriacus, Bishop of
+  Jerusalem and his Mother | The Martyrdom of the Saints Maximus, Numitius,
+  Victor (Boctor), and Philip (Philopus) | The Martyrdom of St. Anastasia t
+ he Elder and St. Cyril (Kyrollos)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261110@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261111
+SUMMARY:📖 Departure of St. Peter III, 27th Pope of Alexandria (+2 more) 
+ (2 Hator)
+DTEND;VALUE=DATE:20261112
+DESCRIPTION:2 Hator 1743 AM - The Departure of St. Peter III, 27th Pope of 
+ Alexandria | The Martyrdom of St. Macarius the Libyan | The Departure of S
+ t. Aframios El-Rahawy
+TRANSP:TRANSPARENT
+UID:synaxarium-20261111@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261112
+SUMMARY:📖 Martyrdom of St. Athanasius and His Sister, Irene (+2 more) (3
+  Hator)
+DTEND;VALUE=DATE:20261113
+DESCRIPTION:3 Hator 1743 AM - The Martyrdom of St. Athanasius and His Siste
+ r, Irene | The Martyrdom of St. Aghathon | The Departure of St. Cyriacus, 
+ from the city of Corinth
+TRANSP:TRANSPARENT
+UID:synaxarium-20261112@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261113
+SUMMARY:📖 Martyrdom of Saints John and James, Bishops of Persia (+2 more
+ ) (4 Hator)
+DTEND;VALUE=DATE:20261114
+DESCRIPTION:4 Hator 1743 AM - The Martyrdom of Saints John and James, Bisho
+ ps of Persia | The Martyrdom of Anba Thomas, the Bishop | The Martyrdom of
+  Saints Epimachus and Adrianus (Azarianus)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261113@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261114
+SUMMARY:📖 Appearance of the Head of St. Longinus, the Soldier (+3 more) 
+ (5 Hator)
+DTEND;VALUE=DATE:20261115
+DESCRIPTION:5 Hator 1743 AM - The Appearance of the Head of St. Longinus, t
+ he Soldier | The Martyrdom of St. Timothy, the Deacon | The Relocation of 
+ the Body of St. Theodore, the Prince, to the city of Shotb | The Departure
+  of St. Yousab (Joseph) on the Shamah Mount
+TRANSP:TRANSPARENT
+UID:synaxarium-20261114@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261115
+SUMMARY:📖 Commemoration of the Consecration of the church of the Virgin 
+ in the Mouharaque Monastery in Quosquam Mount (+1 more) (6 Hator)
+DTEND;VALUE=DATE:20261116
+DESCRIPTION:6 Hator 1743 AM - The Commemoration of the Consecration of the 
+ church of the Virgin in the Mouharaque Monastery in Quosquam Mount | The D
+ eparture of St. Felix, Pope of Rome
+TRANSP:TRANSPARENT
+UID:synaxarium-20261115@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261116
+SUMMARY:📖 Consecration of the Church of St. George of Cappadocia, in the
+  city of Lydda (+4 more) (7 Hator)
+DTEND;VALUE=DATE:20261117
+DESCRIPTION:7 Hator 1743 AM - The Consecration of the Church of St. George 
+ of Cappadocia, in the city of Lydda | The Martyrdom of St. George, the Ale
+ xandrian | The Martyrdom of St. Nehroua (Naharua), of Fayyum | The Martyrd
+ om of Sts. Akebsyma, Itala and Joseph | The Departure of St. Mina, Bishop 
+ of Tamai (Thmoui) El-Amdid
+TRANSP:TRANSPARENT
+UID:synaxarium-20261116@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261117
+SUMMARY:📖 Commemoration of the Four Incorporeal Creatures (+2 more) (8 H
+ ator)
+DTEND;VALUE=DATE:20261118
+DESCRIPTION:8 Hator 1743 AM - The Commemoration of the Four Incorporeal Cre
+ atures | The Martyrdom of St. Nikandros, Priest of Myra | The Departure of
+  Father Pierius, Dean of the Theological School of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261117@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261118
+SUMMARY:📖 Assembly of the First Ecumenical Council at Nicea (+2 more) (9
+  Hator)
+DTEND;VALUE=DATE:20261119
+DESCRIPTION:9 Hator 1743 AM - The Assembly of the First Ecumenical Council 
+ at Nicea | The Departure of Pope Isaac, the 41st Pope of Alexandria | The 
+ Consecration of the Great Cathedral in Abbasia - Cairo
+TRANSP:TRANSPARENT
+UID:synaxarium-20261118@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261119
+SUMMARY:📖 Martyrdom of the Fifty Virgins and their mother St. Sophia (+1
+  more) (10 Hator)
+DTEND;VALUE=DATE:20261120
+DESCRIPTION:10 Hator 1743 AM - The Martyrdom of the Fifty Virgins and their
+  mother St. Sophia | The Assembly of a Council in Rome because of the glor
+ ious Feast of Theophany and the Great Lent
+TRANSP:TRANSPARENT
+UID:synaxarium-20261119@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261120
+SUMMARY:📖 Departure of St. Anna (Hannah), the mother of the Holy Virgin 
+ St. Mary (+2 more) (11 Hator)
+DTEND;VALUE=DATE:20261121
+DESCRIPTION:11 Hator 1743 AM - The Departure of St. Anna (Hannah), the moth
+ er of the Holy Virgin St. Mary | The Martyrdom of St. Michael, the Monk | 
+ The Martyrdom of Sts. Archelaus and Elisha the Hegumen
+TRANSP:TRANSPARENT
+UID:synaxarium-20261120@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261121
+SUMMARY:📖 Commemoration of the Honored Archangel Michael, the Head of th
+ e Heavenly Hosts (+1 more) (12 Hator)
+DTEND;VALUE=DATE:20261122
+DESCRIPTION:12 Hator 1743 AM - The Commemoration of the Honored Archangel M
+ ichael, the Head of the Heavenly Hosts | The Departure of St. John (Youhan
+ na), the Syrian
+TRANSP:TRANSPARENT
+UID:synaxarium-20261121@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261122
+SUMMARY:📖 Commemoration of the Honorable Archangel Gabriel (+4 more) (13
+  Hator)
+DTEND;VALUE=DATE:20261123
+DESCRIPTION:13 Hator 1743 AM - The Commemoration of the Honorable Archangel
+  Gabriel | The Departure of Pope Zacharias, 64th Pope of Alexandria | The 
+ Martyrdom of St. Tadros Tyro | The Departure of St. Timothy, Bishop of Ans
+ ena (Antinoe) | The Departure of Anba Yousab (Joseph), in El-Assas Mountai
+ n
+TRANSP:TRANSPARENT
+UID:synaxarium-20261122@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261123
+SUMMARY:📖 Departure of St. Martinus, Bishop of Thrace (+1 more) (14 Hato
+ r)
+DTEND;VALUE=DATE:20261124
+DESCRIPTION:14 Hator 1743 AM - The Departure of St. Martinus, Bishop of Thr
+ ace | The Martyrdom of Officer Faros and the Six Hermits
+TRANSP:TRANSPARENT
+UID:synaxarium-20261123@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261124
+SUMMARY:📖 Martyrdom of Saint Mari-Mina, the Wonder Worker (+1 more) (15 
+ Hator)
+DTEND;VALUE=DATE:20261125
+DESCRIPTION:15 Hator 1743 AM - The Martyrdom of Saint Mari-Mina, the Wonder
+  Worker | The Departure of St. John, El-Rabban (Priest-Monk)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261124@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261125
+SUMMARY:📖 Beginning of the Fast of the Nativity (Advent) in our Coptic O
+ rthodox Church (+4 more) (16 Hator)
+DTEND;VALUE=DATE:20261126
+DESCRIPTION:16 Hator 1743 AM - The Beginning of the Fast of the Nativity (A
+ dvent) in our Coptic Orthodox Church | The Consecration of the Church of S
+ t. Abu-Nofer (Onuphrius) the Hermit | The Martyrdom of Saint Yostus, the B
+ ishop | The Departure of Pope Mina II, the 61st Patriarch of the SEE of St
+ . Mark | The Departure of St. Nilus of Sinai
+TRANSP:TRANSPARENT
+UID:synaxarium-20261125@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261126
+SUMMARY:📖 Departure of Saint John Chrysostom (+1 more) (17 Hator)
+DTEND;VALUE=DATE:20261127
+DESCRIPTION:17 Hator 1743 AM - The Departure of Saint John Chrysostom | The
+  Departure of St. Paul of the Danfeek Mount
+TRANSP:TRANSPARENT
+UID:synaxarium-20261126@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261127
+SUMMARY:📖 Martyrdom of Saint Philip the Apostle (+2 more) (18 Hator)
+DTEND;VALUE=DATE:20261128
+DESCRIPTION:18 Hator 1743 AM - The Martyrdom of Saint Philip the Apostle | 
+ The Martyrdom of the Two Saints: Atrasis and Yona (Junia) | The Commemorat
+ ion of the Miracle of Moving the Mokattam Mountain
+TRANSP:TRANSPARENT
+UID:synaxarium-20261127@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261128
+SUMMARY:📖 Consecration of the Church of Sts. Sergius and Bacchus (+1 mor
+ e) (19 Hator)
+DTEND;VALUE=DATE:20261129
+DESCRIPTION:19 Hator 1743 AM - The Consecration of the Church of Sts. Sergi
+ us and Bacchus | The Martyrdom of St. Abibus
+TRANSP:TRANSPARENT
+UID:synaxarium-20261128@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261129
+SUMMARY:📖 Departure of St. Anianus, 2nd Pope of Alexandria (+1 more) (20
+  Hator)
+DTEND;VALUE=DATE:20261130
+DESCRIPTION:20 Hator 1743 AM - The Departure of St. Anianus, 2nd Pope of Al
+ exandria | The Consecration of the Churches of Prince Theodore El-Shotbe, 
+ and Prince Theodore El-Mishreke
+TRANSP:TRANSPARENT
+UID:synaxarium-20261129@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261130
+SUMMARY:📖 Commemoration of the Virgin St. Mary, the Theotokos (+5 more) 
+ (21 Hator)
+DTEND;VALUE=DATE:20261201
+DESCRIPTION:21 Hator 1743 AM - The Commemoration of the Virgin St. Mary, th
+ e Theotokos | The Departure of Saint Gregory, the Wonder Worker (Thaumatur
+ gus) | The Departure of Saint Cosma II, 54th Pope of Alexandria | The Depa
+ rture of St. John El-Tabayse in Assiut Mount | The Commemoration of the Ho
+ ly Martyrs Alphaeus, Zacchaeus, Romanus and John, and the Commemoration of
+  the Saints Thomas, Victor and Isaac of the City of Ashmunein | The Transl
+ ocation of the Body of St. Yehness (John) Kama from his monastery to the S
+ yrian Monastery
+TRANSP:TRANSPARENT
+UID:synaxarium-20261130@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261201
+SUMMARY:📖 Martyrdom of Saints Cosmas, Demian, Their Brothers and Their M
+ other (22 Hator)
+DTEND;VALUE=DATE:20261202
+DESCRIPTION:22 Hator 1743 AM - The Martyrdom of Saints Cosmas, Demian, Thei
+ r Brothers and Their Mother
+TRANSP:TRANSPARENT
+UID:synaxarium-20261201@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261202
+SUMMARY:📖 Departure of St. Cornelius the Centurion (+1 more) (23 Hator)
+DTEND;VALUE=DATE:20261203
+DESCRIPTION:23 Hator 1743 AM - The Departure of St. Cornelius the Centurion
+  | The Consecration of the Church of the Martyr, St. Marina
+TRANSP:TRANSPARENT
+UID:synaxarium-20261202@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:📖 Commemoration of the Twenty-Four Presbyters (+2 more) (24 Hato
+ r)
+DTEND;VALUE=DATE:20261204
+DESCRIPTION:24 Hator 1743 AM - The Commemoration of the Twenty-Four Presbyt
+ ers | The Martyrdom of Bishop Narcees, and St. Thecla | The Departure of S
+ t. Proclus, Patriarch of Constantinople
+TRANSP:TRANSPARENT
+UID:synaxarium-20261203@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261204
+SUMMARY:📖 Martyrdom of St. Mercurius Known as the Saint with the Two Swo
+ rds (25 Hator)
+DTEND;VALUE=DATE:20261205
+DESCRIPTION:25 Hator 1743 AM - The Martyrdom of St. Mercurius Known as the 
+ Saint with the Two Swords
+TRANSP:TRANSPARENT
+UID:synaxarium-20261204@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261205
+SUMMARY:📖 Martyrdom of Sts. Valerian and Tiburtius, His Brother (+1 more
+ ) (26 Hator)
+DTEND;VALUE=DATE:20261206
+DESCRIPTION:26 Hator 1743 AM - The Martyrdom of Sts. Valerian and Tiburtius
+ , His Brother | The Departure of St. Gregory, Bishop of Nyssa
+TRANSP:TRANSPARENT
+UID:synaxarium-20261205@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261206
+SUMMARY:📖 Martyrdom of St. James the Persian (Intercisus, Sawn-Asunder) 
+ (+1 more) (27 Hator)
+DTEND;VALUE=DATE:20261207
+DESCRIPTION:27 Hator 1743 AM - The Martyrdom of St. James the Persian (Inte
+ rcisus, Sawn-Asunder) | The Consecration of the Church of St. Victor Ebn-R
+ omanus
+TRANSP:TRANSPARENT
+UID:synaxarium-20261206@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261207
+SUMMARY:📖 Martyrdom of St. Sarapamon, Bishop of Niku (28 Hator)
+DTEND;VALUE=DATE:20261208
+DESCRIPTION:28 Hator 1743 AM - The Martyrdom of St. Sarapamon, Bishop of Ni
+ ku
+TRANSP:TRANSPARENT
+UID:synaxarium-20261207@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261208
+SUMMARY:📖 commemoration of the Three Major Feasts of the Lord (+3 more) 
+ (29 Hator)
+DTEND;VALUE=DATE:20261209
+DESCRIPTION:29 Hator 1743 AM - The commemoration of the Three Major Feasts 
+ of the Lord | The Martyrdom of St. Peter, “the Seal of the Martyrs”, 1
+ 7th Pope of Alexandria | The Martyrdom of St. Clement, Pope of Rome | The 
+ Martyrdom of St. Catherine of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261208@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261209
+SUMMARY:📖 Martyrdom of St. Macarius (+3 more) (30 Hator)
+DTEND;VALUE=DATE:20261210
+DESCRIPTION:30 Hator 1743 AM - The Martyrdom of St. Macarius | The Martyrdo
+ m of the Monk St. John El-Qalyuby | The Departure of St. Acacius, Patriarc
+ h of Constantinople | The Consecration of the Church of Saints Cosmas, Dem
+ ian, Their Brothers and Their Mother
+TRANSP:TRANSPARENT
+UID:synaxarium-20261209@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261210
+SUMMARY:📖 Departure of Pope Youannes III, the 40th Patriarch of Alexandr
+ ia (+4 more) (1 Kiahk)
+DTEND;VALUE=DATE:20261211
+DESCRIPTION:1 Kiahk 1743 AM - The Departure of Pope Youannes III, the 40th 
+ Patriarch of Alexandria | The Departure of Pope Athanasius III, the 76th P
+ atriarch of Alexandria | The Departure of St. Peter El-Rahawy, Bishop of G
+ aza | The Consecration of the Church of the Martyr Abe-Fam the Soldier, in
+  the city of Abnub | The Consecration of the Church of the Saint Abba Shen
+ ouda, the Archimandrite
+TRANSP:TRANSPARENT
+UID:synaxarium-20261210@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261211
+SUMMARY:📖 Departure of the Saint Abba Or (Abahor), the Monk (+1 more) (2
+  Kiahk)
+DTEND;VALUE=DATE:20261212
+DESCRIPTION:2 Kiahk 1743 AM - The Departure of the Saint Abba Or (Abahor), 
+ the Monk | The Departure of the Saint Abba Hermina, the Anchorite
+TRANSP:TRANSPARENT
+UID:synaxarium-20261211@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261212
+SUMMARY:📖 Entrance of Saint Mary into the Temple at Jerusalem (+1 more) 
+ (3 Kiahk)
+DTEND;VALUE=DATE:20261213
+DESCRIPTION:3 Kiahk 1743 AM - The Entrance of Saint Mary into the Temple at
+  Jerusalem | The Martyrdom of St. Bestavros, the New Martyr
+TRANSP:TRANSPARENT
+UID:synaxarium-20261212@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261213
+SUMMARY:📖 Martyrdom of St. Andrew, One of the Twelve Apostles (+2 more) 
+ (4 Kiahk)
+DTEND;VALUE=DATE:20261214
+DESCRIPTION:4 Kiahk 1743 AM - The Martyrdom of St. Andrew, One of the Twelv
+ e Apostles | The consecration of the Church of St. John El-Heraquly | The 
+ Translocation of the Bodies of the Two Saints Anba Bishoy and Anba Paula
+TRANSP:TRANSPARENT
+UID:synaxarium-20261213@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261214
+SUMMARY:📖 Departure of Nahum, the Prophet (+2 more) (5 Kiahk)
+DTEND;VALUE=DATE:20261215
+DESCRIPTION:5 Kiahk 1743 AM - The Departure of Nahum, the Prophet | The Mar
+ tyrdom of St. Victor (Boctor) of Assiut | The Martyrdom of St. Isidore (Is
+ idorus)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261214@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261215
+SUMMARY:📖 Departure of Pope Abraam (Abraham) Ebn-Zaraa, 62nd pope of Ale
+ xandria (+1 more) (6 Kiahk)
+DTEND;VALUE=DATE:20261216
+DESCRIPTION:6 Kiahk 1743 AM - The Departure of Pope Abraam (Abraham) Ebn-Za
+ raa, 62nd pope of Alexandria | The Martyrdom of St. Patlas (Anatolius – 
+ Anatole) the presbyter
+TRANSP:TRANSPARENT
+UID:synaxarium-20261215@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261216
+SUMMARY:📖 Departure of St. Mettaos El-Fakhoury (Matthew the Poor) (+4 mo
+ re) (7 Kiahk)
+DTEND;VALUE=DATE:20261217
+DESCRIPTION:7 Kiahk 1743 AM - The Departure of St. Mettaos El-Fakhoury (Mat
+ thew the Poor) | The Martyrdom of Saints Banina and Banawa | The Consecrat
+ ion of the Church of St. Abiskhiron (of Qalin) El-kelieni | The Departure 
+ of St. John Bishop of Armant | The Martyrdom of the Distinguished Coptic E
+ ngineer Sa-eed Ebn Kateb El-Faraghany
+TRANSP:TRANSPARENT
+UID:synaxarium-20261216@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261217
+SUMMARY:📖 Martyrdom of St. Esi (Isi) and His Sister Thecla (+3 more) (8 
+ Kiahk)
+DTEND;VALUE=DATE:20261218
+DESCRIPTION:8 Kiahk 1743 AM - The Martyrdom of St. Esi (Isi) and His Sister
+  Thecla | The Martyrdom of the Two Saints: Barbara and Juliana | The Depar
+ ture of the Saint Abba Samuel the Confessor | The Departure of St. Heracla
+ s (Yaraklas), 13th Pope of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261217@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261218
+SUMMARY:📖 Departure of St. Poemen the Confessor (9 Kiahk)
+DTEND;VALUE=DATE:20261219
+DESCRIPTION:9 Kiahk 1743 AM - The Departure of St. Poemen the Confessor
+TRANSP:TRANSPARENT
+UID:synaxarium-20261218@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261219
+SUMMARY:📖 Departure of St. Nicholas, Bishop of Myra (+2 more) (10 Kiahk)
+DTEND;VALUE=DATE:20261220
+DESCRIPTION:10 Kiahk 1743 AM - The Departure of St. Nicholas, Bishop of Myr
+ a | The Martyrdom of St. Shura of Akhmeem | The Relocation of the Body of 
+ St. Severus, Patriarch of Antioch
+TRANSP:TRANSPARENT
+UID:synaxarium-20261219@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261220
+SUMMARY:📖 Departure of Anba Pijimi, the Anchorite (+2 more) (11 Kiahk)
+DTEND;VALUE=DATE:20261221
+DESCRIPTION:11 Kiahk 1743 AM - The Departure of Anba Pijimi, the Anchorite 
+ | The Martyrdom of St. Abtelmaos (Ptolemy), a Native of Denderah | The Com
+ memoration of the consecration of the Church of St. Claudius (Ekladius), i
+ n the city of Bakour, district of Abu-Taig
+TRANSP:TRANSPARENT
+UID:synaxarium-20261220@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261221
+SUMMARY:📖 Commemoration of the Honorable Michael, the Archangel (+3 more
+ ) (12 Kiahk)
+DTEND;VALUE=DATE:20261222
+DESCRIPTION:12 Kiahk 1743 AM - The Commemoration of the Honorable Michael, 
+ the Archangel | The Departure of St. Hedra, Bishop of Aswan | The Departur
+ e of St. John the Confessor | Assembly of a Council in Rome against Benate
+ s (Novatus) the Priest
+TRANSP:TRANSPARENT
+UID:synaxarium-20261221@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261222
+SUMMARY:📖 Commemoration of the Honorable Archangel Raphael (+5 more) (13
+  Kiahk)
+DTEND;VALUE=DATE:20261223
+DESCRIPTION:13 Kiahk 1743 AM - The Commemoration of the Honorable Archangel
+  Raphael | The Martyrdom of St. Barsanuphius, the Monk | The Departure of 
+ Pope Mark (Marcus) VIII, 108th Pope of Alexandria | The Departure of St. A
+ prakius | The Departure of St. Elias (Elijah) the Anchorite | The Consecra
+ tion of the Church of St. Misael the Anchorite
+TRANSP:TRANSPARENT
+UID:synaxarium-20261222@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261223
+SUMMARY:📖 Martyrdom of Saint (Mari) Behnam and Sarah, His Sister (+4 mor
+ e) (14 Kiahk)
+DTEND;VALUE=DATE:20261224
+DESCRIPTION:14 Kiahk 1743 AM - The Martyrdom of Saint (Mari) Behnam and Sar
+ ah, His Sister | The Martyrdom of Saint Ammonius, Bishop of Esna (Latopoli
+ s) | The Martyrdom of Saints Simeon of Menouf, Abba Or, and Abba Mina the 
+ Elder | The Departure of Pope Christodoulos, 66th Pope of Alexandria | The
+  Departure of Saint Christodoulos, the Anchorite
+TRANSP:TRANSPARENT
+UID:synaxarium-20261223@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261224
+SUMMARY:📖 Departure of St. Gregory, Patriarch of the Armenians (+2 more)
+  (15 Kiahk)
+DTEND;VALUE=DATE:20261225
+DESCRIPTION:15 Kiahk 1743 AM - The Departure of St. Gregory, Patriarch of t
+ he Armenians | The Departure of St. Lucas, the Stylite | The Departure of 
+ the saint Anba Ezekiel, a native of Armunt
+TRANSP:TRANSPARENT
+UID:synaxarium-20261224@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261225
+SUMMARY:📖 Departure of the Righteous Gideon, One of the Judges of Israel
+  (+4 more) (16 Kiahk)
+DTEND;VALUE=DATE:20261226
+DESCRIPTION:16 Kiahk 1743 AM - The Departure of the Righteous Gideon, One o
+ f the Judges of Israel | The Martyrdom of Saints Harouadj, Ananias and Kho
+ uzi | The Martyrdom of Sts. Eulogius and Arsenius, Patron Sts. of El-Hadid
+  monastery in Akhmeem | The Martyrdom of St. Amsah el-Quifty | The Consecr
+ ation of the Church of St. James, the Persian
+TRANSP:TRANSPARENT
+UID:synaxarium-20261225@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261226
+SUMMARY:📖 Commemoration of the Relocation of the Body of St. Luke the St
+ ylite (+1 more) (17 Kiahk)
+DTEND;VALUE=DATE:20261227
+DESCRIPTION:17 Kiahk 1743 AM - The Commemoration of the Relocation of the B
+ ody of St. Luke the Stylite | The Departure of St. Elias, in Mount Bash-wa
+ w
+TRANSP:TRANSPARENT
+UID:synaxarium-20261226@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261227
+SUMMARY:📖 Commemoration of the Relocation of the Relics of St. Titus to 
+ Constantinople (+1 more) (18 Kiahk)
+DTEND;VALUE=DATE:20261228
+DESCRIPTION:18 Kiahk 1743 AM - The Commemoration of the Relocation of the R
+ elics of St. Titus to Constantinople | The Martyrdom of St. Heracleas and 
+ St. Philemon the Priest
+TRANSP:TRANSPARENT
+UID:synaxarium-20261227@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261228
+SUMMARY:📖 Departure of Pope Gabriel VI, the 91st Pope of Alexandria (+1 
+ more) (19 Kiahk)
+DTEND;VALUE=DATE:20261229
+DESCRIPTION:19 Kiahk 1743 AM - The Departure of Pope Gabriel VI, the 91st P
+ ope of Alexandria | The Departure of Anba John, Bishop of El-Berollos, Who
+  Gathered the Biographies of the Saints (The Synaxarium)
+TRANSP:TRANSPARENT
+UID:synaxarium-20261228@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261229
+SUMMARY:📖 Departure of Haggai the Prophet (+1 more) (20 Kiahk)
+DTEND;VALUE=DATE:20261230
+DESCRIPTION:20 Kiahk 1743 AM - The Departure of Haggai the Prophet | The Ma
+ rtyrdom of Abba Elias, Bishop of El-Kosiah
+TRANSP:TRANSPARENT
+UID:synaxarium-20261229@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261230
+SUMMARY:📖 Commemoration of the Pure Virgin St. Mary, the Theotokos (+1 m
+ ore) (21 Kiahk)
+DTEND;VALUE=DATE:20261231
+DESCRIPTION:21 Kiahk 1743 AM - The Commemoration of the Pure Virgin St. Mar
+ y, the Theotokos | The Martyrdom of St. Barnabas, One of the Seventy Apost
+ les
+TRANSP:TRANSPARENT
+UID:synaxarium-20261230@coptic-calendar
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261204T010811Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:📖 Commemoration of the Honorable Archangel Gabriel, the Announce
+ r (+2 more) (22 Kiahk)
+DTEND;VALUE=DATE:20270101
+DESCRIPTION:22 Kiahk 1743 AM - The Commemoration of the Honorable Archangel
+  Gabriel, the Announcer | The Martyrdom of St. Pachom and Dalusham his Sis
+ ter | The Departure of Pope Anastasius, the 36th Patriarch of Alexandria
+TRANSP:TRANSPARENT
+UID:synaxarium-20261231@coptic-calendar
+END:VEVENT
+END:VCALENDAR
