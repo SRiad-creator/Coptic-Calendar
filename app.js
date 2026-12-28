@@ -446,6 +446,84 @@ function setYear(year, updateUrl = true) {
     renderCalendar(yr);
 }
 
+// Subscribe by URL modal helpers
+function getCalendarBaseUrl() {
+    if (window.location && /^https?:/i.test(window.location.protocol)) {
+        return window.location.href.split(/[?#]/)[0].replace(/[^/]*$/, '');
+    }
+    return 'https://sriad-creator.github.io/Coptic-Calendar/';
+}
+
+function buildSubscribeModalBody(year = activeYear) {
+    const cfg = YEAR_CONFIG[year] || YEAR_CONFIG[2027];
+    const yearEl = document.getElementById('subModalYear');
+    const listEl = document.getElementById('subFeedList');
+    if (yearEl) yearEl.textContent = String(cfg.year);
+    if (!listEl) return;
+
+    const base = getCalendarBaseUrl();
+    const feeds = [
+        { label: '📅 All Events', desc: 'Feasts, Saints, Sundays & Fasts', href: cfg.ics.all.href },
+        { label: '📖 Daily Synaxarium', desc: 'Full 365-day Synaxarium', href: cfg.ics.synaxarium.href },
+        { label: '🎄 Feasts', desc: 'Major & Minor Feasts', href: cfg.ics.feasts.href },
+        { label: '☦️ Saints', desc: 'Saints & Commemorations', href: cfg.ics.saints.href },
+        { label: '🟢 Sundays', desc: 'Sunday Gospels & Tunes', href: cfg.ics.sundays.href },
+        { label: '🐟 Fasts', desc: 'Fasting Periods', href: cfg.ics.fasts.href }
+    ];
+
+    listEl.innerHTML = feeds.map(f => {
+        const httpsUrl = base + f.href;
+        const webcalUrl = httpsUrl.replace(/^https?:/i, 'webcal:');
+        return `
+            <div class="sub-feed-row">
+                <div class="sub-feed-info">
+                    <div class="sub-feed-name">${f.label}</div>
+                    <div class="sub-feed-desc">${f.desc}</div>
+                </div>
+                <div class="sub-feed-actions">
+                    <button type="button" class="sub-copy-btn" onclick="copySubscribeUrl('${httpsUrl}', this)">Copy URL</button>
+                    <a href="${webcalUrl}" class="sub-webcal-btn">Apple / Outlook</a>
+                </div>
+            </div>
+        `;
+    }).join('');
+}
+
+function openSubscribeModal() {
+    buildSubscribeModalBody(activeYear);
+    const modal = document.getElementById('subscribeModal');
+    if (modal) modal.hidden = false;
+}
+
+function closeSubscribeModal() {
+    const modal = document.getElementById('subscribeModal');
+    if (modal) modal.hidden = true;
+}
+
+function copySubscribeUrl(url, btn) {
+    const markCopied = () => {
+        if (!btn) return;
+        const orig = btn.textContent;
+        btn.textContent = '✓ Copied!';
+        btn.classList.add('copied');
+        setTimeout(() => {
+            btn.textContent = orig;
+            btn.classList.remove('copied');
+        }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(markCopied).catch(() => {
+            window.prompt('Copy this calendar URL:', url);
+        });
+    } else {
+        window.prompt('Copy this calendar URL:', url);
+    }
+}
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeSubscribeModal();
+});
+
 // Initialize — check ?year= query param, then saved preference, default 2027
 document.addEventListener('DOMContentLoaded', () => {
     const params = new URLSearchParams(window.location.search);
