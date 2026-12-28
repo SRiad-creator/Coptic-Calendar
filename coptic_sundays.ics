@@ -13,7 +13,7 @@ DTEND;VALUE=DATE:20270104
 DESCRIPTION:Tune: Kiahk. Gospel: Luke 1:57-80 (Birth of St. John the Baptis
  t) Coptic date: 25 Kiahk Theme: Birth of John
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-kiahk-25-kiahk-2027-01-03-sunday@coptic-calendar
+UID:c27-9da79284@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -23,7 +23,7 @@ DTEND;VALUE=DATE:20270111
 DESCRIPTION:Tune: Annual. Gospel: Matthew 2:13-23 (The Flight into Egypt) C
  optic date: 2 Tobe
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-tobe-2-tobe-2027-01-10-sunday@coptic-calendar
+UID:c27-fab70ae3@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -33,7 +33,7 @@ DTEND;VALUE=DATE:20270118
 DESCRIPTION:Tune: Annual. Gospel: Luke 11:27-36 (Blessed are those who hear
   the word of God) Coptic date: 9 Tobe
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-tobe-9-tobe-2027-01-17-sunday@coptic-calendar
+UID:c27-5283f543@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -43,7 +43,7 @@ DTEND;VALUE=DATE:20270125
 DESCRIPTION:Tune: Annual. Gospel: John 3:22-36 (John the Baptist's Testimon
  y) Coptic date: 16 Tobe
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-tobe-16-tobe-2027-01-24-sunday@coptic-calendar
+UID:c27-1dcc2429@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -53,7 +53,7 @@ DTEND;VALUE=DATE:20270201
 DESCRIPTION:Tune: Annual. Gospel: John 9:1-38 (The Man Born Blind) Coptic d
  ate: 23 Tobe
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-tobe-23-tobe-2027-01-31-sunday@coptic-calendar
+UID:c27-336df610@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -63,7 +63,7 @@ DTEND;VALUE=DATE:20270208
 DESCRIPTION:Tune: Annual. Gospel: John 6:22-27 (Labour for the food that en
  dures) Coptic date: 30 Tobe
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-meshir-30-tobe-2027-02-07-sunday@coptic-calendar
+UID:c27-3932df4b@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -73,7 +73,7 @@ DTEND;VALUE=DATE:20270215
 DESCRIPTION:Tune: Annual. Gospel: John 6:5-14 (Feeding of the Five Thousand
  ) Coptic date: 7 Meshir
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-meshir-7-meshir-2027-02-14-sunday@coptic-calendar
+UID:c27-b5d41f22@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -83,7 +83,7 @@ DTEND;VALUE=DATE:20270222
 DESCRIPTION:Tune: Annual. Gospel: John 6:27-46 (I am the Bread of Life) Cop
  tic date: 14 Meshir Synaxarion: St. Severus of Antioch.
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-meshir-14-meshir-2027-02-21-sunday@coptic-calendar
+UID:c27-e8e9ca1a@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -93,17 +93,17 @@ DTEND;VALUE=DATE:20270301
 DESCRIPTION:Tune: Annual. Gospel: Luke 19:1-10 (Zacchaeus) Coptic date: 21 
  Meshir
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-meshir-21-meshir-2027-02-28-sunday@coptic-calendar
+UID:c27-f16f8cc6@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:🟢 Pre-Lent Sunday (28 Meshir)
 DTEND;VALUE=DATE:20270308
-DESCRIPTION:Tune: Annual. Gospel: Matthew 6:1-18 (Charity, Prayer, Fasting)
-  Coptic date: 28 Meshir Theme: Preparation
+DESCRIPTION:Tune: Annual. Gospel: Matthew 6:1-18 (Charity\, Prayer\, Fastin
+ g) Coptic date: 28 Meshir Theme: Preparation
 TRANSP:TRANSPARENT
-UID:pre-lent-sunday-28-meshir-2027-03-07-sunday@coptic-calendar
+UID:c27-2c8a0512@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -114,7 +114,7 @@ DESCRIPTION:Tune: Lenten. Gospel: Matthew 6:19-33 (Seek first the Kingdom o
  f God) Coptic date: 5 Paremhotep Theme: Treasures in Heaven Synaxarion: St
  . Sarapamon the Archpriest.
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-lent-5-paremhotep-2027-03-14-sunday@coptic-calendar
+UID:c27-ae3c6908@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -125,7 +125,7 @@ DESCRIPTION:Tune: Lenten. Gospel: Matthew 4:1-11 (The Temptation on the Mou
  nt) Coptic date: 12 Paremhotep Theme: Temptation Synaxarion: Fr. Pishoy Ka
  mel.
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-lent-12-paremhotep-2027-03-21-sunday@coptic-calendar
+UID:c27-f876752b@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -135,7 +135,7 @@ DTEND;VALUE=DATE:20270329
 DESCRIPTION:Tune: Lenten. Gospel: Luke 15:11-32 (Repentance in the Father's
   bosom) Coptic date: 19 Paremhotep Theme: Prodigal Son
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-lent-19-paremhotep-2027-03-28-sunday@coptic-calendar
+UID:c27-7047c29d@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -145,7 +145,7 @@ DTEND;VALUE=DATE:20270405
 DESCRIPTION:Tune: Lenten. Gospel: John 4:1-42 (Worship in Spirit and Truth)
   Coptic date: 26 Paremhotep Theme: Samaritan Woman
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-lent-26-paremhotep-2027-04-04-sunday@coptic-calendar
+UID:c27-242116f9@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -155,7 +155,7 @@ DTEND;VALUE=DATE:20270412
 DESCRIPTION:Tune: Lenten. Gospel: John 5:1-18 (Healing of the Paralytic at 
  Bethesda) Coptic date: 3 Parmoute Theme: Paralytic Man
 TRANSP:TRANSPARENT
-UID:5th-sunday-of-lent-3-parmoute-2027-04-11-sunday@coptic-calendar
+UID:c27-27cb77fa@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -165,7 +165,7 @@ DTEND;VALUE=DATE:20270419
 DESCRIPTION:Tune: Lenten. Gospel: John 9:1-41 (Spiritual enlightenment) Cop
  tic date: 10 Parmoute Theme: Man Born Blind
 TRANSP:TRANSPARENT
-UID:6th-sunday-of-lent-10-parmoute-2027-04-18-sunday@coptic-calendar
+UID:c27-b9976b1a@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -175,7 +175,7 @@ DTEND;VALUE=DATE:20270510
 DESCRIPTION:Tune: Joyful. Gospel: John 20:19-31 (Blessed are those who have
   not seen) Coptic date: 1 Pashons
 TRANSP:TRANSPARENT
-UID:thomas-sunday-1-pashons-2027-05-09-sunday@coptic-calendar
+UID:c27-d906b2de@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -185,7 +185,7 @@ DTEND;VALUE=DATE:20270517
 DESCRIPTION:Tune: Joyful. Gospel: John 6:35-45 (The Bread of Life) Coptic d
  ate: 8 Pashons Theme: Bread of Life
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-holy-50-8-pashons-2027-05-16-sunday@coptic-calendar
+UID:c27-3623f51d@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -195,7 +195,7 @@ DTEND;VALUE=DATE:20270524
 DESCRIPTION:Tune: Joyful. Gospel: John 4:1-42 (The Water of Life) Coptic da
  te: 15 Pashons Theme: Water of Life Synaxarion: St. Simon the Zealot.
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-holy-50-15-pashons-2027-05-23-sunday@coptic-calendar
+UID:c27-56582464@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -205,17 +205,17 @@ DTEND;VALUE=DATE:20270531
 DESCRIPTION:Tune: Joyful. Gospel: John 12:35-50 (The Light of the World) Co
  ptic date: 22 Pashons Theme: Light of the World
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-holy-50-22-pashons-2027-05-30-sunday@coptic-calendar
+UID:c27-566fb2a5@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
 DTSTART;VALUE=DATE:20270606
 SUMMARY:🟡 5th Sunday of Holy 50 — Way Truth Life
 DTEND;VALUE=DATE:20270607
-DESCRIPTION:Tune: Joyful. Gospel: John 14:1-11 (The Way, the Truth, and the
-  Life) Coptic date: 29 Pashons Theme: Way Truth Life
+DESCRIPTION:Tune: Joyful. Gospel: John 14:1-11 (The Way\, the Truth\, and t
+ he Life) Coptic date: 29 Pashons Theme: Way Truth Life
 TRANSP:TRANSPARENT
-UID:5th-sunday-of-holy-50-29-pashons-2027-06-06-sunday@coptic-calendar
+UID:c27-72ea5e22@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -225,7 +225,7 @@ DTEND;VALUE=DATE:20270614
 DESCRIPTION:Tune: Joyful. Gospel: John 16:23-33 (Conqueror of the World) Co
  ptic date: 6 Paone Theme: Conqueror Synaxarion: St. Didymus the Blind.
 TRANSP:TRANSPARENT
-UID:6th-sunday-of-holy-50-6-paone-2027-06-13-sunday@coptic-calendar
+UID:c27-0d0a36d6@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -235,7 +235,7 @@ DTEND;VALUE=DATE:20270628
 DESCRIPTION:Tune: Annual. Gospel: Matthew 12:22-37 (A House Divided) Coptic
   date: 20 Paone Synaxarion: Prophet Elisha.
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-paone-20-paone-2027-06-27-sunday@coptic-calendar
+UID:c27-c528e25f@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -245,7 +245,7 @@ DTEND;VALUE=DATE:20270705
 DESCRIPTION:Tune: Annual. Gospel: Luke 6:27-38 (Love Your Enemies) Coptic d
  ate: 27 Paone
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-paone-27-paone-2027-07-04-sunday@coptic-calendar
+UID:c27-3bf2af06@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -255,7 +255,7 @@ DTEND;VALUE=DATE:20270712
 DESCRIPTION:Tune: Annual. Gospel: Luke 10:1-20 (Sending of the Seventy) Cop
  tic date: 4 Epep Synaxarion: Sts. Abakir & John (relics).
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-epep-4-epep-2027-07-11-sunday@coptic-calendar
+UID:c27-436c5669@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -265,7 +265,7 @@ DTEND;VALUE=DATE:20270719
 DESCRIPTION:Tune: Annual. Gospel: Matthew 18:1-9 (Who is the Greatest?) Cop
  tic date: 11 Epep
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-epep-11-epep-2027-07-18-sunday@coptic-calendar
+UID:c27-157127c5@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -275,7 +275,7 @@ DTEND;VALUE=DATE:20270726
 DESCRIPTION:Tune: Annual. Gospel: Luke 9:10-17 (Feeding the Five Thousand) 
  Coptic date: 18 Epep
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-epep-18-epep-2027-07-25-sunday@coptic-calendar
+UID:c27-5828d925@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -285,7 +285,7 @@ DTEND;VALUE=DATE:20270802
 DESCRIPTION:Tune: Annual. Gospel: John 11:1-45 (The Raising of Lazarus) Cop
  tic date: 25 Epep
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-epep-25-epep-2027-08-01-sunday@coptic-calendar
+UID:c27-abf8ad97@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -295,7 +295,7 @@ DTEND;VALUE=DATE:20270809
 DESCRIPTION:Tune: Annual. Gospel: Luke 20:9-19 (Parable of the Wicked Vined
  ressers) Coptic date: 2 Mesore
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-mesore-2-mesore-2027-08-08-sunday@coptic-calendar
+UID:c27-d305874f@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -305,7 +305,7 @@ DTEND;VALUE=DATE:20270816
 DESCRIPTION:Tune: Annual. Gospel: Luke 5:27-39 (The Call of Matthew/Levi) C
  optic date: 9 Mesore
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-mesore-9-mesore-2027-08-15-sunday@coptic-calendar
+UID:c27-5b599104@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -315,7 +315,7 @@ DTEND;VALUE=DATE:20270823
 DESCRIPTION:Tune: Annual. Gospel: Mark 3:22-35 (The True Family of Jesus) C
  optic date: 16 Mesore Synaxarion: Assumption of St. Mary.
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-mesore-16-mesore-2027-08-22-sunday@coptic-calendar
+UID:c27-ef3505d1@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -325,7 +325,7 @@ DTEND;VALUE=DATE:20270830
 DESCRIPTION:Tune: Annual. Gospel: Mark 13:3-37 (Watchfulness and the End Ti
  mes) Coptic date: 23 Mesore
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-mesore-23-mesore-2027-08-29-sunday@coptic-calendar
+UID:c27-430c2e83@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -335,7 +335,7 @@ DTEND;VALUE=DATE:20270906
 DESCRIPTION:Tune: Annual. Gospel: Luke 9:12-17 (Miracle of the Five Loaves)
   Coptic date: 30 Mesore
 TRANSP:TRANSPARENT
-UID:5th-sunday-of-mesore-30-mesore-2027-09-05-sunday@coptic-calendar
+UID:c27-0e13c580@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -345,7 +345,7 @@ DTEND;VALUE=DATE:20270913
 DESCRIPTION:Tune: Joyful. Gospel: Luke 4:14-30 (Coptic New Year 1744 AM) Co
  ptic date: 1 Thoout Theme: Nayrouz
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-thoout-1-thoout-2027-09-12-sunday@coptic-calendar
+UID:c27-f65b6d96@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -355,7 +355,7 @@ DTEND;VALUE=DATE:20270920
 DESCRIPTION:Tune: Annual. Gospel: Luke 7:28-35 (Jesus Speaks of St. John) C
  optic date: 8 Thoout
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-thoout-8-thoout-2027-09-19-sunday@coptic-calendar
+UID:c27-d6897637@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -365,7 +365,7 @@ DTEND;VALUE=DATE:20270927
 DESCRIPTION:Tune: Annual. Gospel: Luke 10:21-28 (Jesus Rejoices in the Spir
  it / The Great Commandment) Coptic date: 15 Thoout
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-thoout-15-thoout-2027-09-26-sunday@coptic-calendar
+UID:c27-f0469e88@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -375,7 +375,7 @@ DTEND;VALUE=DATE:20271004
 DESCRIPTION:Tune: Annual. Gospel: Luke 19:1-10 (Zacchaeus) Coptic date: 22 
  Thoout
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-thoout-22-thoout-2027-10-03-sunday@coptic-calendar
+UID:c27-9bacc46e@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -386,7 +386,7 @@ DESCRIPTION:Tune: Annual. Gospel: Luke 7:36-50 (Jesus Forgives the Sinful W
  oman) Coptic date: 29 Thoout Synaxarion: Commemoration of the Three Major 
  Feasts of the Lord.
 TRANSP:TRANSPARENT
-UID:5th-sunday-of-thoout-29-thoout-2027-10-10-sunday@coptic-calendar
+UID:c27-ca87206d@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -396,7 +396,7 @@ DTEND;VALUE=DATE:20271018
 DESCRIPTION:Tune: Annual. Gospel: Mark 2:1-12 (Healing of the Paralytic) Co
  ptic date: 6 Paope
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-paope-6-paope-2027-10-17-sunday@coptic-calendar
+UID:c27-61e7a935@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -406,7 +406,7 @@ DTEND;VALUE=DATE:20271025
 DESCRIPTION:Tune: Annual. Gospel: Luke 5:1-11 (The Miraculous Catch of Fish
  ) Coptic date: 13 Paope
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-paope-13-paope-2027-10-24-sunday@coptic-calendar
+UID:c27-95c7a5dd@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -416,7 +416,7 @@ DTEND;VALUE=DATE:20271101
 DESCRIPTION:Tune: Annual. Gospel: Matthew 12:22-28 (Healing of the Blind an
  d Mute Demoniac) Coptic date: 20 Paope
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-paope-20-paope-2027-10-31-sunday@coptic-calendar
+UID:c27-8e2a5e75@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -426,7 +426,7 @@ DTEND;VALUE=DATE:20271108
 DESCRIPTION:Tune: Annual. Gospel: Luke 7:11-17 (Raising of the Widow of Nai
  n's Son) Coptic date: 27 Paope
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-paope-27-paope-2027-11-07-sunday@coptic-calendar
+UID:c27-2fe19f9f@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -436,7 +436,7 @@ DTEND;VALUE=DATE:20271115
 DESCRIPTION:Tune: Annual. Gospel: Luke 8:4-15 (Parable of the Sower (Luke))
   Coptic date: 4 Hator
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-hator-4-hator-2027-11-14-sunday@coptic-calendar
+UID:c27-f3a8a3aa@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -446,7 +446,7 @@ DTEND;VALUE=DATE:20271122
 DESCRIPTION:Tune: Annual. Gospel: Matthew 13:1-9 (Parable of the Sower (Mat
  thew)) Coptic date: 11 Hator
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-hator-11-hator-2027-11-21-sunday@coptic-calendar
+UID:c27-1c5fd7b4@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -456,7 +456,7 @@ DTEND;VALUE=DATE:20271129
 DESCRIPTION:Tune: Annual. Gospel: Luke 14:25-35 (Counting the Cost of Disci
  pleship) Coptic date: 18 Hator Synaxarion: St. Philip the Apostle.
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-hator-18-hator-2027-11-28-sunday@coptic-calendar
+UID:c27-66036d1c@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -466,7 +466,7 @@ DTEND;VALUE=DATE:20271206
 DESCRIPTION:Tune: Annual. Gospel: Mark 10:17-31 (The Rich Young Ruler) Copt
  ic date: 25 Hator Synaxarion: St. Philopater Mercurius.
 TRANSP:TRANSPARENT
-UID:4th-sunday-of-hator-25-hator-2027-12-05-sunday@coptic-calendar
+UID:c27-db80e43c@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -476,7 +476,7 @@ DTEND;VALUE=DATE:20271213
 DESCRIPTION:Tune: Kiahk. Gospel: Luke 1:1-25 (The angel announces the birth
   of John) Coptic date: 2 Kiahk Theme: Annunciation to Zechariah
 TRANSP:TRANSPARENT
-UID:1st-sunday-of-kiahk-2-kiahk-2027-12-12-sunday@coptic-calendar
+UID:c27-be883eb0@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -486,7 +486,7 @@ DTEND;VALUE=DATE:20271220
 DESCRIPTION:Tune: Kiahk. Gospel: Luke 1:26-38 (The angel announces to St. M
  ary) Coptic date: 9 Kiahk Theme: Annunciation to Mary
 TRANSP:TRANSPARENT
-UID:2nd-sunday-of-kiahk-9-kiahk-2027-12-19-sunday@coptic-calendar
+UID:c27-5e45bfb6@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -496,6 +496,6 @@ DTEND;VALUE=DATE:20271227
 DESCRIPTION:Tune: Kiahk. Gospel: Luke 1:39-56 (Mary visits Elizabeth) Copti
  c date: 16 Kiahk Theme: Visitation Synaxarion: Gideon the Judge.
 TRANSP:TRANSPARENT
-UID:3rd-sunday-of-kiahk-16-kiahk-2027-12-26-sunday@coptic-calendar
+UID:c27-57275b3e@cc
 END:VEVENT
 END:VCALENDAR
