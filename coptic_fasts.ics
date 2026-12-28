@@ -12,7 +12,7 @@ SUMMARY:🐟 Nativity Fast Ends (28 Kiahk)
 DTEND;VALUE=DATE:20270107
 DESCRIPTION:28 Kiahk 1743 AM - Conclusion of the 43-day Advent fast
 TRANSP:TRANSPARENT
-UID:nativity-fast-ends-28-kiahk-2027-01-06@coptic-calendar
+UID:c27-4fc34fd4@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -22,7 +22,7 @@ DTEND;VALUE=DATE:20270119
 DESCRIPTION:10 Tobe 1743 AM - Eve of the Feast of Theophany - day of strict
   fasting
 TRANSP:TRANSPARENT
-UID:paramouni-of-theophany-10-tobe-2027-01-18@coptic-calendar
+UID:c27-88202112@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -32,7 +32,7 @@ DTEND;VALUE=DATE:20270223
 DESCRIPTION:15 Meshir 1743 AM - Three-day fast commemorating the people of 
  Nineveh
 TRANSP:TRANSPARENT
-UID:jonah-s-fast-begins-15-meshir-2027-02-22@coptic-calendar
+UID:c27-906300ba@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -41,17 +41,17 @@ SUMMARY:🐟 Jonah's Fast Ends (17 Meshir)
 DTEND;VALUE=DATE:20270225
 DESCRIPTION:17 Meshir 1743 AM - Conclusion of the three-day Nineveh fast
 TRANSP:TRANSPARENT
-UID:jonah-s-fast-ends-17-meshir-2027-02-24@coptic-calendar
+UID:c27-d562e1c1@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
 DTSTART;VALUE=DATE:20270308
 SUMMARY:🐟 Great Lent Begins (29 Meshir)
 DTEND;VALUE=DATE:20270309
-DESCRIPTION:29 Meshir 1743 AM - Beginning of the 55-day Great Lent, strict 
- vegan fast
+DESCRIPTION:29 Meshir 1743 AM - Beginning of the 55-day Great Lent\, strict
+  vegan fast
 TRANSP:TRANSPARENT
-UID:great-lent-begins-29-meshir-2027-03-08@coptic-calendar
+UID:c27-5c0ae7ea@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -61,7 +61,7 @@ DTEND;VALUE=DATE:20270424
 DESCRIPTION:15 Parmoute 1743 AM - Final Friday of Great Lent before Holy We
  ek
 TRANSP:TRANSPARENT
-UID:last-friday-of-lent-15-parmoute-2027-04-23@coptic-calendar
+UID:c27-738cdfa7@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -71,17 +71,17 @@ DTEND;VALUE=DATE:20270501
 DESCRIPTION:22 Parmoute 1743 AM - Crucifixion of our Lord Jesus Christ for 
  the salvation of the world
 TRANSP:TRANSPARENT
-UID:good-friday-22-parmoute-2027-04-30@coptic-calendar
+UID:c27-0ef59b18@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
 DTSTART;VALUE=DATE:20270621
 SUMMARY:🐟 Apostles' Fast Begins (14 Paone)
 DTEND;VALUE=DATE:20270622
-DESCRIPTION:14 Paone 1743 AM - Vegan fast honouring the Apostles, begins th
- e day after Pentecost
+DESCRIPTION:14 Paone 1743 AM - Vegan fast honouring the Apostles\, begins t
+ he day after Pentecost
 TRANSP:TRANSPARENT
-UID:apostles-fast-begins-14-paone-2027-06-21@coptic-calendar
+UID:c27-a5f80672@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -90,7 +90,7 @@ SUMMARY:🐟 Apostles' Fast Ends (4 Epep)
 DTEND;VALUE=DATE:20270712
 DESCRIPTION:4 Epep 1743 AM - Conclusion of the Apostles Fast
 TRANSP:TRANSPARENT
-UID:apostles-fast-ends-4-epep-2027-07-11@coptic-calendar
+UID:c27-fe066d87@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -99,7 +99,7 @@ SUMMARY:🐟 St. Mary's Fast Begins (1 Mesore)
 DTEND;VALUE=DATE:20270808
 DESCRIPTION:1 Mesore 1743 AM - 15-day vegan fast before the Assumption
 TRANSP:TRANSPARENT
-UID:st-mary-s-fast-begins-1-mesore-2027-08-07@coptic-calendar
+UID:c27-5c7824e4@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053030Z
@@ -108,7 +108,7 @@ SUMMARY:🐟 St. Mary's Fast Ends (15 Mesore)
 DTEND;VALUE=DATE:20270822
 DESCRIPTION:15 Mesore 1743 AM - Conclusion of the 15-day Theotokos fast
 TRANSP:TRANSPARENT
-UID:st-mary-s-fast-ends-15-mesore-2027-08-21@coptic-calendar
+UID:c27-919475d0@cc
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261202T053031Z
@@ -117,6 +117,6 @@ SUMMARY:🐟 Nativity Fast Begins (16 Hator)
 DTEND;VALUE=DATE:20271127
 DESCRIPTION:16 Hator 1744 AM - 43-day vegan fast preparing for the Nativity
 TRANSP:TRANSPARENT
-UID:nativity-fast-begins-16-hator-2027-11-26@coptic-calendar
+UID:c27-272d6759@cc
 END:VEVENT
 END:VCALENDAR
