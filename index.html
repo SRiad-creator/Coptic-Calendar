@@ -33,6 +33,7 @@
             <div class="header-buttons">
                 <button id="printBtn" onclick="window.print()">🖨️ Print</button>
                 <a href="coptic_calendar_2027.ics" download="Coptic_Calendar_2027.ics" id="mainCalBtn" class="gcal-btn">📅 All Events</a>
+                <button type="button" id="subscribeBtn" class="gcal-btn gcal-sub" onclick="openSubscribeModal()">🔗 Subscribe (URL)</button>
             </div>
             <div class="header-buttons ics-split">
                 <a href="coptic_feasts.ics" download="Coptic_Feasts_2027.ics" id="feastsCalBtn" class="gcal-btn gcal-feast">🎄 Feasts</a>
@@ -40,6 +41,24 @@
                 <a href="coptic_sundays.ics" download="Coptic_Sundays_2027.ics" id="sundaysCalBtn" class="gcal-btn gcal-sunday">🟢 Sundays</a>
                 <a href="coptic_fasts.ics" download="Coptic_Fasts_2027.ics" id="fastsCalBtn" class="gcal-btn gcal-fast">🐟 Fasts</a>
                 <a href="coptic_synaxarium_2027.ics" download="Coptic_Daily_Synaxarium_2027.ics" id="synaxCalBtn" class="gcal-btn gcal-synax">📖 Daily Synaxarium</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="subscribeModal" class="sub-modal-backdrop no-print" hidden onclick="if (event.target === this) closeSubscribeModal()">
+        <div class="sub-modal" role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+            <button type="button" class="sub-modal-close" aria-label="Close" onclick="closeSubscribeModal()">&times;</button>
+            <h2 id="subModalTitle">Subscribe to Coptic Calendar <span id="subModalYear">2027</span></h2>
+            <p class="sub-modal-intro">Best for Android &amp; full-year Daily Synaxarium — loads all 365 days in a separate toggleable calendar and auto-updates.</p>
+            <div id="subFeedList" class="sub-feed-list"></div>
+            <div class="sub-steps">
+                <div class="sub-steps-title">How to add on Android (Google Calendar):</div>
+                <ol>
+                    <li>Tap <strong>Copy URL</strong> next to the calendar you want above.</li>
+                    <li>Open <a href="https://calendar.google.com" target="_blank" rel="noopener">calendar.google.com</a> in Chrome &rarr; tap <strong>&#8942;</strong> &rarr; check <strong>Desktop site</strong>.</li>
+                    <li>Next to <strong>Other calendars</strong>, tap <strong>+</strong> &rarr; <strong>From URL</strong> &rarr; paste &amp; tap <strong>Add calendar</strong>.</li>
+                </ol>
+                <p class="sub-steps-note">On iPhone, Mac, or Outlook? Just tap <strong>Apple / Outlook</strong> directly.</p>
             </div>
         </div>
     </div>
@@ -54,7 +73,7 @@
         // One-time cache nuke to clear stale service workers
         (function() {
             if ('serviceWorker' in navigator) {
-                if (!localStorage.getItem('sw_v50_cleaned')) {
+                if (!localStorage.getItem('sw_v51_cleaned')) {
                     // Unregister ALL service workers
                     navigator.serviceWorker.getRegistrations().then(function(regs) {
                         var promises = regs.map(function(r) { return r.unregister(); });
@@ -65,7 +84,7 @@
                             return Promise.all(keys.map(function(k) { return caches.delete(k); }));
                         });
                     }).then(function() {
-                        localStorage.setItem('sw_v50_cleaned', '1');
+                        localStorage.setItem('sw_v51_cleaned', '1');
                         // Re-register fresh SW and reload
                         navigator.serviceWorker.register('sw.js').then(function() {
                             window.location.reload();
