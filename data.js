@@ -428,7 +428,7 @@ const CALENDAR_DATA = [
         scripture: '"Behold, I make all things new." — Revelation 21:5',
         fastingTip: null,
         feasts: [
-            { day: 3, type: 'c', name: 'Sts. Abraham, Isaac & Jacob' },
+            { day: 3, type: 'c', name: 'Sts. Abraham, Isaac & Jacob', icon: 'sts_abraham_isaac_jacob' },
             { day: 5, type: 'c', name: 'Malachi the Prophet', icon: 'prophet_malachi' },
             { day: 6, type: 'c', name: 'St. Eutychus', icon: 'st_eutychus' },
             { day: 12, type: 'm', name: 'Nayrouz', icon: 'feast_nayrouz' },
@@ -533,7 +533,7 @@ const CALENDAR_DATA = [
             { day: 7, type: 'c', name: 'St. Macarius of Edko', icon: 'st_macarius_edko' },
             { day: 9, type: 'c', name: 'St. Demetrius of Thessalonica', icon: 'st_demetrius_thessalonica' },
             { day: 14, type: 'c', name: 'Sts. John & James of Persia', icon: 'sts_john_james_persia' },
-            { day: 15, type: 'c', name: 'St. Timothy, Martyr' },
+            { day: 15, type: 'c', name: 'St. Timothy, Martyr', icon: 'st_timothy_martyr' },
             { day: 16, type: 'c', name: 'St. Felix, Pope of Rome', icon: 'st_felix_rome' },
             { day: 19, type: 'c', name: 'Council of Nicaea (325 AD)', icon: 'council_nicaea' },
             { day: 21, type: 'c', name: 'St. Anna, Mother of St. Mary', icon: 'st_anna_mother_mary' },
