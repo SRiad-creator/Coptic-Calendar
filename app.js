@@ -240,15 +240,11 @@ function buildCalendarGrid(monthData) {
         }
 
         // Check monthly commemorations
-        // Skip 29th for Toba and Meshir; during Holy 50 only show Resurrection
+        // Skip 29th for Tobe and Meshir only (Synaxarium still commemorates all three during Holy 50)
         let monthlyFeast = null;
         const skip29th = coptic.day === 29 && (coptic.month === 'Tobe' || coptic.month === 'Meshir');
         if (dayNum !== monthData.excludeMonthly && MONTHLY_COMMEMORATIONS[coptic.day] && !skip29th) {
-            if (coptic.day === 29 && inHoly50) {
-                monthlyFeast = { name: 'Resurrection' };
-            } else {
-                monthlyFeast = MONTHLY_COMMEMORATIONS[coptic.day];
-            }
+            monthlyFeast = MONTHLY_COMMEMORATIONS[coptic.day];
         }
 
         // Sort feasts by priority (highest first) so feast color wins
