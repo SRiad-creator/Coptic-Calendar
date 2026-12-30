@@ -83,6 +83,7 @@ function buildSidebar(monthData) {
     const synaxItems = monthData.synaxarium
         .map(s => `<li>${s}</li>`)
         .join('');
+    const listClass = monthData.synaxarium.length >= 15 ? 'synaxarium-list dense' : 'synaxarium-list';
 
     return `
         <div class="sidebar">
@@ -90,7 +91,7 @@ function buildSidebar(monthData) {
                 <div class="sidebar-cross">✝</div>
                 <div class="sidebar-section-label">Synaxarium</div>
             </div>
-            <ul class="synaxarium-list">${synaxItems}</ul>
+            <ul class="${listClass}">${synaxItems}</ul>
 
             <div class="sidebar-divider"></div>
             <div class="sidebar-section-label" style="color: var(--text-muted);">Scripture for the Season</div>
